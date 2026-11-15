@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-07",
+ "updated": "2026-11-15",
  "cafes": [
   {
    "id": "ChIJ2zAtSyKrNTERCua8ALatGRE",
@@ -286,15 +286,16 @@
    ],
    "note": "Ngồi phòng trong để làm sâu, phòng ngoài gần quầy dễ phân tâm. Buổi tối có lớp học nên đông.",
    "features": [
+    "ban_chat",
     "ban_rong",
     "coworking",
     "dong",
-    "o_dien",
-    "vang"
+    "mat_duong",
+    "o_dien"
    ],
    "visited": false,
    "myScore": null,
-   "myNote": "",
+   "myNote": "Feedback 06/11/2026: đông, ồn vì sát mặt đường, bàn chật. Đã ẩn.",
    "source": "claude"
   },
   {
@@ -1288,15 +1289,16 @@
     "tầng 2",
     "xa tiếng xe"
    ],
-   "note": "Bàn ghế xếp rộng rãi, có khu làm việc riêng ở tầng 2. Gần Miên Coffee.",
+   "note": "Feedback 06/11/2026 báo bàn chật và ồn vì sát mặt đường, trái với review cũ. Có khu làm việc riêng ở tầng 2. Gần Miên Coffee.",
    "features": [
-    "rong",
+    "ban_chat",
     "ban_rong",
+    "mat_duong",
     "vang"
    ],
    "visited": false,
    "myScore": null,
-   "myNote": "",
+   "myNote": "Feedback 06/11/2026: bàn chật, ồn vì sát mặt đường. Đã ẩn.",
    "source": "claude"
   },
   {
@@ -2553,14 +2555,16 @@
    "phone": "0968 872 469",
    "work": 4,
    "tags": [],
-   "note": "Review nhắc: hợp làm việc/học, yên tĩnh.",
+   "note": "Feedback 08/11/2026: rộng, wifi tốt nhưng ít bàn, hơi tối và đông; review cũ nhắc yên tĩnh không còn đúng.",
    "features": [
     "coworking",
-    "vang"
+    "dong",
+    "rong",
+    "wifi"
    ],
    "visited": false,
    "myScore": null,
-   "myNote": "",
+   "myNote": "Feedback 08/11/2026: khoảng 7.5/10, ngồi được nhưng không ưu tiên quay lại vì ít bàn, không gian hơi tối, đông người.",
    "source": "auto-2026-11-07"
   },
   {
