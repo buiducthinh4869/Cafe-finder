@@ -1309,6 +1309,53 @@
     state.feedback = remote.concat(local.filter(r => !seen.has(r.id)));
   }
 
+
+  // ---------- mèo đi dạo trên đầu trang ----------
+  // Mỗi chú là một SVG nhỏ vẽ tay: chân bước so le, đuôi vẫy, thân nhún nhẹ; cả chú trôi ngang lối đi rồi lặp lại.
+  function catSVG(o) {
+    const eye = o.eye || "#241812";
+    const stripes = o.stripes ? `<path d="M17 12.5v4M21 11.5v5M25 12v4" stroke="${o.stripes}" stroke-width="1.6" stroke-linecap="round" fill="none"/>` : "";
+    const sock = o.sock || o.coat;
+    const leg = (x, cls) => `<g class="leg ${cls}"><rect x="${x}" y="19" width="3.4" height="9.5" rx="1.6" fill="${o.coat}"/><rect x="${x}" y="26" width="3.4" height="2.6" rx="1.3" fill="${sock}"/></g>`;
+    const cup = o.cup ? `<g class="cup"><rect x="40.5" y="13.5" width="5" height="6" rx="1.2" fill="#fbefcd"/><rect x="40.5" y="13.5" width="5" height="2" rx="1" fill="#6b4a32"/><path d="M42 12.8c-.6-1 .6-1.6 0-2.6M44 12.8c-.6-1 .6-1.6 0-2.6" stroke="#fff" stroke-width=".7" fill="none" class="cup-steam"/></g>` : "";
+    return `<svg viewBox="0 0 48 32" width="${o.w}" height="${Math.round(o.w * 32 / 48)}">
+      <ellipse cx="23" cy="30" rx="13" ry="1.6" fill="rgba(0,0,0,.22)"/>
+      <g class="bob">
+        <path class="tail" d="M11.5 15.5C5 15 3.5 7.5 7.5 3.5" stroke="${o.coat}" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+        ${leg(12.5, "l1")}${leg(17, "l2")}
+        <ellipse cx="22" cy="16.5" rx="12.5" ry="6.6" fill="${o.coat}"/>
+        ${stripes}
+        ${leg(26.5, "l2")}${leg(31, "l1")}
+        <g class="head">
+          <path d="M29.5 8.2 30.6 1.6 34.6 5.4zM36 5.2 40.2 1.8 40.8 8.4z" fill="${o.coat}"/>
+          <path d="M30.8 6.6 31.3 3.6 33.2 5.4z" fill="#e9a7a0" opacity=".8"/>
+          <circle cx="35.2" cy="10.6" r="6.6" fill="${o.coat}"/>
+          ${o.chest ? `<ellipse cx="37.6" cy="13.4" rx="3.2" ry="2.4" fill="${o.chest}"/>` : ""}
+          <g class="eyes"><ellipse cx="37.6" cy="9.4" rx="1" ry="1.25" fill="${eye}"/><ellipse cx="34" cy="9.6" rx=".9" ry="1.15" fill="${eye}"/></g>
+          <path d="M40.6 11.4l1.2-.3-.5 1z" fill="#d9776f"/>
+          <path d="M42 12.4l3.6-.4M42 13.4l3.4.6" stroke="${o.whisker || "rgba(255,255,255,.7)"}" stroke-width=".5"/>
+        </g>
+        ${cup}
+      </g>
+    </svg>`;
+  }
+
+  function renderCats() {
+    const lane = $("#catLane");
+    if (!lane) return;
+    const cats = [
+      { coat: "#e7a14d", stripes: "#c97b2c", chest: "#f6dcb4", w: 52, dur: 26, delay: -4, step: 0.46 },
+      { coat: "#f1e2c6", chest: "#fff8ea", w: 46, dur: 34, delay: -20, rev: true, step: 0.52, cup: true, whisker: "rgba(80,60,50,.5)" },
+      { coat: "#231a14", sock: "#f4f1ea", chest: "#f4f1ea", eye: "#e9b949", w: 38, dur: 15, delay: -9, step: 0.28, trot: true },
+      { coat: "#9ea7a2", stripes: "#7d8681", chest: "#dfe4e1", w: 48, dur: 30, delay: -27, rev: true, step: 0.5, wide: true }
+    ];
+    lane.replaceChildren(...cats.map((o, i) => {
+      const d = el("div", { class: "wcat" + (o.rev ? " rev" : "") + (o.trot ? " trot" : "") + (o.wide ? " wide-only" : ""),
+        style: `--dur:${o.dur}s;--delay:${o.delay}s;--step:${o.step}s;--n:${i}`, html: catSVG(o) });
+      return d;
+    }));
+  }
+
   // ---------- khởi động ----------
   function bind() {
     document.querySelectorAll(".mode").forEach(b => b.addEventListener("click", () => {
@@ -1379,6 +1426,7 @@
   }
 
   async function init() {
+    renderCats();
     bind();
     renderControls();
     initMap();

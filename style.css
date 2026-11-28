@@ -56,6 +56,35 @@ svg { flex: none; }
 .skip { position: absolute; left: 12px; top: -60px; z-index: 2000; background: var(--phin); color: var(--paper); padding: 10px 14px; border-radius: var(--r-s); }
 .skip:focus { top: 12px; }
 
+/* ---------- mèo đi dạo ---------- */
+.cat-lane { position: absolute; left: 0; right: 0; bottom: 4px; height: 40px; overflow: hidden; pointer-events: none; z-index: 1; }
+.wcat { position: absolute; left: 0; bottom: 0; line-height: 0; will-change: transform; animation: catWalk var(--dur) linear var(--delay) infinite; }
+.wcat.rev { animation-name: catWalkRev; }
+.wcat.rev svg { transform: scaleX(-1); }
+.wcat svg { display: block; overflow: visible; }
+@keyframes catWalk { from { transform: translateX(-70px); } to { transform: translateX(calc(100vw + 20px)); } }
+@keyframes catWalkRev { from { transform: translateX(calc(100vw + 20px)); } to { transform: translateX(-70px); } }
+.wcat .leg { transform-box: fill-box; transform-origin: 50% 8%; animation: catStep var(--step) ease-in-out infinite alternate; }
+.wcat .leg.l2 { animation-delay: calc(var(--step) * -1); }
+@keyframes catStep { from { transform: rotate(22deg); } to { transform: rotate(-22deg); } }
+.wcat .bob { animation: catBob calc(var(--step) / 1) ease-in-out infinite alternate; }
+@keyframes catBob { from { transform: translateY(0); } to { transform: translateY(-1px); } }
+.wcat.trot .bob { animation-name: catHop; }
+@keyframes catHop { from { transform: translateY(0); } to { transform: translateY(-2.5px); } }
+.wcat .tail { transform-box: fill-box; transform-origin: 100% 100%; animation: catTail 1.6s ease-in-out infinite alternate; }
+@keyframes catTail { from { transform: rotate(-12deg); } to { transform: rotate(14deg); } }
+.wcat .head { transform-box: fill-box; transform-origin: 30% 80%; animation: catHead 4s ease-in-out infinite; }
+@keyframes catHead { 0%, 70%, 100% { transform: rotate(0); } 78%, 90% { transform: rotate(-7deg); } }
+.wcat .eyes { transform-box: fill-box; transform-origin: center; animation: catBlink 5s infinite; animation-delay: calc(var(--n) * -1.3s); }
+@keyframes catBlink { 0%, 94%, 100% { transform: scaleY(1); } 96% { transform: scaleY(.1); } }
+.wcat .cup-steam { animation: steam 2.4s ease-out infinite; }
+@media (max-width: 700px) { .wcat.wide-only { display: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .wcat { animation: none !important; }
+  .wcat:nth-child(1) { transform: translateX(28vw); } .wcat:nth-child(2) { transform: translateX(52vw); }
+  .wcat:nth-child(3) { transform: translateX(70vw); } .wcat:nth-child(4) { display: none; }
+}
+
 /* ---------- khung ---------- */
 .app { min-height: 100dvh; }
 .bar {
@@ -66,11 +95,12 @@ svg { flex: none; }
   overflow: hidden;
 }
 .bar::after { content: ""; position: absolute; inset: auto 0 0 0; height: 5px; background: repeating-linear-gradient(90deg, var(--wall) 0 28px, transparent 28px 56px); opacity: .9; }
-.bar-in { display: flex; align-items: center; gap: 14px; padding: 12px 18px 14px; min-height: var(--bar-h); }
+.bar-in { position: relative; z-index: 2; display: flex; align-items: center; gap: 14px; padding: 12px 18px 38px; min-height: var(--bar-h); }
+.bar-in .brand { position: relative; z-index: 3; }
 .brand { flex: 1; min-width: 0; }
 .bar h1 { font-size: clamp(24px, 3.2vw, 32px); font-weight: 800; letter-spacing: -.02em; }
 .summary { margin: 2px 0 0; font-size: 14px; opacity: .88; }
-.hero-cat { width: 72px; height: auto; margin: -6px -4px -16px 0; animation: bob 3.6s ease-in-out infinite; transform-origin: 50% 100%; }
+.hero-cat { position: relative; z-index: 3; width: 72px; height: auto; margin: -6px -4px -34px 0; animation: bob 3.6s ease-in-out infinite; transform-origin: 50% 100%; }
 @keyframes bob { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg) translateY(-2px); } }
 
 .phin { width: 40px; height: 46px; }
@@ -110,7 +140,7 @@ svg { flex: none; }
 .mode:active { transform: scale(.97); }
 .mode[aria-selected="true"] { background: var(--shutter); border-color: var(--shutter); color: var(--on-shutter); }
 .mode[aria-selected="true"] small { color: inherit; opacity: .8; }
-@media (max-width: 560px) { .hero-cat { width: 56px; margin-bottom: -10px; } .bar h1 { font-size: 24px; } .summary { font-size: 13px; } }
+@media (max-width: 560px) { .hero-cat { width: 56px; margin-bottom: -28px; } .bar h1 { font-size: 24px; } .summary { font-size: 13px; } }
 @media (max-width: 400px) { .modes { grid-template-columns: repeat(2, 1fr); } .mode { min-height: 58px; } }
 
 .area { margin-top: 12px; display: flex; flex-direction: column; gap: 8px; }
