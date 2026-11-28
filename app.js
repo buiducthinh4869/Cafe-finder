@@ -544,7 +544,7 @@
     },
       el("div", { class: "card-top" },
         el("div", { class: "rank" }, String(i + 1)),
-        el("div", {}, el("h3", {}, el("button", { type: "button", onclick: () => select(c.id, { fly: true }) }, c.name)), el("div", { class: "area-name" }, c.address || c.area)),
+        el("div", {}, el("h3", {}, el("button", { type: "button", onclick: () => select(c.id, { fly: true }) }, c.name)), el("div", { class: "area-name" }, c.address || c.area), c.ward ? el("div", { class: "ward-name" }, c.ward + " (sau sáp nhập)") : null),
         ring(c.score)
       ),
       factList(c),
@@ -602,89 +602,186 @@
     flush();
   }
 
-  // ---------- bản đồ ----------
-  let map = null, markerLayer = null, originMarker = null, rangeLayer = null, routeLayer = null;
+  // ---------- bản đồ (MapLibre GL + OpenFreeMap, không cần key) ----------
+  // Nền vector "positron" của OpenFreeMap (dữ liệu OpenStreetMap), tô lại theo màu của web, thêm ranh giới phường mới (sau 1/7/2025).
+  const STYLE_URL = "https://tiles.openfreemap.org/styles/positron";
+  const EMPTY = { type: "FeatureCollection", features: [] };
+  let map = null, mapReady = false, pendingMap = null, originMarker = null;
   const markers = new Map();
+  let wardsData = null;
+
+  function glOK() { try { const c = document.createElement("canvas"); return !!(c.getContext("webgl2") || c.getContext("webgl")); } catch (e) { return false; } }
+
+  function tuneStyle() {
+    const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+    const C = dark
+      ? { bg: "#151b18", water: "#21363a", park: "#1c2a22", land: "#18201c", road: "#2a3330", text: "#c9c2ba", halo: "rgba(21,27,24,.9)", wtext: "#7fb0bd" }
+      : { bg: "#eef0ea", water: "#b9d3d3", park: "#dde6d3", land: "#e9ebe3", road: "#ffffff", text: "#4e4640", halo: "rgba(246,247,243,.92)", wtext: "#3f6f74" };
+    const name = ["coalesce", ["get", "name:vi"], ["get", "name"]];
+    for (const l of map.getStyle().layers) {
+      const id = l.id, sl = l["source-layer"], fs = JSON.stringify(l.filter || "");
+      if (l.source === "ne2_shaded" || sl === "boundary" || /^label_country|^label_state/.test(id) || (sl === "place" && /"(country|state|province|continent)"/.test(fs))) {
+        map.setLayoutProperty(id, "visibility", "none"); continue;
+      }
+      if (l.type === "background") map.setPaintProperty(id, "background-color", C.bg);
+      else if (sl === "water" && l.type === "fill") map.setPaintProperty(id, "fill-color", C.water);
+      else if (sl === "waterway" && l.type === "line") map.setPaintProperty(id, "line-color", C.water);
+      else if (sl === "park" || (sl === "landcover" && l.type === "fill")) map.setPaintProperty(id, "fill-color", C.park);
+      else if (sl === "landuse" && l.type === "fill") map.setPaintProperty(id, "fill-color", C.land);
+      else if (sl === "building" && l.type === "fill") map.setPaintProperty(id, "fill-color", dark ? "#1f2724" : "#e2e3dc");
+      else if (sl === "transportation" && l.type === "line" && dark && !/casing/.test(id)) map.setPaintProperty(id, "line-color", C.road);
+      else if (l.type === "symbol" && l.paint && l.paint["text-color"] !== undefined) {
+        map.setPaintProperty(id, "text-color", sl === "water_name" ? C.wtext : C.text);
+        map.setPaintProperty(id, "text-halo-color", C.halo);
+      }
+      if (l.type === "symbol" && l.source === "openmaptiles" && l.layout && l.layout["text-field"] && !/shield/.test(id)) map.setLayoutProperty(id, "text-field", name);
+    }
+    return C;
+  }
+  function firstSymbol() { const ls = map.getStyle().layers; for (const l of ls) if (l.type === "symbol") return l.id; return undefined; }
 
   function initMap() {
-    if (!window.L) { $("#map").replaceChildren(el("p", { class: "empty" }, "Không tải được bản đồ. Kiểm tra kết nối mạng rồi tải lại trang.")); return; }
-    map = L.map("map", { zoomControl: false }).setView([21.035, 105.82], 13);
-    L.control.zoom({ position: "bottomright" }).addTo(map);
-    const dark = matchMedia("(prefers-color-scheme: dark)").matches;
-    L.tileLayer(`https://{s}.basemaps.cartocdn.com/${dark ? "dark_all" : "rastertiles/voyager"}/{z}/{x}/{y}{r}.png`, {
-      subdomains: "abcd", maxZoom: 20,
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
-    }).addTo(map);
-    markerLayer = L.layerGroup().addTo(map);
-    rangeLayer = L.layerGroup().addTo(map);
-    routeLayer = L.layerGroup().addTo(map);
-    map.on("click", e => { if (state.picking) { setPicking(false); setCustomFromMap(e.latlng.lat, e.latlng.lng); } });
+    if (!window.maplibregl || !glOK()) {
+      $("#map").replaceChildren(el("p", { class: "empty map-fail" }, "Trình duyệt này không vẽ được bản đồ. Danh sách và nút mở Google Maps vẫn dùng bình thường."));
+      return;
+    }
+    map = new maplibregl.Map({
+      container: "map", style: STYLE_URL, center: [105.82, 21.035], zoom: 12.6, minZoom: 9, maxZoom: 18.5,
+      attributionControl: false, dragRotate: false, pitchWithRotate: false, cooperativeGestures: false
+    });
+    map.touchZoomRotate.disableRotation();
+    map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
+    map.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: 'Ranh giới phường: <a href="https://github.com/ThangLeQuoc/vietnamese-provinces-database" target="_blank" rel="noopener">vietnamese-provinces-database</a>' }), "bottom-right");
+    map.on("load", () => {
+      const C = tuneStyle();
+      const sym = firstSymbol();
+      const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+      const ink = dark ? "#7cc2a9" : "#1e5245";
+      map.addSource("wards", { type: "geojson", data: EMPTY });
+      map.addSource("ward-lbl", { type: "geojson", data: EMPTY });
+      map.addSource("range", { type: "geojson", data: EMPTY });
+      map.addSource("route", { type: "geojson", data: EMPTY, lineMetrics: true });
+      map.addLayer({ id: "ward-hl", type: "fill", source: "wards", paint: { "fill-color": ink, "fill-opacity": ["case", ["boolean", ["feature-state", "hov"], false], 0.07, 0] } }, sym);
+      map.addLayer({ id: "ward-line", type: "line", source: "wards", paint: { "line-color": ink, "line-opacity": ["interpolate", ["linear"], ["zoom"], 10, 0.18, 14, 0.4], "line-width": ["interpolate", ["linear"], ["zoom"], 10, 0.5, 15, 1.4], "line-dasharray": [3, 2] } }, sym);
+      map.addLayer({ id: "range-fill", type: "fill", source: "range", filter: ["==", ["get", "k"], "outer"], paint: { "fill-color": ink, "fill-opacity": 0.05 } }, sym);
+      map.addLayer({ id: "range-line", type: "line", source: "range", paint: { "line-color": ink, "line-width": 1.6, "line-opacity": 0.8, "line-dasharray": [2, 2.5] } }, sym);
+      map.addLayer({ id: "route-casing", type: "line", source: "route", layout: { "line-cap": "round", "line-join": "round" }, paint: { "line-color": dark ? "#0b1210" : "#ffffff", "line-width": ["interpolate", ["linear"], ["zoom"], 11, 7, 16, 13] } }, sym);
+      map.addLayer({ id: "route-line", type: "line", source: "route", layout: { "line-cap": "round", "line-join": "round" },
+        paint: { "line-width": ["interpolate", ["linear"], ["zoom"], 11, 4, 16, 8], "line-gradient": ["interpolate", ["linear"], ["line-progress"], 0, "#2563eb", 1, dark ? "#7cc2a9" : "#1e5245"] } }, sym);
+      map.addLayer({ id: "ward-name", type: "symbol", source: "ward-lbl", minzoom: 12.6,
+        layout: { "text-field": ["get", "name"], "text-font": ["Noto Sans Italic"], "text-size": ["interpolate", ["linear"], ["zoom"], 12.6, 11, 16, 14], "text-letter-spacing": 0.02, "text-max-width": 8 },
+        paint: { "text-color": ink, "text-opacity": 0.75, "text-halo-color": C.halo, "text-halo-width": 1.4 } });
+      let hov = null;
+      map.on("mousemove", "ward-hl", e => {
+        const f = e.features && e.features[0]; if (!f) return;
+        if (hov !== null && hov !== f.id) map.setFeatureState({ source: "wards", id: hov }, { hov: false });
+        hov = f.id; map.setFeatureState({ source: "wards", id: hov }, { hov: true });
+      });
+      map.on("mouseleave", "ward-hl", () => { if (hov !== null) map.setFeatureState({ source: "wards", id: hov }, { hov: false }); hov = null; });
+      mapReady = true;
+      loadWards();
+      if (pendingMap) { const p = pendingMap; pendingMap = null; renderMap(p.res, p.animate); }
+      if (pendingRoute) { const r = pendingRoute; pendingRoute = null; drawRoute(r); }
+    });
+    map.on("error", e => { if (e && e.error && /styles\/positron/.test(String(e.error.message || ""))) toast("Chưa tải được nền bản đồ. Kiểm tra kết nối mạng."); });
+    map.on("click", e => { if (state.picking) { setPicking(false); setCustomFromMap(e.lngLat.lat, e.lngLat.lng); } });
+  }
+
+  async function loadWards() {
+    try {
+      if (!wardsData) {
+        const res = await fetch("data/wards_hn.json");
+        wardsData = await res.json();
+        wardsData.features.forEach((f, i) => { f.id = i; });
+      }
+      map.getSource("wards").setData(wardsData);
+      map.getSource("ward-lbl").setData({ type: "FeatureCollection", features: wardsData.features.map(f => ({ type: "Feature", properties: { name: f.properties.name.replace(/^Phường /, "") }, geometry: { type: "Point", coordinates: f.properties.c } })) });
+    } catch (e) { /* không có ranh giới phường thì bản đồ vẫn chạy */ }
+  }
+
+  function circlePoly(o, km, n = 72) {
+    const pts = [];
+    const dLat = km / 110.574, dLng = km / (111.32 * Math.cos(o.lat * Math.PI / 180));
+    for (let i = 0; i <= n; i++) { const a = i / n * 2 * Math.PI; pts.push([o.lng + dLng * Math.cos(a), o.lat + dLat * Math.sin(a)]); }
+    return pts;
   }
 
   function tierOf(score) { return score >= 0.55 ? "" : score >= 0.4 ? "mid" : "low"; }
 
   function renderMap(res, animate) {
     if (!map) return;
+    if (!mapReady) { pendingMap = { res, animate: animate || (pendingMap && pendingMap.animate) }; return; }
     const { rows, all, origin, range } = res;
-    markerLayer.clearLayers(); markers.clear(); rangeLayer.clearLayers();
+    markers.forEach(m => m.remove()); markers.clear();
     const shown = new Map(rows.map((c, i) => [c.id, i]));
     const rest = (all || []).filter(c => !shown.has(c.id) && !(c.sig && c.sig.hide));
     rest.forEach(c => addMarker(c, null, animate, 900));
     rows.slice().reverse().forEach(c => { const i = shown.get(c.id); addMarker(c, i, animate, Math.min(i, 24) * 45); });
+    const feats = [];
     if (origin) {
       const m = MODES[state.mode];
-      if (m.near) L.circle([origin.lat, origin.lng], { radius: range / ROAD_FACTOR * 1000, color: "#1e5245", weight: 1.5, dashArray: "4 6", fillColor: "#1e5245", fillOpacity: 0.04, interactive: false }).addTo(rangeLayer);
-      else {
-        L.circle([origin.lat, origin.lng], { radius: m.floor / ROAD_FACTOR * 1000, color: "#1e5245", weight: 1, dashArray: "2 6", fill: false, interactive: false }).addTo(rangeLayer);
-        L.circle([origin.lat, origin.lng], { radius: range / ROAD_FACTOR * 1000, color: "#1e5245", weight: 1.5, dashArray: "4 6", fillOpacity: 0.03, interactive: false }).addTo(rangeLayer);
-      }
+      const outer = (m.near ? range : range) / ROAD_FACTOR;
+      feats.push({ type: "Feature", properties: { k: "outer" }, geometry: { type: "Polygon", coordinates: [circlePoly(origin, outer)] } });
+      if (!m.near) feats.push({ type: "Feature", properties: { k: "inner" }, geometry: { type: "LineString", coordinates: circlePoly(origin, m.floor / ROAD_FACTOR) } });
       placeOrigin(origin);
     }
+    map.getSource("range").setData({ type: "FeatureCollection", features: feats });
     if (animate && origin) fitRows(rows, origin);
   }
 
   function addMarker(c, i, animate, delay) {
     const ranked = i != null;
-    const cls = ranked ? (i < 99 ? tierOf(c.score) : "low") : "dot";
-    const icon = L.divIcon({
-      className: "pin-wrap" + (animate ? " drop" : "") + (state.selected === c.id ? " sel" : ""),
-      html: `<div class="pin ${cls}" style="--d:${delay}ms"><b>${ranked ? i + 1 : ""}</b></div>`,
-      iconSize: ranked ? [30, 30] : [14, 14], iconAnchor: ranked ? [15, 30] : [7, 7]
-    });
-    const mk = L.marker([c.lat, c.lng], { icon, title: c.name, keyboard: true, riseOnHover: true, zIndexOffset: ranked ? 500 - i : 0 });
-    mk.on("click", () => select(c.id, { fly: false, scroll: true }));
-    mk.on("mouseover", () => hot(c.id, true));
-    mk.on("mouseout", () => hot(c.id, false));
-    mk.bindTooltip(c.name, { direction: "top", offset: [0, ranked ? -30 : -8] });
-    mk.addTo(markerLayer);
+    const cls = ranked ? tierOf(c.score) : "dot";
+    const wrap = document.createElement("div");
+    wrap.className = "pin-wrap" + (animate ? " drop" : "") + (state.selected === c.id ? " sel" : "") + (ranked ? "" : " is-dot");
+    wrap.innerHTML = `<div class="pin ${cls}" style="--d:${delay}ms"><b>${ranked ? i + 1 : ""}</b></div>`;
+    wrap.title = c.name;
+    wrap.setAttribute("role", "button");
+    wrap.setAttribute("aria-label", (ranked ? `Hạng ${i + 1}: ` : "") + c.name);
+    wrap.tabIndex = ranked && i < 30 ? 0 : -1;
+    wrap.style.zIndex = ranked ? String(600 - i) : "1";
+    wrap.addEventListener("click", e => { e.stopPropagation(); select(c.id, { fly: false, scroll: true }); });
+    wrap.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); select(c.id, { scroll: true }); } });
+    wrap.addEventListener("mouseenter", () => hot(c.id, true));
+    wrap.addEventListener("mouseleave", () => hot(c.id, false));
+    const mk = new maplibregl.Marker({ element: wrap, anchor: ranked ? "bottom" : "center", offset: ranked ? [0, -6] : [0, 0] }).setLngLat([c.lng, c.lat]).addTo(map);
     markers.set(c.id, mk);
   }
 
   function placeOrigin(o) {
     if (originMarker) { originMarker.remove(); originMarker = null; }
-    const icon = L.divIcon({ className: "org-wrap", html: `<div class="org"></div><span class="org-label"></span>`, iconSize: [22, 22], iconAnchor: [11, 11] });
-    originMarker = L.marker([o.lat, o.lng], { icon, draggable: true, zIndexOffset: 2000, title: "Kéo để đổi điểm xuất phát", keyboard: false }).addTo(map);
-    const lab = originMarker.getElement() && originMarker.getElement().querySelector(".org-label");
-    if (lab) lab.textContent = o.name;
-    originMarker.on("dragend", e => { const p = e.target.getLatLng(); setCustomFromMap(p.lat, p.lng); });
+    const wrap = document.createElement("div");
+    wrap.className = "org-wrap";
+    wrap.innerHTML = `<div class="org" title="Kéo để đổi điểm xuất phát"></div><span class="org-label"></span>`;
+    wrap.querySelector(".org-label").textContent = o.name;
+    wrap.style.zIndex = "900";
+    originMarker = new maplibregl.Marker({ element: wrap, draggable: true, anchor: "center" }).setLngLat([o.lng, o.lat]).addTo(map);
+    originMarker.on("dragend", () => { const p = originMarker.getLngLat(); setCustomFromMap(p.lat, p.lng); });
   }
 
   function sheetPad() {
     const open = !$("#sheet").hidden;
-    if (!open) return { paddingTopLeft: [40, 40], paddingBottomRight: [70, 40] };
-    return isDesktop() ? { paddingTopLeft: [460, 40], paddingBottomRight: [70, 40] } : { paddingTopLeft: [30, 30], paddingBottomRight: [30, Math.round(innerHeight * 0.62)] };
+    if (!open) return { top: 60, left: 50, right: 80, bottom: 60 };
+    return isDesktop() ? { top: 60, left: 470, right: 80, bottom: 50 } : { top: 40, left: 30, right: 30, bottom: Math.round(innerHeight * 0.62) };
+  }
+
+  function boundsOf(pts) {
+    let w = 180, s = 90, e = -180, n = -90;
+    for (const [lng, lat] of pts) { w = Math.min(w, lng); e = Math.max(e, lng); s = Math.min(s, lat); n = Math.max(n, lat); }
+    return [[w, s], [e, n]];
   }
 
   function fitRows(rows, origin) {
-    const pts = rows.filter(c => !c.beyond).slice(0, 12).map(c => [c.lat, c.lng]);
-    pts.push([origin.lat, origin.lng]);
-    if (pts.length < 2) { map.setView([origin.lat, origin.lng], 14); return; }
-    map.flyToBounds(L.latLngBounds(pts), Object.assign({ maxZoom: 15, duration: reduceMotion() ? 0 : 0.9 }, sheetPad()));
+    if (!map || !mapReady) return;
+    const pts = rows.filter(c => !c.beyond).slice(0, 12).map(c => [c.lng, c.lat]);
+    pts.push([origin.lng, origin.lat]);
+    if (pts.length < 2) { map.easeTo({ center: [origin.lng, origin.lat], zoom: 14.5 }); return; }
+    map.fitBounds(boundsOf(pts), { padding: sheetPad(), maxZoom: 15, duration: reduceMotion() ? 0 : 1000 });
   }
 
   function hot(id, on) {
     const mk = markers.get(id);
-    if (mk && mk.getElement()) mk.getElement().classList.toggle("hot", on);
+    if (mk) mk.getElement().classList.toggle("hot", on);
     const c = document.getElementById("c-" + cssId(id));
     if (c) c.classList.toggle("hot", on);
   }
@@ -700,7 +797,25 @@
   function setCustomFromMap(lat, lng) {
     if (!inHN(lat, lng)) { toast("Điểm này nằm ngoài Hà Nội. Chọn một điểm khác."); renderList(); return; }
     state.mode = "khac"; LS.set("cf_mode", "khac");
-    setCustom("Điểm đã chọn", lat, lng);
+    setCustom(wardName(lat, lng) || "Điểm đã chọn", lat, lng);
+  }
+
+  // Tên phường mới chứa một điểm, dùng ranh giới đã tải.
+  function inRing(x, y, ring) {
+    let inside = false;
+    for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+      const [x1, y1] = ring[i], [x2, y2] = ring[j];
+      if ((y1 > y) !== (y2 > y) && x < (x2 - x1) * (y - y1) / (y2 - y1) + x1) inside = !inside;
+    }
+    return inside;
+  }
+  function wardName(lat, lng) {
+    if (!wardsData) return null;
+    for (const f of wardsData.features) {
+      const g = f.geometry, polys = g.type === "MultiPolygon" ? g.coordinates : [g.coordinates];
+      for (const p of polys) if (inRing(lng, lat, p[0]) && !p.slice(1).some(h => inRing(lng, lat, h))) return f.properties.name;
+    }
+    return null;
   }
 
   // ---------- chỉ đường (OSRM) ----------
@@ -793,19 +908,33 @@
     }
   }
 
+  // Tuyến đường tự vẽ dần từ điểm xuất phát tới quán.
+  let pendingRoute = null, routeAnim = 0;
   function drawRoute(r) {
-    routeLayer.clearLayers();
-    if (!r) return;
-    L.polyline(r.coords, { className: "route-casing", weight: 10, opacity: 0.9, interactive: false, lineCap: "round" }).addTo(routeLayer);
-    const line = L.polyline(r.coords, { className: "route-line", weight: 5.5, opacity: 1, interactive: false, lineCap: "round" }).addTo(routeLayer);
-    const path = line.getElement && line.getElement();
-    if (path && path.getTotalLength) {
-      const len = Math.ceil(path.getTotalLength());
-      path.style.setProperty("--len", len);
-      map.once("zoomend", () => { path.style.strokeDasharray = "none"; path.style.animation = "none"; });
-    }
-    map.flyToBounds(L.latLngBounds(r.coords), Object.assign({ maxZoom: 16, duration: reduceMotion() ? 0 : 0.8 }, sheetPad()));
+    if (!map) return;
+    if (!mapReady) { pendingRoute = r; return; }
+    cancelAnimationFrame(routeAnim);
+    const src = map.getSource("route");
+    if (!r) { src.setData(EMPTY); return; }
+    const co = r.coords.map(([lat, lng]) => [lng, lat]);
+    const cum = [0];
+    for (let i = 1; i < co.length; i++) cum.push(cum[i - 1] + Math.hypot(co[i][0] - co[i - 1][0], co[i][1] - co[i - 1][1]));
+    const total = cum[cum.length - 1] || 1;
+    const line = cs => ({ type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: cs } });
+    map.fitBounds(boundsOf(co), { padding: sheetPad(), maxZoom: 16, duration: reduceMotion() ? 0 : 800 });
+    if (reduceMotion() || co.length < 2) { src.setData(line(co)); return; }
+    const t0 = performance.now(), dur = 1100;
+    const step = now => {
+      const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3), d = e * total;
+      let i = cum.findIndex(x => x >= d); if (i < 1) i = 1;
+      const f = (d - cum[i - 1]) / ((cum[i] - cum[i - 1]) || 1);
+      const head = [co[i - 1][0] + (co[i][0] - co[i - 1][0]) * f, co[i - 1][1] + (co[i][1] - co[i - 1][1]) * f];
+      src.setData(line(co.slice(0, i).concat([head])));
+      if (k < 1) routeAnim = requestAnimationFrame(step);
+    };
+    routeAnim = requestAnimationFrame(step);
   }
+  function clearRoute() { cancelAnimationFrame(routeAnim); if (map && mapReady) map.getSource("route").setData(EMPTY); }
 
   // ---------- ngăn chi tiết ----------
   function cafeView(id) {
@@ -839,13 +968,13 @@
     const sheet = $("#sheet");
     sheet.hidden = false;
     renderSheet(id);
-    if (map) setTimeout(() => map.invalidateSize(), 50);
+    if (map) setTimeout(() => map.resize(), 50);
   }
 
   function closeSheet() {
     $("#sheet").hidden = true;
     state.selected = null;
-    routeLayer && routeLayer.clearLayers();
+    clearRoute();
     document.querySelectorAll(".card.sel, .pin-wrap.sel").forEach(n => n.classList.remove("sel"));
     try { history.replaceState(null, "", location.pathname + location.search); } catch (e) { /* bỏ qua */ }
   }
@@ -907,7 +1036,7 @@
     fillPanel();
     fill(body, 
       el("div", { class: "sh-head" },
-        el("div", { style: "flex:1;min-width:0" }, el("h2", { id: "shName" }, c.name), el("p", { class: "sh-sub" }, c.address + ", " + c.area)),
+        el("div", { style: "flex:1;min-width:0" }, el("h2", { id: "shName" }, c.name), el("p", { class: "sh-sub" }, c.address + ", " + c.area), c.ward ? el("p", { class: "sh-sub ward-name" }, "Thuộc " + c.ward + " (đơn vị hành chính mới)") : null),
         el("button", { class: "sh-close", type: "button", "aria-label": "Đóng", onclick: closeSheet, html: ICONS.close })),
       el("dl", { class: "sh-grid" },
         stat("Điểm Google", c.rating ? "★ " + fmtNum(c.rating) : "Chưa có", c.rating ? c.reviews + " review" : null),
@@ -950,11 +1079,11 @@
         tog, ol);
     }).catch(() => {
       if (seq !== routeSeq) return;
-      routeLayer && routeLayer.clearLayers();
+      clearRoute();
       const km = haversine(origin, c) * ROAD_FACTOR;
       fill($("#routeBox"), el("p", { class: "muted" }, `Chưa tải được đường đi. Ước tính khoảng ${fmtKm(km)} từ ${origin.name}. Mở Google Maps ở dưới để có đường chi tiết.`),
         el("button", { class: "btn", type: "button", onclick: () => loadRoutes(c, origin) }, "Thử tìm đường lại"));
-      if (map) map.flyTo([c.lat, c.lng], 15, { duration: reduceMotion() ? 0 : 0.8 });
+      if (map) map.flyTo({ center: [c.lng, c.lat], zoom: 15.5, duration: reduceMotion() ? 0 : 800 });
     });
   }
 
@@ -963,7 +1092,7 @@
     if (app.dataset.view === v) return;
     app.dataset.view = v;
     document.querySelectorAll(".viewswitch button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.view === v)));
-    if (v === "map" && map) setTimeout(() => map.invalidateSize(), 60);
+    if (v === "map" && map) setTimeout(() => map.resize(), 60);
   }
 
   // ---------- chọn khu vực ----------

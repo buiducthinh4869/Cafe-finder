@@ -232,15 +232,19 @@ input:not([type]), input[type=search], textarea { width: 100%; color: var(--phin
 
 /* ---------- bản đồ ---------- */
 #map { position: absolute; inset: 0; background: var(--paper); }
-.leaflet-container { font: inherit; }
-.leaflet-control-attribution { font-size: 11px; }
+.maplibregl-map { font: inherit; }
+.maplibregl-ctrl-attrib { font-size: 11px; }
+.maplibregl-ctrl-group { border-radius: 12px !important; box-shadow: var(--e-2) !important; overflow: hidden; }
+.maplibregl-ctrl-group button { width: 40px !important; height: 40px !important; }
+.map-fail { position: absolute; inset: 0; display: grid; place-items: center; padding: 24px; }
+.ward-name { font-size: 12.5px; color: var(--shutter); margin-top: 2px; }
 .map-tools { position: absolute; z-index: 500; right: 14px; top: 14px; display: flex; flex-direction: column; gap: 8px; }
 .mtool { width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 12px; background: var(--surface); color: var(--phin); box-shadow: var(--e-2); transition: background var(--t-fast), transform var(--t-fast); }
 .mtool:active { transform: scale(.94); }
 .mtool svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .mtool[aria-pressed="true"] { background: var(--shutter); color: var(--on-shutter); }
 .pick-hint { position: absolute; z-index: 500; left: 50%; top: 14px; transform: translateX(-50%); margin: 0; background: var(--phin); color: var(--paper); padding: 9px 14px; border-radius: 12px; font-size: 14px; box-shadow: var(--e-2); max-width: calc(100% - 120px); text-align: center; }
-.map-picking .leaflet-container { cursor: crosshair; }
+.map-picking .maplibregl-canvas-container, .map-picking .maplibregl-canvas { cursor: crosshair !important; }
 .legend { position: absolute; z-index: 500; left: 12px; bottom: 24px; pointer-events: none; display: flex; gap: 10px; background: var(--surface); padding: 6px 10px; border-radius: 10px; font-size: 12px; box-shadow: var(--e-1); color: var(--muted); }
 .legend span { display: inline-flex; align-items: center; gap: 4px; }
 .lg { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
@@ -248,7 +252,8 @@ input:not([type]), input[type=search], textarea { width: 100%; color: var(--phin
 @media (max-width: 1023.98px) { .legend { bottom: 92px; } }
 
 /* ghim quán */
-.pin-wrap { background: none; border: 0; }
+.pin-wrap { background: none; border: 0; cursor: pointer; }
+.pin-wrap.is-dot { z-index: 1; }
 .pin { position: relative; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50% 50% 50% 4px; transform: rotate(-45deg); background: var(--shutter); color: #fff; border: 2px solid #fff; box-shadow: 0 2px 6px rgba(0, 0, 0, .3); transition: transform var(--t-med) var(--ease-spring), background var(--t-fast); }
 .pin b { transform: rotate(45deg); font: 700 12px/1 "Be Vietnam Pro", sans-serif; }
 .pin.mid { background: #c9971f; }
@@ -265,15 +270,10 @@ input:not([type]), input[type=search], textarea { width: 100%; color: var(--phin
 @keyframes pulse { from { opacity: .9; transform: scale(.8); } to { opacity: 0; transform: scale(1.5); } }
 
 /* ghim xuất phát */
-.org-wrap { background: none; border: 0; }
+.org-wrap { background: none; border: 0; position: relative; width: 22px; height: 22px; }
 .org { width: 22px; height: 22px; border-radius: 50%; background: #2563eb; border: 3px solid #fff; box-shadow: 0 0 0 6px rgba(37, 99, 235, .22), 0 2px 6px rgba(0, 0, 0, .3); cursor: grab; }
 .org-label { position: absolute; left: 28px; top: 0; white-space: nowrap; background: var(--surface); color: var(--phin); padding: 2px 8px; border-radius: 8px; font-size: 12.5px; font-weight: 600; box-shadow: var(--e-1); }
 
-/* tuyến đường tự vẽ */
-.route-casing { stroke: #fff; }
-.route-line { stroke: #2563eb; stroke-dasharray: var(--len, 4000); stroke-dashoffset: var(--len, 4000); animation: draw 1100ms var(--ease-out) forwards; }
-@keyframes draw { to { stroke-dashoffset: 0; } }
-@media (prefers-color-scheme: dark) { .route-casing { stroke: #0b1210; } .route-line { stroke: #6ea8ff; } }
 
 /* ---------- ngăn chi tiết ---------- */
 .sheet { position: absolute; z-index: 700; background: var(--surface); box-shadow: var(--e-2); display: flex; flex-direction: column; }
@@ -357,6 +357,5 @@ dialog h3 { font-size: 21px; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; animation-delay: 0ms !important; transition-duration: 1ms !important; }
-  .route-line { stroke-dasharray: none; }
   ::view-transition-group(*) { animation: none !important; }
 }

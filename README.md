@@ -30,7 +30,7 @@ Bảo Claude đọc sheet feedback. Claude sẽ chỉnh trọng số mặc đị
 
 ## Khi cập nhật code
 
-Leaflet nằm trong `vendor/leaflet` (không phụ thuộc CDN). Nền bản đồ của CARTO dựa trên OpenStreetMap.
+Bản đồ vẽ bằng MapLibre GL 4.7.1 (`vendor/maplibre`, không phụ thuộc CDN) trên nền vector `positron` của OpenFreeMap (dữ liệu OpenStreetMap, không cần key, không giới hạn), được tô lại theo màu của web, giống cách làm ở trang housing.html. `data/wards_hn.json` là ranh giới 125 phường, xã mới của Hà Nội sau 1/7/2025 (từ ThangLeQuoc/vietnamese-provinces-database, MIT); mỗi quán có trường `ward` tính sẵn bằng điểm trong đa giác.
 
 Muốn bản nhúng Google Maps chỉ đường đúng theo xe đạp, đi bộ: tạo key Maps Embed API (miễn phí) trên Google Cloud, giới hạn key theo tên miền `buiducthinh4869.github.io`, rồi dán vào `GOOGLE_MAPS_EMBED_KEY` trong `config.js`. Không có key web vẫn chạy bình thường.
 
