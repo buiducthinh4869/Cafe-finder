@@ -117,7 +117,7 @@
     ranges: LS.get("cf_ranges", {}),
     custom: null,
     locating: false,
-    f: { openNow: false, onlyNew: false, comfySeat: false, cheap: false, showHidden: false },
+    f: { catCafe: false, openNow: false, onlyNew: false, comfySeat: false, cheap: false, showHidden: false },
     sort: "fit",
     remoteOk: false,
     selected: null,
@@ -263,7 +263,8 @@
     let s = 0;
 
     const work = c.work != null ? c.work : (c.myScore ? c.myScore / 2 : 3);
-    s += 0.35 * (work / 5);
+    if (ctx.cat && c.cat) s += 0.35 * (c.cat.care / 5) + 0.05 * (work / 5);
+    else s += 0.35 * (work / 5);
 
     if (c.rating) {
       const rel = c.reviews / (c.reviews + 40);
@@ -311,13 +312,15 @@
     const weights = learnedWeights(signals);
     if (!origin) return { rows: [], all: [], origin: null, range: 0, weights, needArea: true, signals };
     const range = state.ranges[state.mode] || m.def;
-    const ctx = { signals, weights, near: m.near };
+    const ctx = { signals, weights, near: m.near, cat: state.f.catCafe };
     const visitedByFb = new Set(state.feedback.filter(f => f.type === "feedback" && f.stars).map(f => f.place_id));
 
     let all = state.cafes.map(c => Object.assign({}, c, withDistance(c, origin)));
     all = all.map(c => Object.assign(c, scoreCafe(c, ctx), { beenThere: c.visited || visitedByFb.has(c.id), open: openStatus(c.hours) }));
     const everything = all;
     if (!state.f.showHidden) all = all.filter(c => !(c.sig && c.sig.hide));
+    // Cafe mèo: bật thì chỉ hiện quán mèo; tắt thì chỉ giữ quán mèo nào cũng hợp làm việc (work >= 3).
+    all = state.f.catCafe ? all.filter(c => c.cat) : all.filter(c => !c.cat || (c.work || 0) >= 3);
     if (state.f.onlyNew) all = all.filter(c => !c.beenThere);
     if (state.f.openNow) all = all.filter(c => c.open !== false);
     if (state.f.comfySeat) all = all.filter(c => c.seatEff && c.seatEff.score >= 4);
@@ -332,8 +335,8 @@
     };
     rows.sort(sorters[state.sort] || sorters.fit);
     const inRange = rows.length;
-    if (m.near && inRange < MIN_RESULTS) {
-      const extra = all.filter(c => c.km > range).sort((a, b) => a.km - b.km).slice(0, MIN_RESULTS - inRange);
+    if (m.near && (inRange < MIN_RESULTS || state.f.catCafe)) {
+      const extra = all.filter(c => c.km > range).sort((a, b) => a.km - b.km).slice(0, state.f.catCafe ? 99 : MIN_RESULTS - inRange);
       extra.forEach(c => { c.beyond = true; });
       rows = rows.concat(extra);
     }
@@ -362,7 +365,7 @@
       const o = Object.assign({}, c, withDistance(c, origin));
       Object.assign(o, scoreCafe(o, ctx), { beenThere: c.visited || visitedByFb.has(c.id) });
       return o;
-    }).filter(c => !(c.sig && c.sig.hide) && !exclude.has(c.id) && c.km <= 14 &&
+    }).filter(c => !(c.sig && c.sig.hide) && !exclude.has(c.id) && c.km <= 14 && !(c.cat && (c.work || 0) < 3) &&
       ((c.work || 0) >= 3 || (c.myScore || 0) >= 8 || (c.rating || 0) >= 4.7) &&
       !(c.sig && c.sig.stars.length && Math.max(...c.sig.stars) <= 2));
     cands.forEach(c => {
@@ -466,7 +469,7 @@
       const cards = [];
       rows.forEach((c, i) => {
         if (c.beyond && (i === 0 || !rows[i - 1].beyond)) {
-          cards.push(el("p", { class: "hint" }, inRange
+          cards.push(el("p", { class: "hint" }, state.f.catCafe ? `Các quán cafe mèo khác ngoài ${fmtKm(range)}, xếp từ gần đến xa.` : inRange
             ? `Chỉ có ${inRange} quán trong ${fmtKm(range)}. Dưới đây là các quán gần nhất ngoài bán kính.`
             : `Chưa có quán nào trong ${fmtKm(range)}. Dưới đây là các quán gần nhất.`));
         }
@@ -477,7 +480,9 @@
       const openN = rows.filter(c => c.open === true).length;
       $("#count").textContent = `${inRange} quán`;
       const best = rows[0];
-      $("#summary").textContent = m.near
+      $("#summary").textContent = state.f.catCafe
+        ? `${rows.length} quán cafe mèo, ${inRange} quán trong ${fmtKm(range)} quanh ${origin.name}. Mèo được chăm tốt nhất gần đây: ${best.name}.`
+        : m.near
         ? `${inRange} quán trong ${fmtKm(range)} quanh ${origin.name}, ${openN} quán đang mở. Hợp nhất lúc này: ${best.name}.`
         : `${inRange} quán cách ${origin.name} từ 10 đến ${fmtKm(range)}. Hợp nhất: ${best.name}.`;
     }
@@ -528,6 +533,7 @@
     const badges = [];
     if (c.beenThere) badges.push(el("span", { class: "badge me" }, c.myScore ? "Đã đi, " + fmtNum(c.myScore) + "/10" : "Đã đi"));
     if ((c.source || "").startsWith("claude-2026-11-28")) badges.push(el("span", { class: "badge new" }, "Mới thêm"));
+    if (c.cat) badges.push(el("span", { class: "badge cat" }, "🐈 Cafe mèo"));
     if (c.approx) badges.push(el("span", { class: "badge warn", title: "Vị trí đặt theo địa chỉ, có thể lệch vài chục mét" }, "Vị trí gần đúng"));
     for (const k of c.feats) {
       const w = FEATURES[k] ? FEATURES[k].w : 0;
@@ -549,7 +555,7 @@
       ),
       factList(c),
       el("div", { class: "badges" }, badges),
-      el("p", { class: "why" }, reasonText(c)),
+      c.cat ? catBox(c) : el("p", { class: "why" }, reasonText(c)),
       c.note ? el("p", { class: "note" }, c.note) : null,
       c.myNote ? el("p", { class: "note" }, "Ghi chú: " + c.myNote) : null,
       fbs.length ? el("div", { class: "fb-list" }, fbs.map(f =>
@@ -564,6 +570,15 @@
       )
     );
     return art;
+  }
+
+  function catBox(c) {
+    const k = c.cat;
+    return el("div", { class: "cat-box" },
+      el("b", {}, "🐈 " + k.count + " · mèo được chăm " + k.care + "/5 "), pips(k.care),
+      el("span", {}, k.fee + "."),
+      k.rules ? el("span", {}, "Quy định: " + k.rules + ".") : null,
+      k.warn ? el("span", { class: "cat-warn" }, "Lưu ý: " + k.warn + ".") : null);
   }
 
   const chipLabel = k => (CHIPS_POS.concat(CHIPS_NEG).find(x => x[0] === k) || [k, k])[1];
@@ -1022,6 +1037,7 @@
         fill(panelHost, 
           seat ? el("div", { class: "seat-box" }, el("b", {}, "Ghế ngồi: " + seat.type + " (" + seat.score + "/5)"), seat.note || (seat.src === "feedback" ? "Theo feedback của hai bạn." : "")) :
             el("div", { class: "seat-box" }, el("b", {}, "Chưa có thông tin về ghế"), "Nếu đã ngồi thử, chọn Ghế êm hoặc Ghế cứng trong Feedback để web nhớ."),
+          c.cat ? catBox(c) : null,
           c.note ? el("p", { class: "note" }, c.note) : null,
           c.myNote ? el("p", { class: "note" }, "Ghi chú: " + c.myNote) : null,
           c.tags && c.tags.length ? el("div", { class: "badges" }, c.tags.map(t => el("span", { class: "badge" }, t))) : null,
@@ -1043,7 +1059,7 @@
         stat("Điểm Google", c.rating ? "★ " + fmtNum(c.rating) : "Chưa có", c.rating ? c.reviews + " review" : null),
         stat("Giá đồ uống", c.price || "Chưa rõ", c.priceLevel ? ["", "Rẻ", "Vừa", "Cao"][c.priceLevel] : null),
         stat("Giờ mở cửa", c.hours || "Chưa rõ", c.open === true ? "Đang mở" : c.open === false ? "Đang đóng" : null),
-        stat("Điểm hợp", Math.round(clamp(c.score, 0, 1) * 100) + "/100", c.beenThere ? (c.myScore ? "Hai bạn chấm " + fmtNum(c.myScore) + "/10" : "Đã đi") : "Chưa đi")),
+        c.cat && state.f.catCafe ? stat("Mèo được chăm", c.cat.care + "/5", "theo review gần đây") : stat("Điểm hợp", Math.round(clamp(c.score, 0, 1) * 100) + "/100", c.beenThere ? (c.myScore ? "Hai bạn chấm " + fmtNum(c.myScore) + "/10" : "Đã đi") : "Chưa đi")),
       el("div", { class: "travel" }, modesRow, routeBox),
       tabs, panelHost,
       el("div", { class: "sh-actions" },

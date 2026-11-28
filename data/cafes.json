@@ -4176,6 +4176,1152 @@
    "lng": 105.8256,
    "id": "new-caffe-doppio",
    "ward": "Phường Tây Hồ"
+  },
+  {
+   "id": "ChIJddjYdLqtNTERP_uULPnvouc",
+   "name": "Oleoleo Coffee Books & Cats (Trúc Bạch)",
+   "area": "Ba Đình (Trúc Bạch)",
+   "address": "63 P. Trúc Bạch, Ba Đình",
+   "lat": 21.0478126,
+   "lng": 105.8416094,
+   "rating": null,
+   "reviews": 0,
+   "hours": "8:30–22:30",
+   "phone": "0942 494 899",
+   "work": 3,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Quán mèo kèm sách cạnh hồ Trúc Bạch. Review khen mèo sạch, quấn người, không gian yên tĩnh đủ để đọc sách hay làm việc nhẹ.",
+   "features": [
+    "vang",
+    "view_ho"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "35–100k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Ba Đình",
+   "cat": {
+    "count": "khoảng 10 bé",
+    "fee": "Không thu vé, chỉ gọi đồ uống",
+    "care": 5,
+    "rules": "Không bế mèo khi mèo không muốn",
+    "warn": ""
+   }
+  },
+  {
+   "id": "ChIJh9cTW3irNTERYFdO_L-aZjs",
+   "name": "Oleoleo Coffee Books & Cats (Xuân La)",
+   "area": "Tây Hồ (Xuân La)",
+   "address": "14/76 Ng. 28 Xuân La, Tây Hồ",
+   "lat": 21.0665825,
+   "lng": 105.8085223,
+   "rating": null,
+   "reviews": 0,
+   "hours": "8:30–22:30",
+   "phone": "0942 494 899",
+   "work": 3,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Nhà 3 tầng, mèo ở tầng 2, tầng 1 có khu không mèo yên tĩnh cho sinh viên mang laptop. Có tô tượng, board game.",
+   "features": [
+    "vang"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "35–60k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Tây Hồ",
+   "cat": {
+    "count": "khoảng 10 bé",
+    "fee": "Không thu vé, chỉ gọi đồ uống",
+    "care": 5,
+    "rules": "Bấm chuông khi đến; không mang mèo riêng vào",
+    "warn": "Cầu thang lên tầng mèo khá dốc"
+   }
+  },
+  {
+   "id": "ChIJd5fUW9irNTERvqA5uIlIqpk",
+   "name": "Oleoleo Coffee & Cats (Nguyễn Chí Thanh)",
+   "area": "Đống Đa (Láng)",
+   "address": "5T2 Ngõ 62 Nguyễn Chí Thanh, Đống Đa",
+   "lat": 21.0218258,
+   "lng": 105.8070627,
+   "rating": null,
+   "reviews": 0,
+   "hours": "8:30–22:30",
+   "phone": "0379 622 510",
+   "work": 3,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Gần Chùa Láng. Nhiều góc nhỏ ấm cúng, có sách và board game, bán snack cho mèo (nên đến sớm).",
+   "features": [
+    "vang",
+    "ban_chat"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "35–60k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Láng",
+   "cat": {
+    "count": "nhiều bé",
+    "fee": "Không thu vé, chỉ gọi đồ uống",
+    "care": 4,
+    "rules": "",
+    "warn": "Không gian hơi chật, nằm trong ngõ"
+   }
+  },
+  {
+   "id": "ChIJ-5xSWRGrNTERGkPZdtLI0jw",
+   "name": "Geisha Cat Cafe",
+   "area": "Tây Hồ (Nguyễn Hoàng Tôn)",
+   "address": "23 Nguyễn Hoàng Tôn, Tây Hồ",
+   "lat": 21.0700673,
+   "lng": 105.8096862,
+   "rating": null,
+   "reviews": 0,
+   "hours": "10:00–22:00",
+   "phone": "0387 415 056",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Quán mèo đông mèo nhất Hà Nội: Ragdoll, Maine Coon, Sphynx, Bengal, Anh lông ngắn. 3 tầng khoảng 180m², sạch, không mùi.",
+   "features": [
+    "rong",
+    "dieu_hoa"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "Vé 79k (T2–T6), 99k (T7–CN)",
+   "priceLevel": 3,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Tây Hồ",
+   "cat": {
+    "count": "hơn 20 bé, nhiều giống",
+    "fee": "Vé vào cửa theo người; đồ uống khá đắt",
+    "care": 4,
+    "rules": "Chỉ nhận khách từ 12 tuổi",
+    "warn": "Mèo chủ yếu tìm người cầm snack"
+   }
+  },
+  {
+   "id": "ChIJaW_eDKOrNTERj0LxLvyrEJc",
+   "name": "Meo Haus Cat Cafe",
+   "area": "Ba Đình (Yên Ninh)",
+   "address": "19 Ngõ Yên Ninh, Ba Đình",
+   "lat": 21.0428805,
+   "lng": 105.8449121,
+   "rating": null,
+   "reviews": 0,
+   "hours": "",
+   "phone": "0397 471 933",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Mèo cứu hộ, hợp tác với nhóm cứu hộ và cho nhận nuôi. Review khen sạch, không mùi. Mèo ở tầng 2 và 3.",
+   "features": [
+    "vang"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "Combo 90–100k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Ba Đình",
+   "cat": {
+    "count": "nhiều bé, có bé nhận nuôi được",
+    "fee": "Combo gồm đồ uống (trà refill) và tráng miệng, ngồi không giới hạn",
+    "care": 5,
+    "rules": "Đọc nội quy chơi với mèo trước khi lên tầng",
+    "warn": "Một số bé nhát"
+   }
+  },
+  {
+   "id": "ChIJlyixFbOrNTERC-RlN1sueTQ",
+   "name": "Tiệm Cà Phê Mèo JennyMiaw (Đường Láng)",
+   "area": "Đống Đa (Láng)",
+   "address": "1144 Đường Láng, Đống Đa",
+   "lat": 21.0255174,
+   "lng": 105.7984388,
+   "rating": null,
+   "reviews": 0,
+   "hours": "9:00–22:30",
+   "phone": "0327 041 340",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Gần Chùa Láng. Munchkin, Ragdoll, Maine Coon, Bengal, Xiêm. Có spa cho thú cưng và board game.",
+   "features": [
+    "dieu_hoa"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "Vé khoảng 85k/3 giờ",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Láng",
+   "cat": {
+    "count": "hơn 30 bé, nhiều giống",
+    "fee": "Vé gồm đồ uống và snack không giới hạn",
+    "care": 3,
+    "rules": "",
+    "warn": "Review trái chiều về vệ sinh phòng mèo; giờ đông có trẻ em ồn"
+   }
+  },
+  {
+   "id": "ChIJd1mef0ytNTERnUMMptqPLKk",
+   "name": "JennyMiaw Catcafe 2 (Nguyễn Ngọc Nại)",
+   "area": "Thanh Xuân (Phương Liệt)",
+   "address": "86 Nguyễn Ngọc Nại, Thanh Xuân",
+   "lat": 20.9995659,
+   "lng": 105.8246477,
+   "rating": null,
+   "reviews": 0,
+   "hours": "9:00–22:30",
+   "phone": "0327 041 340",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Chi nhánh 2 của JennyMiaw. Review khen mèo ngoan, đồ uống ngon.",
+   "features": [],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "Vé khoảng 85k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Phương Liệt",
+   "cat": {
+    "count": "nhiều bé",
+    "fee": "Vé gồm đồ uống và snack",
+    "care": 4,
+    "rules": "",
+    "warn": ""
+   }
+  },
+  {
+   "id": "ChIJzwhl_pmrNTERCGrqCsWzRuw",
+   "name": "Katty Coffee",
+   "area": "Cầu Giấy (Yên Hòa)",
+   "address": "61 Nguyễn Bá Khoản, Cầu Giấy",
+   "lat": 21.0174678,
+   "lng": 105.8009847,
+   "rating": null,
+   "reviews": 0,
+   "hours": "8:00–22:00",
+   "phone": "0969 729 068",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Nhiều mèo, có nhà kính riêng cho mèo. Cuối tuần đông.",
+   "features": [
+    "dong"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "30–60k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Yên Hoà",
+   "cat": {
+    "count": "rất nhiều bé, có cả thỏ và chó",
+    "fee": "Gọi đồ uống là được lên tầng mèo; hỏi trước phụ phí",
+    "care": 3,
+    "rules": "",
+    "warn": "Đông và ồn giờ cao điểm, có review chê mùi"
+   }
+  },
+  {
+   "id": "ChIJubc5WhmtNTERCo31oi-GXIA",
+   "name": "Meowbook Café",
+   "area": "Đống Đa (Tây Sơn)",
+   "address": "116 Ng. 169 Tây Sơn, Đống Đa",
+   "lat": 21.0088167,
+   "lng": 105.8269605,
+   "rating": null,
+   "reviews": 0,
+   "hours": "8:30–22:30",
+   "phone": "0326 365 657",
+   "work": 3,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Quán mèo kèm sách cũ và board game. Tầng 2 rộng, hợp học bài. Cuối tuần đông.",
+   "features": [
+    "vang"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "30–90k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Kim Liên",
+   "cat": {
+    "count": "nhiều bé, có mèo chân ngắn",
+    "fee": "Không thu vé, chỉ gọi đồ uống",
+    "care": 3,
+    "rules": "Giữ trật tự để mèo không hoảng",
+    "warn": "Tầng 2 có review chê mùi; cuối ngõ dài và tối"
+   }
+  },
+  {
+   "id": "ChIJqw3VOvqrNTERy3WPpwoSzbs",
+   "name": "Tiệm Mèo Đọc Sách (Phan Văn Trường)",
+   "area": "Cầu Giấy (Dịch Vọng Hậu)",
+   "address": "5 Ng. 12 Phan Văn Trường, Cầu Giấy",
+   "lat": 21.0407175,
+   "lng": 105.7864523,
+   "rating": null,
+   "reviews": 0,
+   "hours": "8:30–22:30",
+   "phone": "0946 685 246",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Cùng chủ với Meowbook, gần chợ Nhà Xanh. Review khen mèo béo, thân thiện.",
+   "features": [],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "30–70k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Cầu Giấy",
+   "cat": {
+    "count": "nhiều bé mũm mĩm",
+    "fee": "Không thu vé, chỉ gọi đồ uống",
+    "care": 4,
+    "rules": "",
+    "warn": ""
+   }
+  },
+  {
+   "id": "new-tiem-meo-doc-sach-tqb",
+   "name": "Tiệm Mèo Đọc Sách (Tạ Quang Bửu)",
+   "area": "Hai Bà Trưng (Bách Khoa)",
+   "address": "108 Ng. 48 Tạ Quang Bửu, Hai Bà Trưng",
+   "lat": 21.0010359,
+   "lng": 105.8490064,
+   "rating": null,
+   "reviews": 0,
+   "hours": "",
+   "phone": "",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Chi nhánh trong khu tập thể Bách Khoa của chuỗi Tiệm Mèo Đọc Sách.",
+   "features": [],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "30–70k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Bạch Mai",
+   "cat": {
+    "count": "chưa rõ",
+    "fee": "Không thu vé, chỉ gọi đồ uống",
+    "care": 4,
+    "rules": "",
+    "warn": "Ít review, nên gọi hỏi giờ trước"
+   }
+  },
+  {
+   "id": "ChIJS8Mxl1qrNTER7whOpdROwT0",
+   "name": "Quán Kẻ Cót (cà phê mèo)",
+   "area": "Cầu Giấy (Yên Hòa)",
+   "address": "17 Ng. 113 Yên Hòa, Cầu Giấy",
+   "lat": 21.0225463,
+   "lng": 105.7947132,
+   "rating": null,
+   "reviews": 0,
+   "hours": "8:00–23:00",
+   "phone": "0936 140 570",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Không gian kiểu vườn nhiều cây, cũ và yên. Mèo ít nhưng thân thiện.",
+   "features": [
+    "vang",
+    "ngoai_troi"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "30–70k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Yên Hoà",
+   "cat": {
+    "count": "5–6 bé",
+    "fee": "Không thu vé, chỉ gọi đồ uống",
+    "care": 4,
+    "rules": "",
+    "warn": ""
+   }
+  },
+  {
+   "id": "ChIJKZmcMoarNTERfjcqWR1bk1Y",
+   "name": "Ổ Mèo Tea House",
+   "area": "Đống Đa (Nam Thành Công)",
+   "address": "108 C1 Hoàng Ngọc Phách, Đống Đa",
+   "lat": 21.0150628,
+   "lng": 105.8125585,
+   "rating": null,
+   "reviews": 0,
+   "hours": "9:00–22:00",
+   "phone": "0387 832 235",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Mèo quấn người, hay nằm ngủ trên đùi khách. Có bán đồ cho mèo.",
+   "features": [],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "30–55k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Láng",
+   "cat": {
+    "count": "nhiều bé",
+    "fee": "Gọi đồ uống, được tặng snack cho mèo",
+    "care": 4,
+    "rules": "",
+    "warn": "Nên xem fanpage trước khi đi"
+   }
+  },
+  {
+   "id": "ChIJffwSFEytNTERxV6rpq0H4Fk",
+   "name": "Ga Kafe",
+   "area": "Đống Đa (Đặng Văn Ngữ)",
+   "address": "8 Ng. 75 Đặng Văn Ngữ, Đống Đa",
+   "lat": 21.0089134,
+   "lng": 105.8308454,
+   "rating": null,
+   "reviews": 0,
+   "hours": "9:00–23:00",
+   "phone": "0848 924 222",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Nhà có sân vườn sau, đồ uống pha kỹ, yên tĩnh. Hợp ngồi chill hơn là đi chơi mèo.",
+   "features": [
+    "vang",
+    "dieu_hoa"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "35–60k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Kim Liên",
+   "cat": {
+    "count": "vài bé, thả rông",
+    "fee": "Không thu vé",
+    "care": 3,
+    "rules": "",
+    "warn": "Mèo hay đi chơi, có lúc đến không gặp"
+   }
+  },
+  {
+   "id": "ChIJfTCL6ZatNTERupi_Eab2hwQ",
+   "name": "Gác Miên",
+   "area": "Đống Đa (Khương Thượng)",
+   "address": "A8 Ng. 1A Tôn Thất Tùng, Đống Đa",
+   "lat": 21.0043844,
+   "lng": 105.8308999,
+   "rating": null,
+   "reviews": 0,
+   "hours": "9:00–22:30",
+   "phone": "0942 455 515",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Gác nhỏ vintage trong khu tập thể, yên, giá rẻ. Hợp ngày mát.",
+   "features": [
+    "vang",
+    "nong"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "30–55k",
+   "priceLevel": 1,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Kim Liên",
+   "cat": {
+    "count": "vài bé",
+    "fee": "Không thu vé",
+    "care": 4,
+    "rules": "",
+    "warn": "Không có điều hòa; tầng 3 cuối hành lang, khó tìm"
+   }
+  },
+  {
+   "id": "ChIJ-_X6bxOrNTERSpNgZvBnf-I",
+   "name": "Bastet's Home CS2 (Trung Phụng)",
+   "area": "Đống Đa (Khâm Thiên)",
+   "address": "B8 TT B42, ngõ Cống Trắng, Đống Đa",
+   "lat": 21.0176215,
+   "lng": 105.8363226,
+   "rating": null,
+   "reviews": 0,
+   "hours": "9:00–22:30",
+   "phone": "0774 366 866",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Nhà 3 tầng rộng, rất nhiều mèo, nhiều sinh viên.",
+   "features": [
+    "rong"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "30–50k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Văn Miếu - Quốc Tử Giám",
+   "cat": {
+    "count": "hơn 20 bé",
+    "fee": "Không thu vé; có bán snack cho mèo",
+    "care": 3,
+    "rules": "Bỏ giày khi lên tầng 2, 3",
+    "warn": "Có review phản ánh mèo ốm và vệ sinh kém"
+   }
+  },
+  {
+   "id": "ChIJO_sgcACrNTERydbAMQOVCjI",
+   "name": "Ban Công Nam Đồng (Cafe Mèo)",
+   "area": "Đống Đa (Nam Đồng)",
+   "address": "P217, tầng 2, cầu thang 3, tập thể B1 Trần Hữu Tước",
+   "lat": 21.012916,
+   "lng": 105.8295449,
+   "rating": null,
+   "reviews": 0,
+   "hours": "",
+   "phone": "0985 858 019",
+   "work": 1,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Quán tí hon trong tập thể cũ, ban công nhìn hồ. Lên cầu thang 3, tầng 2, rẽ trái đến căn gần cuối.",
+   "features": [
+    "vang",
+    "view_ho"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "khoảng 30k",
+   "priceLevel": 1,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Đống Đa",
+   "cat": {
+    "count": "khoảng 5 bé cứu hộ",
+    "fee": "Không thu vé",
+    "care": 4,
+    "rules": "",
+    "warn": "Bàn ghế thấp, không có biển hiệu"
+   }
+  },
+  {
+   "id": "ChIJ6UxdNwCtNTERaMgGs9whZcQ",
+   "name": "Bastet's Home CS3 (Tân Mai)",
+   "area": "Hoàng Mai (Tân Mai)",
+   "address": "43 Ngách 147/2 Tân Mai, Hoàng Mai",
+   "lat": 20.9823232,
+   "lng": 105.8506856,
+   "rating": null,
+   "reviews": 0,
+   "hours": "8:00–22:30",
+   "phone": "0794 201 653",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Mở 4/2025. Review khen mèo khỏe hơn các quán khác, nhân viên nhiệt tình.",
+   "features": [],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "khoảng 40k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Hoàng Mai",
+   "cat": {
+    "count": "nhiều bé to, béo",
+    "fee": "Không thu vé khi gọi đồ",
+    "care": 5,
+    "rules": "Không bế mèo",
+    "warn": "Mèo hay trộm đồ ăn trên bàn"
+   }
+  },
+  {
+   "id": "ChIJ35xy_C9TNDERPljisYEDGxM",
+   "name": "Bastet's Home (Hà Đông)",
+   "area": "Hà Đông (Nguyễn Trãi)",
+   "address": "34 Trưng Nhị, Hà Đông",
+   "lat": 20.9706221,
+   "lng": 105.778642,
+   "rating": null,
+   "reviews": 0,
+   "hours": "9:00–22:30",
+   "phone": "",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Quán mèo lâu năm nhất Hà Nội (từ 2014), nhiều tầng, nhiều giống.",
+   "features": [
+    "rong"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "30–45k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Hà Đông",
+   "cat": {
+    "count": "khoảng 40 bé",
+    "fee": "Không thu vé",
+    "care": 3,
+    "rules": "Chơi với mèo ở khu riêng",
+    "warn": "Vài bé sổ mũi theo review"
+   }
+  },
+  {
+   "id": "ChIJGZP_PQCtNTERbu9dGN4hRBs",
+   "name": "Goodmeo Cafe & Meow",
+   "area": "Hà Đông (Làng Việt kiều Châu Âu)",
+   "address": "BT05, 16B1 Làng Việt kiều Châu Âu, Hà Đông",
+   "lat": 20.9851983,
+   "lng": 105.7844099,
+   "rating": null,
+   "reviews": 0,
+   "hours": "9:00–22:00",
+   "phone": "0387 008 822",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Mặt đường, rộng, sáng. Tầng 1 ngồi uống, tầng 2 chơi mèo. Có spa và khách sạn thú cưng.",
+   "features": [
+    "rong"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "Combo khoảng 86k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Hà Đông",
+   "cat": {
+    "count": "nhiều bé, nhiều mèo chân ngắn",
+    "fee": "Vé lên tầng 2 kèm đồ uống; có ngày miễn vé T2–T4",
+    "care": 3,
+    "rules": "Sát khuẩn tay trước khi chạm mèo",
+    "warn": "Phòng mèo nhiều lông"
+   }
+  },
+  {
+   "id": "ChIJ-9u3KtZTNDERrdvZ4i_iKFU",
+   "name": "Cat Cafe Mocha (AEON Mall Hà Đông)",
+   "area": "Hà Đông (AEON Mall)",
+   "address": "Tầng 2 AEON Mall Hà Đông, cổng 12, Dương Nội",
+   "lat": 20.9886802,
+   "lng": 105.7508245,
+   "rating": null,
+   "reviews": 0,
+   "hours": "10:00–22:00",
+   "phone": "0962 325 490",
+   "work": 3,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Chuỗi Nhật hơn 40 cửa hàng. Sạch, sofa êm, có chăn, sách, ổ sạc. Mèo ăn lúc 11:00 và 20:30.",
+   "features": [
+    "rong",
+    "dieu_hoa",
+    "o_dien"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "Vé theo thời gian, từ 30 phút",
+   "priceLevel": 3,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Dương Nội",
+   "cat": {
+    "count": "nhiều bé, nhiều giống",
+    "fee": "Vé tính theo thời gian, kèm đồ uống tự chọn không giới hạn",
+    "care": 4,
+    "rules": "Trẻ dưới 7 tuổi cần người lớn đi kèm",
+    "warn": "Cuối tuần mở từ 9:00"
+   }
+  },
+  {
+   "id": "ChIJmVhTM1ytNTER_DCDrhqSZOk",
+   "name": "La Chérie Tea & Coffee",
+   "area": "Hà Đông (Văn Quán)",
+   "address": "46 TT4A KĐT Văn Quán, Hà Đông",
+   "lat": 20.9725407,
+   "lng": 105.7883231,
+   "rating": null,
+   "reviews": 0,
+   "hours": "",
+   "phone": "0828 891 993",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Nhà 3 tầng nhiều mèo, giá rẻ. Có bảng ghi tính cách từng bé.",
+   "features": [],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "30–50k",
+   "priceLevel": 1,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Hà Đông",
+   "cat": {
+    "count": "gần 30 bé",
+    "fee": "Không thu vé",
+    "care": 3,
+    "rules": "",
+    "warn": "Có review chê mùi; đông sau giờ tan học"
+   }
+  },
+  {
+   "id": "ChIJIW5YVABTNDER6jCH_af0GX0",
+   "name": "Meowtopia Cafe",
+   "area": "Nam Từ Liêm (Đại Mỗ)",
+   "address": "10 Sa Đôi, Nam Từ Liêm",
+   "lat": 20.9942477,
+   "lng": 105.761427,
+   "rating": null,
+   "reviews": 0,
+   "hours": "9:00–22:00",
+   "phone": "0973 060 090",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Rộng, nhiều chỗ chơi với mèo, review nói mèo khỏe và không mùi.",
+   "features": [
+    "rong"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "35–60k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Đại Mỗ",
+   "cat": {
+    "count": "nhiều bé",
+    "fee": "Không thu vé",
+    "care": 4,
+    "rules": "",
+    "warn": ""
+   }
+  },
+  {
+   "id": "ChIJ6yCvLwCrNTERqCGHuvqmbT4",
+   "name": "Hà Nội Cat Coffee: Bad Cat",
+   "area": "Hoàn Kiếm (Tràng Thi)",
+   "address": "48B Tràng Thi, Hoàn Kiếm",
+   "lat": 21.0278677,
+   "lng": 105.8452738,
+   "rating": null,
+   "reviews": 0,
+   "hours": "10:00–21:00",
+   "phone": "0354 167 818",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Gần Hồ Gươm, trong ngõ hẹp. Mèo chơi nhiều nhất buổi sáng.",
+   "features": [
+    "ban_chat",
+    "nong"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "Combo 100k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Hoàn Kiếm",
+   "cat": {
+    "count": "khoảng chục bé, có Munchkin, Maine Coon",
+    "fee": "Combo gồm đồ uống, snack, tối đa 2 giờ",
+    "care": 2,
+    "rules": "",
+    "warn": "Review phàn nàn khay cát bẩn, phòng nóng, mèo uể oải"
+   }
+  },
+  {
+   "id": "ChIJxypbSHirNTERByN-eObT92I",
+   "name": "Hà Nội Cat Coffee: Good Cat Railway",
+   "area": "Hoàn Kiếm (Cửa Nam)",
+   "address": "29A Nguyễn Thái Học, Hoàn Kiếm",
+   "lat": 21.0285023,
+   "lng": 105.8421006,
+   "rating": null,
+   "reviews": 0,
+   "hours": "10:30–20:00",
+   "phone": "0354 167 818",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Cùng chủ Bad Cat, gần phố đường tàu. Review khen mèo sạch, chủ quán tốt.",
+   "features": [],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "Combo khoảng 100k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Cửa Nam",
+   "cat": {
+    "count": "vài bé",
+    "fee": "Combo như Bad Cat",
+    "care": 4,
+    "rules": "",
+    "warn": ""
+   }
+  },
+  {
+   "id": "ChIJt4Fm3NCrNTERzVSqjenl44w",
+   "name": "Cat Coffee Train Street",
+   "area": "Hoàn Kiếm (phố đường tàu)",
+   "address": "54 phố đường tàu, Hoàn Kiếm",
+   "lat": 21.0312103,
+   "lng": 105.8447913,
+   "rating": null,
+   "reviews": 0,
+   "hours": "7:30–22:30",
+   "phone": "0849 590 996",
+   "work": 1,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Quán gia đình ngay cạnh đường tàu, có đồ ăn, mèo con hay được đặt lên đùi khách.",
+   "features": [
+    "ngoai_troi",
+    "mat_duong"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "30–60k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Hoàn Kiếm",
+   "cat": {
+    "count": "6–8 bé",
+    "fee": "Không thu vé, gọi đồ ăn uống",
+    "care": 3,
+    "rules": "",
+    "warn": "Có review chê mùi cát"
+   }
+  },
+  {
+   "id": "ChIJ8QyUMQCrNTER3BJ8tmqsocM",
+   "name": "iPET Cafe (Thợ Nhuộm)",
+   "area": "Hoàn Kiếm (Cửa Nam)",
+   "address": "56 Thợ Nhuộm, Hoàn Kiếm",
+   "lat": 21.0252643,
+   "lng": 105.8457275,
+   "rating": null,
+   "reviews": 0,
+   "hours": "8:00–23:00",
+   "phone": "0966 141 653",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Nhà ống hẹp, mèo ở phòng tầng trên. Chủ thân thiện.",
+   "features": [],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "30–60k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Cửa Nam",
+   "cat": {
+    "count": "vài bé, có Maine Coon",
+    "fee": "Không thu vé",
+    "care": 4,
+    "rules": "",
+    "warn": ""
+   }
+  },
+  {
+   "id": "ChIJo5gL0zGtNTERXtnLxj9CDys",
+   "name": "Meow-cha time",
+   "area": "Hai Bà Trưng (Bạch Mai)",
+   "address": "6 Ngõ Giếng Mứt, Hai Bà Trưng",
+   "lat": 20.9979548,
+   "lng": 105.8498113,
+   "rating": null,
+   "reviews": 0,
+   "hours": "9:00–22:30",
+   "phone": "0353 196 238",
+   "work": 3,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Mở năm 2026, sạch, rộng, yên tĩnh, hợp học hoặc làm việc.",
+   "features": [
+    "vang"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "30–55k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Bạch Mai",
+   "cat": {
+    "count": "khoảng 5 bé",
+    "fee": "Không thu vé",
+    "care": 4,
+    "rules": "",
+    "warn": "Mèo hơi nhát"
+   }
+  },
+  {
+   "id": "ChIJz6W2nwSrNTERkkl2bxnNARI",
+   "name": "Cela Paw Premium (chó và mèo)",
+   "area": "Hai Bà Trưng (Lương Yên)",
+   "address": "01 Lương Yên, Hai Bà Trưng",
+   "lat": 21.0127504,
+   "lng": 105.8632065,
+   "rating": null,
+   "reviews": 0,
+   "hours": "8:30–22:00",
+   "phone": "0339 563 788",
+   "work": 1,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Trung tâm thú cưng lớn gần sông Hồng, thiên về chó.",
+   "features": [
+    "rong"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "chưa rõ",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Hai Bà Trưng",
+   "cat": {
+    "count": "phòng mèo riêng, chủ yếu là chó",
+    "fee": "Gọi đồ uống",
+    "care": 2,
+    "rules": "Bỏ giày khi vào",
+    "warn": "Review chê phòng mèo bừa bộn, phục vụ chậm"
+   }
+  },
+  {
+   "id": "ChIJN4kS9DOtNTER51rqu0--aXQ",
+   "name": "SIPPAWS Coffee",
+   "area": "Thanh Xuân (Khương Hạ)",
+   "address": "17 Ng. 29 Khương Hạ, Thanh Xuân",
+   "lat": 20.9918226,
+   "lng": 105.8158304,
+   "rating": null,
+   "reviews": 0,
+   "hours": "7:00–23:00",
+   "phone": "0904 768 931",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Ấm cúng, nhiều đồ handmade, có máy in ảnh lấy liền.",
+   "features": [
+    "ban_chat",
+    "nong"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "30–55k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Khương Đình",
+   "cat": {
+    "count": "vài bé",
+    "fee": "Không thu vé, giá như quán thường",
+    "care": 3,
+    "rules": "Không bế mèo",
+    "warn": "Phòng nhỏ, lúc đông chật và nóng"
+   }
+  },
+  {
+   "id": "ChIJJS-6UACpNTERNbcTYlpX1cM",
+   "name": "Cat Cafe (Ngọc Lâm)",
+   "area": "Long Biên (Bồ Đề)",
+   "address": "598 Ngọc Lâm, Long Biên",
+   "lat": 21.0498875,
+   "lng": 105.8816614,
+   "rating": null,
+   "reviews": 0,
+   "hours": "",
+   "phone": "0977 651 779",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Quán nhỏ trong khu dân cư bờ đông sông Hồng, review khen mèo ngoan, chủ nhiệt tình.",
+   "features": [],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "25–45k",
+   "priceLevel": 1,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Bồ Đề",
+   "cat": {
+    "count": "nhiều giống",
+    "fee": "Không thu vé",
+    "care": 4,
+    "rules": "",
+    "warn": "Ít review, nên gọi hỏi giờ"
+   }
+  },
+  {
+   "id": "ChIJT_mBRACpNTERlj29a0DtjRE",
+   "name": "HynOri Cat Café & Spa",
+   "area": "Gia Lâm (Eurowindow Twin Park)",
+   "address": "09 Ban Tím, Eurowindow Twin Park, Gia Lâm",
+   "lat": 21.0072786,
+   "lng": 105.9450179,
+   "rating": null,
+   "reviews": 0,
+   "hours": "9:00–22:00",
+   "phone": "0344 412 000",
+   "work": 2,
+   "tags": [
+    "cafe mèo"
+   ],
+   "note": "Có board game, giá sinh viên. Kiêm spa thú cưng.",
+   "features": [
+    "dieu_hoa"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28-meo",
+   "price": "39–59k",
+   "priceLevel": 1,
+   "seat": null,
+   "approx": false,
+   "ward": "Xã Gia Lâm",
+   "cat": {
+    "count": "nhiều bé, có cả chó",
+    "fee": "Gọi đồ uống; có vé riêng nếu chỉ chơi mèo",
+    "care": 4,
+    "rules": "",
+    "warn": "Vài bé sổ mũi do điều hòa"
+   }
   }
  ]
 }
