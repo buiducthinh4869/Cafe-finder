@@ -4,99 +4,146 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Hôm nay ngồi đâu?</title>
-  <meta name="description" content="Gợi ý quán cafe để làm việc quanh Hồ Tây, Chùa Láng và ngoại thành Hà Nội.">
+  <meta name="description" content="Gợi ý quán cafe để làm việc ở Hà Nội: bản đồ, chỉ đường, giá, điểm review và độ êm của ghế.">
+  <meta name="theme-color" content="#1e5245">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261107f">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="style.css?v=20261128a">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
 </head>
 <body>
-  <header class="top">
-    <div class="wrap">
-      <div class="hero">
-        <div class="hero-text">
+  <a class="skip" href="#list">Tới danh sách quán</a>
+  <div class="app" id="app" data-view="list">
+    <header class="bar">
+      <div class="bar-in">
+        <svg class="phin" viewBox="0 0 48 56" aria-hidden="true">
+          <path class="steam s1" d="M18 12c-3-4 3-6 0-10"/><path class="steam s2" d="M26 12c-3-4 3-6 0-10"/>
+          <rect x="8" y="14" width="32" height="6" rx="2" class="phin-lid"/>
+          <path d="M12 20h24l-3 14H15z" class="phin-body"/>
+          <rect x="6" y="34" width="36" height="4" rx="2" class="phin-lid"/>
+          <circle class="drip" cx="24" cy="41" r="1.8"/>
+          <path d="M14 44h20l-2 10H16z" class="phin-cup"/>
+        </svg>
+        <div class="brand">
           <h1>Hôm nay ngồi đâu?</h1>
-          <p class="sub">Quán để làm việc: rộng, vắng, bàn to.</p>
+          <p class="summary" id="summary" aria-live="polite">Đang pha danh sách quán…</p>
         </div>
-        <img class="hero-cat" src="cat.svg" alt="Chú mèo mặc vest cầm ly cà phê sữa đá, hỏi: Cà phê?" width="132" height="138">
+        <img class="hero-cat" src="cat.svg" alt="Chú mèo mặc vest cầm ly cà phê sữa đá" width="88" height="92">
       </div>
-    </div>
-  </header>
+    </header>
 
-  <main class="wrap">
-    <section class="controls" aria-label="Chọn bối cảnh">
-      <div class="modes" id="modes" role="tablist">
-        <button class="mode" data-mode="hotay" role="tab">
-          <span class="mode-ico" aria-hidden="true">🏠</span>
-          <span class="mode-title">Gần Hồ Tây</span>
-        </button>
-        <button class="mode" data-mode="chualang" role="tab">
-          <span class="mode-ico" aria-hidden="true">💛</span>
-          <span class="mode-title">Gần Chùa Láng</span>
-        </button>
-        <button class="mode" data-mode="khac" role="tab">
-          <span class="mode-ico" aria-hidden="true">📍</span>
-          <span class="mode-title">Quanh đây</span>
-        </button>
-        <button class="mode" data-mode="xa" role="tab">
-          <span class="mode-ico" aria-hidden="true">🌿</span>
-          <span class="mode-title">Xa hẳn</span>
-          <span class="mode-sub">đổi gió 10–45 km</span>
-        </button>
-      </div>
+    <aside class="side" id="side">
+      <section class="controls" aria-label="Chọn nơi xuất phát và bộ lọc">
+        <div class="modes" id="modes" role="tablist" aria-label="Ngồi quanh đâu">
+          <button class="mode" data-mode="hotay" role="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg><span>Gần Hồ Tây</span></button>
+          <button class="mode" data-mode="chualang" role="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span>Gần Chùa Láng</span></button>
+          <button class="mode" data-mode="khac" role="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="7"/></svg><span>Quanh đây</span></button>
+          <button class="mode" data-mode="xa" role="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20 9 8l4 7 3-4 5 9z"/><circle cx="17" cy="5" r="2"/></svg><span>Xa hẳn <small>10–45 km</small></span></button>
+        </div>
 
-      <div class="area" id="areaRow" hidden>
-        <button class="btn primary geo" id="geoBtn" type="button">📍 Tìm quanh vị trí của tôi</button>
-        <div class="or"><span>hoặc gõ địa điểm</span></div>
-        <form id="areaForm" class="area-form" autocomplete="off">
-          <input id="areaInput" type="search" enterkeyhint="search" placeholder="Tên đường, tòa nhà, trường, quán… hoặc dán link Google Maps" aria-label="Tìm địa điểm" aria-autocomplete="list" aria-controls="areaResults">
+        <div class="area" id="areaRow" hidden>
+          <div class="area-actions">
+            <button class="btn primary" id="geoBtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 20l8-4 8 4z"/></svg>Dùng vị trí của tôi</button>
+            <button class="btn" id="pickBtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Chọn trên bản đồ</button>
+          </div>
+          <form id="areaForm" class="area-form" autocomplete="off" role="search">
+            <label class="sr" for="areaInput">Tìm địa điểm xuất phát</label>
+            <input id="areaInput" type="search" enterkeyhint="search" placeholder="Hoặc gõ tên đường, tòa nhà, trường… hay dán link Google Maps" aria-autocomplete="list" aria-controls="areaResults">
+          </form>
+          <div class="area-results" id="areaResults" role="listbox"></div>
+        </div>
+
+        <div class="range-row" id="rangeRow">
+          <label for="range" id="rangeLabel">Bán kính</label>
+          <input type="range" id="range" min="1" max="10" step="0.5">
+          <output id="rangeOut" for="range"></output>
+        </div>
+        <div class="range-row" id="originRow" hidden>
+          <span class="lbl">Xuất phát từ</span>
+          <div class="seg" id="originSeg">
+            <button data-origin="hotay" type="button">Hồ Tây</button>
+            <button data-origin="chualang" type="button">Chùa Láng</button>
+          </div>
+        </div>
+
+        <div class="filters" role="group" aria-label="Lọc quán">
+          <button class="fchip" type="button" data-f="openNow" aria-pressed="false">Đang mở</button>
+          <button class="fchip" type="button" data-f="onlyNew" aria-pressed="false">Chưa đi</button>
+          <button class="fchip" type="button" data-f="comfySeat" aria-pressed="false">Ghế êm</button>
+          <button class="fchip" type="button" data-f="cheap" aria-pressed="false">Dưới 50k</button>
+          <button class="fchip" type="button" data-f="showHidden" aria-pressed="false">Quán đã ẩn</button>
+        </div>
+        <div class="sort-row">
+          <label for="sortSel">Xếp theo</label>
+          <select id="sortSel">
+            <option value="fit">Hợp làm việc nhất</option>
+            <option value="near">Gần nhất</option>
+            <option value="rating">Điểm Google cao</option>
+            <option value="seat">Ghế êm nhất</option>
+            <option value="cheap">Rẻ nhất</option>
+          </select>
+          <span class="count" id="count"></span>
+        </div>
+      </section>
+
+      <section class="today" id="today" aria-labelledby="todayTitle">
+        <div class="today-head">
+          <h2 id="todayTitle">5 quán đáng thử hôm nay</h2>
+          <span class="today-date" id="todayDate"></span>
+        </div>
+        <ol class="today-list" id="todayList"></ol>
+      </section>
+
+      <div class="sync" id="syncBar"></div>
+      <section id="list" class="list" aria-live="polite" tabindex="-1"></section>
+
+      <section class="panel" id="suggestPanel">
+        <h2>Biết quán hay chưa có ở đây?</h2>
+        <form id="suggestForm" class="suggest">
+          <label class="sr" for="sgName">Tên quán</label>
+          <input id="sgName" placeholder="Tên quán, địa chỉ hoặc link Google Maps" required>
+          <label class="sr" for="sgNote">Ghi chú</label>
+          <input id="sgNote" placeholder="Vì sao hợp làm việc? Ghế có êm không? (không bắt buộc)">
+          <button class="btn primary" type="submit">Gửi gợi ý</button>
         </form>
-        <div class="area-results" id="areaResults" role="listbox"></div>
-      </div>
+      </section>
 
-      <div class="range-row" id="rangeRow">
-        <label for="range" id="rangeLabel">Bán kính</label>
-        <input type="range" id="range" min="1" max="10" step="0.5">
-        <output id="rangeOut"></output>
+      <details class="panel" id="modelPanel">
+        <summary>Web đang ưu tiên những gì</summary>
+        <div id="modelBody"></div>
+      </details>
+
+      <footer class="foot">
+        Dữ liệu quán tổng hợp từ Google Maps, review trên mạng và điểm hai bạn đã chấm, cập nhật <span id="updated"></span>.
+        Đường đi và thời gian tính bằng OSRM trên bản đồ OpenStreetMap; khi không tải được, khoảng cách là ước tính bằng 1,3 lần đường chim bay.
+        Thông tin ghế ngồi lấy từ review nên còn thiếu ở nhiều quán, feedback của hai bạn sẽ bổ sung dần.
+      </footer>
+    </aside>
+
+    <section class="mapwrap" aria-label="Bản đồ quán">
+      <div id="map" role="application" aria-label="Bản đồ các quán cafe"></div>
+      <div class="map-tools">
+        <button class="mtool" id="mLocate" type="button" title="Vị trí của tôi" aria-label="Xuất phát từ vị trí của tôi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 20l8-4 8 4z"/></svg></button>
+        <button class="mtool" id="mPick" type="button" title="Chọn điểm xuất phát trên bản đồ" aria-label="Chọn điểm xuất phát trên bản đồ" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></button>
+        <button class="mtool" id="mFit" type="button" title="Xem tất cả quán trong danh sách" aria-label="Xem tất cả quán trong danh sách"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
       </div>
-      <div class="range-row" id="originRow" hidden>
-        <span class="lbl">Xuất phát từ</span>
-        <div class="seg small" id="originSeg">
-          <button data-origin="hotay" type="button">Hồ Tây</button>
-          <button data-origin="chualang" type="button">Chùa Láng</button>
-        </div>
+      <p class="pick-hint" id="pickHint" hidden>Bấm vào bản đồ để đặt điểm xuất phát. Kéo ghim xanh để đổi điểm.</p>
+      <div class="legend" aria-hidden="true">
+        <span><i class="lg top"></i>Rất hợp</span><span><i class="lg mid"></i>Khá</span><span><i class="lg low"></i>Tạm</span><span><i class="lg org"></i>Xuất phát</span>
       </div>
-      <div class="filters">
-        <label class="chk"><input type="checkbox" id="openNow"> Đang mở cửa</label>
-        <label class="chk"><input type="checkbox" id="onlyNew"> Chỉ quán chưa đi</label>
-        <label class="chk"><input type="checkbox" id="showHidden"> Hiện quán đã ẩn</label>
-      </div>
+      <aside class="sheet" id="sheet" aria-labelledby="shName" hidden>
+        <div class="sheet-grip" aria-hidden="true"></div>
+        <div class="sheet-in" id="sheetBody"></div>
+      </aside>
     </section>
 
-    <div class="sync" id="syncBar"></div>
-
-    <section id="list" class="list" aria-live="polite"></section>
-
-    <section class="panel" id="suggestPanel">
-      <h2>Biết quán hay chưa có trong danh sách?</h2>
-      <form id="suggestForm" class="suggest">
-        <input id="sgName" placeholder="Tên quán, địa chỉ hoặc link Google Maps" required>
-        <input id="sgNote" placeholder="Vì sao hợp làm việc? (không bắt buộc)">
-        <button class="btn primary" type="submit">Gửi gợi ý</button>
-      </form>
-    </section>
-
-    <details class="panel" id="modelPanel">
-      <summary>Web đang ưu tiên những gì</summary>
-      <div id="modelBody"></div>
-    </details>
-
-    <footer class="foot">
-      Dữ liệu quán lấy từ Google Maps và danh sách quán đã được chấm điểm, cập nhật <span id="updated"></span>.
-      Khoảng cách là ước tính đường đi, bằng 1,3 lần đường chim bay.
-    </footer>
-  </main>
+    <nav class="viewswitch" aria-label="Chuyển giữa danh sách và bản đồ">
+      <button type="button" data-view="list" aria-pressed="true">Danh sách</button>
+      <button type="button" data-view="map" aria-pressed="false">Bản đồ</button>
+    </nav>
+  </div>
 
   <dialog id="fbDialog">
     <form method="dialog" id="fbForm">
@@ -107,18 +154,19 @@
       <p class="lbl">Điểm trừ</p>
       <div class="chips" id="chipsNeg"></div>
       <label class="lbl" for="fbNote">Ghi chú</label>
-      <textarea id="fbNote" rows="2" placeholder="Ví dụ: tầng 3 vắng, ổ điện ở dãy cửa sổ"></textarea>
+      <textarea id="fbNote" rows="2" placeholder="Ví dụ: tầng 3 vắng, ghế bọc nệm ở dãy cửa sổ"></textarea>
       <label class="chk"><input type="checkbox" id="fbHide"> Đừng gợi ý quán này nữa</label>
       <div class="dlg-actions">
         <button class="btn" value="cancel" type="submit">Hủy</button>
-        <button class="btn primary" id="fbSave" value="save" type="submit">Lưu</button>
+        <button class="btn primary" id="fbSave" value="save" type="submit">Lưu feedback</button>
       </div>
     </form>
   </dialog>
 
-  <div class="toast" id="toast" role="status"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="config.js?v=20261107f"></script>
-  <script src="app.js?v=20261107f"></script>
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="config.js?v=20261128a"></script>
+  <script src="app.js?v=20261128a"></script>
 </body>
 </html>

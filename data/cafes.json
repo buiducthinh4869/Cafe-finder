@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-28",
  "cafes": [
   {
    "id": "ChIJ2zAtSyKrNTERCua8ALatGRE",
@@ -30,7 +30,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJteR9mI-rNTERNwNufePfkiQ",
@@ -63,7 +67,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": "70–80k",
+   "priceLevel": 3,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJF2GEOACrNTERFqQbWTjLwxA",
@@ -93,7 +101,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJtxj2LYirNTERaf0UkzVF_HU",
@@ -120,7 +132,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJFVJ9BP-rNTERXTmm5VMltwY",
@@ -148,7 +164,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJORiHG52rNTERbxQKoJWrErg",
@@ -176,7 +196,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": 3,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJqVS08U6rNTERB46oU12Cegg",
@@ -203,7 +227,16 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": {
+    "score": 2,
+    "type": "Đồ gỗ mộc",
+    "note": "Review mô tả nội thất gỗ mộc kiểu cũ, nhiều ban công nhìn hồ.",
+    "src": "review"
+   },
+   "approx": false
   },
   {
    "id": "ChIJM-s6U1-rNTERt2uhPLSnAhM",
@@ -230,7 +263,16 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": {
+    "score": 3,
+    "type": "Trong nhà và ngoài sân",
+    "note": "Review nói ngồi làm việc thoải mái, không tả cụ thể ghế.",
+    "src": "review"
+   },
+   "approx": false
   },
   {
    "id": "ChIJx_nB4y6rNTER1jZUvuuGYYI",
@@ -263,7 +305,16 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": "từ 45k",
+   "priceLevel": 2,
+   "seat": {
+    "score": 5,
+    "type": "Ghế công thái học",
+    "note": "",
+    "src": "review"
+   },
+   "approx": false
   },
   {
    "id": "ChIJOczPpXWrNTERiDt4kSU6Rb8",
@@ -296,7 +347,16 @@
    "visited": false,
    "myScore": null,
    "myNote": "Feedback 06/11/2026: đông, ồn vì sát mặt đường, bàn chật. Đã ẩn.",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": 1,
+   "seat": {
+    "score": 3,
+    "type": "Bàn ghế cao",
+    "note": "",
+    "src": "review"
+   },
+   "approx": false
   },
   {
    "id": "ChIJqwmhAwCrNTERu_gjRAx2FmU",
@@ -324,7 +384,16 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": "40–50k",
+   "priceLevel": 2,
+   "seat": {
+    "score": 3,
+    "type": "Có sofa",
+    "note": "Có sofa, thường thấp hơn bàn làm việc.",
+    "src": "review"
+   },
+   "approx": false
   },
   {
    "id": "ChIJfYjr6MmrNTER9T_KmmVRMHg",
@@ -351,7 +420,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJ4WneXfSrNTERdp5W2izl8ls",
@@ -377,7 +450,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJowYa97SvNTERBLs_nAW1AkA",
@@ -410,7 +487,11 @@
    "visited": true,
    "myScore": 10,
    "myNote": "Đi ngày 07/11/2026. Rất đúng gu: rộng, bàn rộng, nhiều ổ điện, wifi tốt, view đẹp, đồ uống ngon. 22 km nhưng hoàn toàn xứng đáng.",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJlRzFYQCvNTER9pnL6N1flXA",
@@ -438,7 +519,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJJU7f0cmpNTERmhbIuiDp_5k",
@@ -465,7 +550,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJP4yv2QepNTERRfYanCAUKvo",
@@ -490,7 +579,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJg0bTmIsBNTERhl6EldVuOzY",
@@ -518,7 +611,16 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": {
+    "score": 4,
+    "type": "Ghế êm",
+    "note": "Review nhắc ghế ngồi thoải mái.",
+    "src": "review"
+   },
+   "approx": false
   },
   {
    "id": "ChIJgbj2FwABNTERmm4L0G-6M_I",
@@ -545,7 +647,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJd4esAQABNTERREHfl1LXbXM",
@@ -574,7 +680,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJDWapJwADNTERBSKzBROJ4vo",
@@ -603,7 +713,16 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": {
+    "score": 4,
+    "type": "Ghế êm",
+    "note": "Review nhắc ghế ngồi thoải mái.",
+    "src": "review"
+   },
+   "approx": false
   },
   {
    "id": "ChIJmZ2KZAADNTERecP1MGtmM20",
@@ -632,7 +751,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": 1,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJXwPlMgADNTERDnVR9BGhEwQ",
@@ -658,7 +781,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJ-8SysvZZNDER2EhyAErbwKA",
@@ -687,7 +814,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJiTDv0slbNDERshz2T81XdFs",
@@ -714,7 +845,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJ9TsbIK5bNDER3O46ZCuzk_E",
@@ -737,7 +872,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJU1B0IQCrNTERvYw6WY8O2GI",
@@ -763,7 +902,11 @@
    "visited": true,
    "myScore": 8.5,
    "myNote": "Giá 40–60k. 2 tầng, không quá rộng nhưng thoáng. View hồ Ngọc Khánh.",
-   "source": "sheet"
+   "source": "sheet",
+   "price": "40–60k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJNxg91AarNTER3VlyMy2LcxM",
@@ -788,7 +931,11 @@
    "visited": true,
    "myScore": 8.5,
    "myNote": "Giá 35–70k. 4 tầng, rộng, ngồi được 24/7.",
-   "source": "sheet"
+   "source": "sheet",
+   "price": "35–70k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJpQUFqTCrNTERUljeYs33GGU",
@@ -813,7 +960,11 @@
    "visited": true,
    "myScore": 8.0,
    "myNote": "Giá 40–65k. 3 tầng, rộng.",
-   "source": "sheet"
+   "source": "sheet",
+   "price": "40–65k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJI-11ewCrNTERGa5s2EWfRFo",
@@ -837,7 +988,11 @@
    "visited": true,
    "myScore": 7.5,
    "myNote": "Giá 35–60k. 2 tầng, không rộng, bàn không rộng.",
-   "source": "sheet"
+   "source": "sheet",
+   "price": "35–60k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJCWOLpw6rNTERHGzaKSYY90k",
@@ -867,7 +1022,11 @@
    "visited": true,
    "myScore": 9.0,
    "myNote": "Giá 35–50k. Sân thượng rộng rãi, vắng người. View hồ đẹp.",
-   "source": "sheet"
+   "source": "sheet",
+   "price": "35–50k",
+   "priceLevel": 1,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJhYhsCCCrNTER3TyMSgX9L3k",
@@ -894,7 +1053,11 @@
    "visited": true,
    "myScore": 7.5,
    "myNote": "Giá 50–70k. 3 tầng, rộng, hơi đông người tùy lúc.",
-   "source": "sheet"
+   "source": "sheet",
+   "price": "50–70k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJtwumbWyrNTERl3GjSFSCBO8",
@@ -921,7 +1084,11 @@
    "visited": true,
    "myScore": 7.0,
    "myNote": "Giá 35–50k. Chỉ 1 tầng, không gian hẹp.",
-   "source": "sheet"
+   "source": "sheet",
+   "price": "35–50k",
+   "priceLevel": 1,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJoxwNcJKrNTERsiKT1dDbWDA",
@@ -950,7 +1117,11 @@
    "visited": true,
    "myScore": 7.5,
    "myNote": "Giá 50–80k. Rộng, 2 tầng, yên tĩnh, vắng. Hai bạn ghi là xa.",
-   "source": "sheet"
+   "source": "sheet",
+   "price": "50–80k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJy-rCYjyrNTERM9rVJp1tmOc",
@@ -975,7 +1146,11 @@
    "visited": true,
    "myScore": 8.0,
    "myNote": "Giá 35–60k. 3 tầng, rộng, có đồ ăn, thoáng.",
-   "source": "sheet"
+   "source": "sheet",
+   "price": "35–60k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJkbQ3EQCrNTERL4uomHTdBhU",
@@ -995,7 +1170,11 @@
    "visited": true,
    "myScore": 8.0,
    "myNote": "Giá 50–80k. 1 tầng, vừa đủ, thoáng. Hai bạn ghi là xa.",
-   "source": "sheet"
+   "source": "sheet",
+   "price": "50–80k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJ89S9nrWrNTERWvVjZSQbCTY",
@@ -1023,7 +1202,11 @@
    "visited": true,
    "myScore": 8.0,
    "myNote": "Giá 50–80k. 2 tầng, rộng, thoáng. View hồ rất đẹp.",
-   "source": "sheet"
+   "source": "sheet",
+   "price": "50–80k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJYYIzpdyrNTERs7ZW8A1c6Bw",
@@ -1050,7 +1233,11 @@
    "visited": true,
    "myScore": 8.0,
    "myNote": "Giá 50–80k. 3 tầng, rộng, thoáng. View hồ Tây rất đẹp.",
-   "source": "sheet"
+   "source": "sheet",
+   "price": "50–80k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJtz03JXCrNTERHLi0nt5dqd0",
@@ -1080,7 +1267,11 @@
    "visited": true,
    "myScore": 9.0,
    "myNote": "Giá 50–80k. 2 tầng, rộng, bàn rất rộng.",
-   "source": "sheet"
+   "source": "sheet",
+   "price": "50–80k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJS6iOawCrNTERFDlARv0-0Sg",
@@ -1105,7 +1296,11 @@
    "visited": true,
    "myScore": 8.0,
    "myNote": "Giá 50–70k. Sân thượng rộng, gửi xe hơi bất tiện.",
-   "source": "sheet"
+   "source": "sheet",
+   "price": "50–70k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJQZa_BgCrNTERIKZqQhSfxgA",
@@ -1129,7 +1324,11 @@
    "visited": true,
    "myScore": 7.5,
    "myNote": "Giá 39–69k. 2 tầng, ngay mặt đường, ấm cúng.",
-   "source": "sheet"
+   "source": "sheet",
+   "price": "39–69k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJj5EbHOirNTEREOb0w_cktN0",
@@ -1158,7 +1357,11 @@
    "visited": true,
    "myScore": 8.5,
    "myNote": "Giá 40–60k. 4 tầng, trong ngõ, khá chill, bàn ghế rộng.",
-   "source": "sheet"
+   "source": "sheet",
+   "price": "40–60k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJtas-NgCpNTERdoO7KXRrP-I",
@@ -1183,7 +1386,11 @@
    "visited": true,
    "myScore": 7.5,
    "myNote": "Giá 40–60k. 2 tầng, khu đô thị vắng, hợp đi cuối tuần để làm việc.",
-   "source": "sheet"
+   "source": "sheet",
+   "price": "40–60k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJfQ_YPACrNTERD4H7ezgoDUk",
@@ -1213,7 +1420,16 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": {
+    "score": 4,
+    "type": "Ghế êm, bàn cao",
+    "note": "Review TikTok 2026: bàn cao, ghế êm, nhiều phòng họp.",
+    "src": "review"
+   },
+   "approx": false
   },
   {
    "id": "ChIJ2ya9BaKrNTERCqO6uISmM2A",
@@ -1241,7 +1457,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJ10pJ4H2rNTERNMgnCZfcCVY",
@@ -1269,7 +1489,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJuf9FY-qrNTERJ7C2tmntHhg",
@@ -1299,7 +1523,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "Feedback 06/11/2026: bàn chật, ồn vì sát mặt đường. Đã ẩn.",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJN2pyKQCtNTERHUcjTmMX4d4",
@@ -1327,7 +1555,16 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": {
+    "score": 5,
+    "type": "Ghế công thái học",
+    "note": "Bàn dài với ghế công thái học; có thêm sofa, bàn thấp và đệm ngồi bệt để đổi tư thế. Có review chê mùi da ghế.",
+    "src": "review"
+   },
+   "approx": false
   },
   {
    "id": "ChIJ797omCarNTERxC-dbv97qhs",
@@ -1353,7 +1590,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJo0sWcNqtNTERwNX9MdYafAo",
@@ -1382,7 +1623,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJd0Y5bwAZNDEREYxTzH4Wk4g",
@@ -1406,7 +1651,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJJdScnC2tNTERIy4ttcyVouI",
@@ -1433,7 +1682,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJCb4cP2urNTERM99Auvsf_ic",
@@ -1461,7 +1714,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJz6oxndCrNTERpDfUfZ3DEp8",
@@ -1490,7 +1747,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJrT29HgCrNTERkc_SuAOp8C8",
@@ -1516,7 +1777,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJaTMG6b2rNTER8iBBB4Ctlr8",
@@ -1544,7 +1809,16 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "claude"
+   "source": "claude",
+   "price": "30–50k",
+   "priceLevel": 1,
+   "seat": {
+    "score": 3,
+    "type": "Ghế gỗ",
+    "note": "Bàn ghế gỗ, đèn vàng, góc ngồi nhỏ.",
+    "src": "review"
+   },
+   "approx": false
   },
   {
    "id": "ChIJ1Vh6Y9GtNTERhelwxfMTiog",
@@ -1568,7 +1842,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJq6oawP-sNTERrn2d1KRKgCM",
@@ -1592,7 +1870,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJi6D8Wv6sNTERB4yCfsnW6gE",
@@ -1617,7 +1899,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJ_2ko-TBVNDERbyDaq3twN5M",
@@ -1640,7 +1926,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJK4_HboCrNTERQPbvqoL2yGU",
@@ -1664,7 +1954,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJ7dDTAdarNTERakUeafE0tYw",
@@ -1687,7 +1981,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJqdpO8TatNTERaPQrECZq45I",
@@ -1710,7 +2008,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJ-0dWusCrNTER26rgy6EUFxg",
@@ -1736,7 +2038,16 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": {
+    "score": 3,
+    "type": "Ghế gỗ",
+    "note": "Bàn ghế gỗ, bàn nào cũng có ổ điện.",
+    "src": "review"
+   },
+   "approx": false
   },
   {
    "id": "ChIJdZqOBQCrNTERxuO4bMGNlqc",
@@ -1760,7 +2071,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJrxxmqJarNTERDHlUqflF5eI",
@@ -1787,7 +2102,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJOYWEV0CrNTERsMzhYiBLauk",
@@ -1810,7 +2129,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJfzfyB0SrNTER2O3LJ-3rDdw",
@@ -1834,7 +2157,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJfzfi_dyrNTERL2SKrWl28SY",
@@ -1859,7 +2186,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJQ8X7sRyrNTERzQoepw5cXXM",
@@ -1886,7 +2217,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJQanB8SerNTER4fnyMBYNV1o",
@@ -1909,7 +2244,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJ06xd80-rNTERVvyT5Pwp9gY",
@@ -1935,7 +2274,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJZf9PZ6-rNTERg2EU5mgjGNQ",
@@ -1960,7 +2303,16 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": {
+    "score": 3,
+    "type": "Vườn sau có mái che",
+    "note": "Vườn sau râm mát hợp làm việc; không có đánh giá về ghế.",
+    "src": "review"
+   },
+   "approx": false
   },
   {
    "id": "ChIJtSWNbQCpNTERl74S3q3AgNA",
@@ -1985,7 +2337,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJjRDcKACrNTERdpp6E3MDkBQ",
@@ -2009,7 +2365,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJYSY3Y3StNTERsGxWRwiFff4",
@@ -2033,7 +2393,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJ-2GFBQCrNTERCZjP9zNonsY",
@@ -2056,7 +2420,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJrU2BwWqtNTERHhjP7jJ8DmA",
@@ -2079,7 +2447,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJh3rI-QBVNDERZRHy6i0jpAU",
@@ -2102,7 +2474,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJaTzMJgCtNTERyIocuiYODeI",
@@ -2126,7 +2502,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJoacRCACtNTER86PMyPtEx5s",
@@ -2150,7 +2530,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJJc4nTTCtNTERQ4Yd841cE8A",
@@ -2173,7 +2557,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJc5o7eL3_NDERmUJKskAMido",
@@ -2196,7 +2584,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJxQgALAD_NDEReChl7r8e-yk",
@@ -2223,7 +2615,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJ4zF0iPNXNDERW_mOA4CE9gI",
@@ -2247,7 +2643,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJeXA_qBlFNDERjFi1Tw1oidA",
@@ -2271,7 +2671,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJb8GTC4pRNDER9Y0jL8SftTE",
@@ -2294,7 +2698,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJBy-9KZxbNDERLSJdMfS-wC8",
@@ -2318,7 +2726,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJ5wRRlLEDNTER7hl5WPa4f4U",
@@ -2342,7 +2754,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJTzvsL2yrNTERSVCSPlHrIq8",
@@ -2366,7 +2782,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJBwSGYz5VNDERvdnepl1jU-E",
@@ -2390,7 +2810,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJz3m414WrNTERQKKOEgiaDlo",
@@ -2414,7 +2838,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJd0RXAACrNTER87lro0UcoAk",
@@ -2439,7 +2867,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJ_1i4_OyrNTERV3HJ5S5VLsc",
@@ -2466,7 +2898,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJU1-eCYxVNDER2YW6w6hBdRs",
@@ -2490,7 +2926,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJkSEI5AJTNDERHPLuCFkWYLs",
@@ -2515,7 +2955,16 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": {
+    "score": 4,
+    "type": "Ghế êm, bàn cao",
+    "note": "Cùng chuỗi On Time: bàn cao, ghế êm.",
+    "src": "review"
+   },
+   "approx": false
   },
   {
    "id": "ChIJlXN8ZgBTNDERpbSAYYgV4XY",
@@ -2540,7 +2989,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJY9s9PrdTNDERDG8pjowKSiQ",
@@ -2565,7 +3018,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "Feedback 08/11/2026: khoảng 7.5/10, ngồi được nhưng không ưu tiên quay lại vì ít bàn, không gian hơi tối, đông người.",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJVQJ7VTKtNTERP3cPTJ80Jyg",
@@ -2590,7 +3047,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJia9gFwCvNTERDDe5fDrNHYg",
@@ -2615,7 +3076,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJf-KpmQWrNTER2CmhzsLSRuE",
@@ -2639,7 +3104,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJ8wFTAXOrNTERa_p9P-da6PE",
@@ -2662,7 +3131,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJTWofQEqrNTERJwT0t-xfOxg",
@@ -2685,7 +3158,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJkeagVwCrNTERF0NqAmqiB8o",
@@ -2711,7 +3188,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJnz0gLQCrNTERZA8D_sCy-Wo",
@@ -2735,7 +3216,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJww5K2perNTERryXd-PKHE1I",
@@ -2758,7 +3243,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJ83vY0eetNTERD2uEuh-2YFc",
@@ -2782,7 +3271,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJqaH1VwCtNTERjInaZSxjUws",
@@ -2806,7 +3299,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJPYO8e_2tNTERDJF0z8DvL-Q",
@@ -2829,7 +3326,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJd2L-LgCtNTERHXwmt_EjByA",
@@ -2853,7 +3354,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJcQscQ0ytNTERbMRl0wIMcq8",
@@ -2880,7 +3385,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJ8bNoIgCpNTERsXh4kTAPQfQ",
@@ -2904,7 +3413,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJq2y_bG2pNTERJZP8L066yI4",
@@ -2930,7 +3443,11 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
   },
   {
    "id": "ChIJjShQlBmtNTERqdtoIcCtEBg",
@@ -2954,7 +3471,581 @@
    "visited": false,
    "myScore": null,
    "myNote": "",
-   "source": "auto-2026-11-07"
+   "source": "auto-2026-11-07",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false
+  },
+  {
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28",
+   "approx": true,
+   "features": [
+    "ban_rong",
+    "o_dien",
+    "vang",
+    "dieu_hoa"
+   ],
+   "tags": [
+    "bàn ghế cao",
+    "bàn dài",
+    "ổ điện gần chỗ ngồi",
+    "nhiều ánh sáng tự nhiên",
+    "nhạc nhẹ"
+   ],
+   "note": "Freelancer hay ngồi. Tầng 6–7 nhiều cửa kính, sáng mà không chói. Buổi tối có bán đồ uống có cồn, nên làm việc ban ngày.",
+   "hours": "8:00–21:00",
+   "work": 5,
+   "price": "35–60k",
+   "priceLevel": 2,
+   "seat": {
+    "score": 4,
+    "type": "Bàn ghế cao",
+    "note": "Bàn ghế rộng, cao, có bàn dài và bàn đơn, ổ điện gần.",
+    "src": "review"
+   },
+   "name": "La Paix Coffee",
+   "area": "Đống Đa (Khâm Thiên)",
+   "address": "Tầng 6–7, 364 Khâm Thiên, Đống Đa",
+   "lat": 21.0188,
+   "lng": 105.8322,
+   "id": "new-la-paix-coffee"
+  },
+  {
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28",
+   "approx": true,
+   "features": [
+    "rong",
+    "dieu_hoa"
+   ],
+   "tags": [
+    "2 tầng",
+    "bàn ghế cao",
+    "trần cao",
+    "đèn chụp lớn"
+   ],
+   "note": "Tầng 1 cho nhóm trao đổi, tầng 2 yên hơn để làm một mình.",
+   "hours": "8:00–22:00",
+   "work": 4,
+   "price": null,
+   "priceLevel": null,
+   "seat": {
+    "score": 3,
+    "type": "Bàn ghế cao",
+    "note": "Bàn to nhỏ đủ loại, ghế cao. Tầng 2 hợp ngồi một mình hoặc nhóm dưới 4 người.",
+    "src": "review"
+   },
+   "name": "Infact Coffee",
+   "area": "Hai Bà Trưng (Bà Triệu)",
+   "address": "342 Bà Triệu, gần Đại Cồ Việt",
+   "lat": 21.0106,
+   "lng": 105.8491,
+   "id": "new-infact-coffee"
+  },
+  {
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28",
+   "approx": true,
+   "features": [
+    "o_dien",
+    "ban_rong"
+   ],
+   "tags": [
+    "quầy bar dài có ổ điện",
+    "sân vườn",
+    "phòng kín"
+   ],
+   "note": "Rang cà phê tại quán. Gửi xe mất phí đối diện, quán hỗ trợ 5.000đ.",
+   "hours": "7:00–21:30",
+   "work": 4,
+   "price": null,
+   "priceLevel": null,
+   "seat": {
+    "score": 3,
+    "type": "Quầy bar và bàn",
+    "note": "Tầng 1 quầy bar dài, ổ điện giấu trong quầy; có phòng kín và sân vườn.",
+    "src": "review"
+   },
+   "name": "Blackbird Coffee Lãn Ông",
+   "area": "Hoàn Kiếm (phố cổ)",
+   "address": "63B Lãn Ông, Hoàn Kiếm",
+   "lat": 21.0356,
+   "lng": 105.8497,
+   "id": "new-blackbird-coffee-l-n-ng"
+  },
+  {
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28",
+   "approx": true,
+   "features": [
+    "dieu_hoa"
+   ],
+   "tags": [
+    "sofa",
+    "mở 24h",
+    "tầng 2 yên hơn",
+    "nhiều cây"
+   ],
+   "note": "Mở xuyên đêm. Tầng 2 yên hơn tầng 1. Giá nhỉnh hơn mặt bằng.",
+   "hours": "Mở 24h",
+   "work": 3,
+   "price": "60–90k",
+   "priceLevel": 3,
+   "seat": {
+    "score": 4,
+    "type": "Sofa êm",
+    "note": "Nhiều sofa êm, ngồi lâu dễ chịu nhưng thấp so với bàn gõ máy.",
+    "src": "review"
+   },
+   "name": "Xofa Café & Bistro",
+   "area": "Hoàn Kiếm (Tống Duy Tân)",
+   "address": "14 Tống Duy Tân, Hoàn Kiếm",
+   "lat": 21.03,
+   "lng": 105.8446,
+   "id": "new-xofa-caf-bistro"
+  },
+  {
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28",
+   "approx": true,
+   "features": [
+    "rong"
+   ],
+   "tags": [
+    "trần kính",
+    "ghế cao để làm việc",
+    "ghế êm để thư giãn"
+   ],
+   "note": "Không gian mở, trần kính, sáng.",
+   "hours": "",
+   "work": 3,
+   "price": null,
+   "priceLevel": null,
+   "seat": {
+    "score": 4,
+    "type": "Ghế cao và ghế êm",
+    "note": "Có khu ghế cao cho làm việc và khu ghế êm.",
+    "src": "review"
+   },
+   "name": "Helio Vietnam Specialty Coffee",
+   "area": "Hoàn Kiếm (Bà Triệu)",
+   "address": "47 Bà Triệu, Hàng Bài, Hoàn Kiếm",
+   "lat": 21.0226,
+   "lng": 105.8508,
+   "id": "new-helio-vietnam-specialty-coffee"
+  },
+  {
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28",
+   "approx": true,
+   "features": [
+    "ban_rong",
+    "vang"
+   ],
+   "tags": [
+    "trong ngõ",
+    "bàn lớn",
+    "sofa êm",
+    "ánh sáng tự nhiên"
+   ],
+   "note": "Gần Chùa Láng. Tầng 2 ngoài trời có bậc ngồi, đôi khi chiếu phim hoặc nhạc sống. Đóng cửa 17:30.",
+   "hours": "7:30–17:30",
+   "work": 4,
+   "price": "40–70k",
+   "priceLevel": 2,
+   "seat": {
+    "score": 4,
+    "type": "Sofa êm và bàn lớn",
+    "note": "Trong nhà tầng 1–2 nhiều bàn lớn, sofa êm.",
+    "src": "review"
+   },
+   "name": "Cafe Lãng",
+   "area": "Đống Đa (Láng Hạ)",
+   "address": "6 ngõ 71 Láng Hạ, Ba Đình",
+   "lat": 21.0181,
+   "lng": 105.8152,
+   "id": "new-cafe-l-ng"
+  },
+  {
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28",
+   "approx": true,
+   "features": [
+    "rong"
+   ],
+   "tags": [
+    "3 tầng",
+    "nhiều cây",
+    "ghế gỗ bọc da"
+   ],
+   "note": "Phong cách nhiệt đới, giá mềm.",
+   "hours": "8:00–23:00",
+   "work": 3,
+   "price": "29–62k",
+   "priceLevel": 2,
+   "seat": {
+    "score": 4,
+    "type": "Ghế gỗ bọc da",
+    "note": "Bàn ghế gỗ bọc da, sạch, hiện đại.",
+    "src": "review"
+   },
+   "name": "Foglian Coffee",
+   "area": "Đống Đa (Tây Sơn)",
+   "address": "56 ngõ 298 Tây Sơn, Đống Đa",
+   "lat": 21.005,
+   "lng": 105.8216,
+   "id": "new-foglian-coffee"
+  },
+  {
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28",
+   "approx": true,
+   "features": [
+    "o_dien",
+    "rong",
+    "coworking"
+   ],
+   "tags": [
+    "mở 24h",
+    "nhiều ổ điện",
+    "giá sách",
+    "ánh sáng tự nhiên"
+   ],
+   "note": "Quán học bài 24/24, mở từ 2025.",
+   "hours": "Mở 24h",
+   "work": 4,
+   "price": null,
+   "priceLevel": null,
+   "seat": {
+    "score": 4,
+    "type": "Bàn ghế thoải mái",
+    "note": "Review nói nhiều bàn ghế thoải mái, ngồi cả ngày không bí.",
+    "src": "review"
+   },
+   "name": "WHERE COFFEE Workingspace & Chill",
+   "area": "Thanh Xuân (Ngã Tư Sở)",
+   "address": "Tầng 2, 297 Vũ Tông Phan",
+   "lat": 20.9933,
+   "lng": 105.8182,
+   "id": "new-where-coffee-workingspace-chill"
+  },
+  {
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28",
+   "approx": true,
+   "features": [
+    "coworking",
+    "vang",
+    "rong"
+   ],
+   "tags": [
+    "mở 24h",
+    "ghế lười",
+    "in miễn phí",
+    "có chăn"
+   ],
+   "note": "Workspace mở suốt đêm, in tài liệu miễn phí.",
+   "hours": "Mở 24h",
+   "work": 4,
+   "price": null,
+   "priceLevel": null,
+   "seat": {
+    "score": 4,
+    "type": "Ghế mềm và ghế lười",
+    "note": "Nhiều ghế lười và ghế mềm, có chăn; hợp nghỉ giữa giờ.",
+    "src": "review"
+   },
+   "name": "Ula Workspace",
+   "area": "Bắc Từ Liêm (Phú Diễn)",
+   "address": "2A Đức Diễn, Phú Diễn",
+   "lat": 21.047,
+   "lng": 105.7602,
+   "id": "new-ula-workspace"
+  },
+  {
+   "phone": "0904 641 668",
+   "rating": null,
+   "reviews": 0,
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28",
+   "approx": true,
+   "features": [
+    "vang",
+    "o_dien",
+    "dieu_hoa"
+   ],
+   "tags": [
+    "vườn",
+    "trong ngõ",
+    "điều hòa",
+    "nhiều ổ cắm",
+    "phòng làm việc 20 người"
+   ],
+   "note": "Vườn cây trong ngõ sâu, rất yên. Tầng 2 có phòng làm việc cách âm. Giá nhỉnh hơn quán địa phương.",
+   "hours": "9:00–19:00",
+   "work": 4,
+   "price": "40–65k",
+   "priceLevel": 2,
+   "seat": {
+    "score": 3,
+    "type": "Trong nhà có điều hòa",
+    "note": "Ghế trong nhà ổn để làm laptop; ghế ngoài vườn nóng ban ngày.",
+    "src": "review"
+   },
+   "name": "La Farine",
+   "area": "Cầu Giấy (Doãn Kế Thiện)",
+   "address": "14 ngách 33 ngõ 105 Doãn Kế Thiện, Mai Dịch",
+   "lat": 21.0398,
+   "lng": 105.7779,
+   "id": "new-la-farine"
+  },
+  {
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28",
+   "approx": true,
+   "features": [
+    "vang"
+   ],
+   "tags": [
+    "yên tĩnh",
+    "bàn ghế đúng chiều cao",
+    "kiểu văn phòng"
+   ],
+   "note": "Decor tối giản kiểu văn phòng, yên tĩnh.",
+   "hours": "7:00–19:00",
+   "work": 4,
+   "price": null,
+   "priceLevel": null,
+   "seat": {
+    "score": 5,
+    "type": "Bàn ghế chuẩn làm việc",
+    "note": "Review: bàn ghế đúng chiều cao và đủ êm để làm việc lâu.",
+    "src": "review"
+   },
+   "name": "Capella Coffee Roaster",
+   "area": "Tây Hồ (Đặng Thai Mai)",
+   "address": "Ngõ 12 Đặng Thai Mai, Tây Hồ",
+   "lat": 21.068,
+   "lng": 105.8232,
+   "id": "new-capella-coffee-roaster"
+  },
+  {
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28",
+   "approx": true,
+   "features": [
+    "vang"
+   ],
+   "tags": [
+    "4 tầng",
+    "sân thượng",
+    "yên tĩnh"
+   ],
+   "note": "Yên để làm việc, decor hơi lạnh. Thứ Năm đến Thứ Bảy mở đến 23:00.",
+   "hours": "6:30–22:00",
+   "work": 4,
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "name": "MEER Coffee",
+   "area": "Tây Hồ (Tô Ngọc Vân)",
+   "address": "66A ngõ 52 Tô Ngọc Vân, Tây Hồ",
+   "lat": 21.0688,
+   "lng": 105.8243,
+   "id": "new-meer-coffee"
+  },
+  {
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28",
+   "approx": true,
+   "features": [
+    "rong",
+    "view_ho"
+   ],
+   "tags": [
+    "rộng",
+    "view hồ",
+    "giá rẻ"
+   ],
+   "note": "Cà phê giá mềm, nhiều khách địa phương.",
+   "hours": "7:00–22:00",
+   "work": 3,
+   "price": null,
+   "priceLevel": null,
+   "seat": {
+    "score": 4,
+    "type": "Bàn ghế đủ rộng",
+    "note": "Review: bàn ghế đủ êm và đủ rộng để làm việc.",
+    "src": "review"
+   },
+   "name": "Oriberry Coffee Quảng An",
+   "area": "Tây Hồ (Quảng An)",
+   "address": "28 Quảng An, Tây Hồ",
+   "lat": 21.0626,
+   "lng": 105.8289,
+   "id": "new-oriberry-coffee-qu-ng-an"
+  },
+  {
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28",
+   "approx": true,
+   "features": [
+    "view_ho"
+   ],
+   "tags": [
+    "bàn dài nhìn hồ",
+    "tầng 2 hợp làm việc"
+   ],
+   "note": "Lên tầng 2 để làm việc.",
+   "hours": "8:00–22:30",
+   "work": 3,
+   "price": null,
+   "priceLevel": null,
+   "seat": {
+    "score": 4,
+    "type": "Nội thất êm",
+    "note": "Tầng 2 có bàn dài kiểu ban công nhìn hồ, nội thất được khen êm.",
+    "src": "review"
+   },
+   "name": "PingPong Café & Décor",
+   "area": "Tây Hồ (Từ Hoa)",
+   "address": "148 Từ Hoa, Tây Hồ",
+   "lat": 21.059,
+   "lng": 105.8302,
+   "id": "new-pingpong-caf-d-cor"
+  },
+  {
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28",
+   "approx": true,
+   "features": [
+    "ban_rong"
+   ],
+   "tags": [
+    "bàn dài cửa sổ",
+    "bàn lớn cho nhóm"
+   ],
+   "note": "Hợp ngồi nhóm.",
+   "hours": "7:00–22:00",
+   "work": 3,
+   "price": null,
+   "priceLevel": null,
+   "seat": {
+    "score": 3,
+    "type": "Ghế quầy và bàn lớn",
+    "note": "Ghế quầy cạnh cửa kính lớn, thêm bàn rộng cho nhóm.",
+    "src": "review"
+   },
+   "name": "Milk and Honey",
+   "area": "Tây Hồ",
+   "address": "34 Tây Hồ, Quảng An",
+   "lat": 21.0641,
+   "lng": 105.8262,
+   "id": "new-milk-and-honey"
+  },
+  {
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-11-28",
+   "approx": true,
+   "features": [
+    "vang"
+   ],
+   "tags": [
+    "ít khách",
+    "bàn trong nhà",
+    "không có nhà vệ sinh"
+   ],
+   "note": "Hiếm khi đông, trong nhà hợp tập trung. Không có nhà vệ sinh.",
+   "hours": "6:30–17:30",
+   "work": 3,
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "name": "Caffe Doppio",
+   "area": "Tây Hồ (Tô Ngọc Vân)",
+   "address": "94 Tô Ngọc Vân, Tây Hồ",
+   "lat": 21.0666,
+   "lng": 105.8256,
+   "id": "new-caffe-doppio"
   }
  ]
 }

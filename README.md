@@ -6,10 +6,15 @@ Web gợi ý quán cafe để làm việc cho hai người: một người ở H
 - **Xếp hạng:** mức phù hợp để làm việc, điểm Google, đặc điểm quán (rộng, vắng, bàn rộng được cộng; đông, chật, ồn bị trừ) và khoảng cách.
 - **Feedback:** chấm sao, chọn điểm cộng/điểm trừ, ghi chú, ẩn quán. Feedback chỉnh trọng số đặc điểm và điểm từng quán.
 - **Gợi ý quán mới:** gửi tên quán, Claude kiểm tra và bổ sung vào `data/cafes.json`.
+- **5 quán đáng thử hôm nay:** hiện ngay khi mở web. Cố định trong ngày, đổi sang ngày mới và không lặp lại năm quán hôm trước; ưu tiên quán chưa đi, ghế êm, hợp làm việc, tối đa hai quán mỗi khu.
+- **Bản đồ ngay trên web:** ghim theo thứ hạng (xanh rất hợp, vàng khá, xám tạm), vòng bán kính, ghim xuất phát kéo thả được, nút chọn điểm xuất phát trên bản đồ.
+- **Chỉ đường:** bấm Xem đường đi để vẽ tuyến xe máy, xe đạp, đi bộ kèm thời gian và các bước rẽ (OSRM trên OpenStreetMap). Tab Google Maps nhúng bản chỉ đường và trang quán của Google; nút Mở chỉ đường trong Google Maps mở app.
+- **Khoảng cách đường đi thật:** web lấy khoảng cách theo đường từ điểm xuất phát tới mọi quán để xếp hạng; khi máy chủ tìm đường không trả lời thì dùng ước tính 1,3 lần đường chim bay (hiện dấu ≈).
+- **Giá, điểm Google, ghế ngồi:** mỗi quán có giá đồ uống, điểm và số review, mức êm của ghế (1–5) nếu review có nhắc. Feedback có thêm lựa chọn Ghế êm và Ghế cứng hoặc thấp; feedback của hai bạn ghi đè thông tin ghế từ review.
 
 ## Dữ liệu
 
-- `data/cafes.json`: 114 quán trên toàn Hà Nội và Ecopark. 39 quán Claude đọc review kỹ, 58 quán lọc tự động theo review (07/11/2026), 17 quán từ sheet *Danh sách quán cafe đôi ta từng đi* kèm điểm hai bạn đã chấm.
+- `data/cafes.json`: 130 quán. 16 quán thêm ngày 28/11/2026 từ các bài review làm việc (La Paix, Infact, Blackbird, Xofa, Cafe Lãng, La Farine, Capella, MEER…); vị trí các quán này đặt theo địa chỉ (`approx: true`), web tự dò lại bằng OpenStreetMap khi mở. Trường mới: `price`, `priceLevel` (1 rẻ, 2 vừa, 3 cao), `seat` (`score` 1–5, `type`, `note`). Ban đầu có 114 quán trên toàn Hà Nội và Ecopark. 39 quán Claude đọc review kỹ, 58 quán lọc tự động theo review (07/11/2026), 17 quán từ sheet *Danh sách quán cafe đôi ta từng đi* kèm điểm hai bạn đã chấm.
 - Feedback lưu ở Google Sheet *Cafe finder - Feedback* qua Apps Script. Khi chưa kết nối, feedback lưu trong trình duyệt.
 
 ## Kết nối Google Sheet (làm một lần)
@@ -24,6 +29,10 @@ Web gợi ý quán cafe để làm việc cho hai người: một người ở H
 Bảo Claude đọc sheet feedback. Claude sẽ chỉnh trọng số mặc định trong `app.js`, cập nhật đặc điểm từng quán và thêm quán được gợi ý.
 
 ## Khi cập nhật code
+
+Leaflet nằm trong `vendor/leaflet` (không phụ thuộc CDN). Nền bản đồ của CARTO dựa trên OpenStreetMap.
+
+Muốn bản nhúng Google Maps chỉ đường đúng theo xe đạp, đi bộ: tạo key Maps Embed API (miễn phí) trên Google Cloud, giới hạn key theo tên miền `buiducthinh4869.github.io`, rồi dán vào `GOOGLE_MAPS_EMBED_KEY` trong `config.js`. Không có key web vẫn chạy bình thường.
 
 Đổi giá trị `?v=` của `style.css`, `config.js`, `app.js` trong `index.html` mỗi lần sửa các file này, để trình duyệt không dùng bản cũ trong bộ nhớ đệm.
 
