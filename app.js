@@ -559,6 +559,7 @@
         c.sig && c.sig.hide
           ? el("button", { class: "btn", type: "button", onclick: () => unhide(c) }, "Gợi ý lại")
           : el("button", { class: "btn", type: "button", onclick: () => openFeedback(c) }, "Feedback"),
+        el("a", { class: "btn", href: gmapsPlace(c), target: "_blank", rel: "noopener" }, ico("pin"), "Xem trên Google Maps"),
         c.phone ? el("a", { class: "btn ghost", href: "tel:" + c.phone.replace(/\s/g, "") }, "Gọi") : null
       )
     );
@@ -1047,8 +1048,9 @@
       tabs, panelHost,
       el("div", { class: "sh-actions" },
         el("a", { class: "btn primary wide", href: gmapsDir(c, origin, state.travel), target: "_blank", rel: "noopener" }, ico("pin"), "Mở chỉ đường trong Google Maps"),
+        el("a", { class: "btn", href: gmapsPlace(c), target: "_blank", rel: "noopener" }, "Xem quán trên Google Maps"),
         el("button", { class: "btn", type: "button", onclick: () => openFeedback(c) }, "Feedback"),
-        c.phone ? el("a", { class: "btn", href: "tel:" + c.phone.replace(/\s/g, "") }, "Gọi " + c.phone) : el("a", { class: "btn", href: gmapsPlace(c), target: "_blank", rel: "noopener" }, "Xem trên Maps"))
+        c.phone ? el("a", { class: "btn wide", href: "tel:" + c.phone.replace(/\s/g, "") }, "Gọi " + c.phone) : null)
     );
     loadRoutes(c, origin);
   }
