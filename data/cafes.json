@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-05",
  "cafes": [
   {
    "id": "ChIJ2zAtSyKrNTERCua8ALatGRE",
@@ -5322,6 +5322,552 @@
     "rules": "",
     "warn": "Vài bé sổ mũi do điều hòa"
    }
+  },
+  {
+   "id": "new-treeving-coffee",
+   "name": "Treeving Coffee",
+   "area": "Long Biên (Bồ Đề)",
+   "address": "Tầng 5–7, 9 Nguyễn Văn Cừ, Long Biên",
+   "lat": 21.0422,
+   "lng": 105.866,
+   "rating": null,
+   "reviews": 0,
+   "hours": "7:30–23:30",
+   "phone": "0398 901 340",
+   "work": 4,
+   "tags": [
+    "view sông Hồng",
+    "tầng 7 yên tĩnh",
+    "bàn xa nhau",
+    "ghế băng dài",
+    "sân vườn trên cao"
+   ],
+   "note": "Quán chiếm ba tầng trên cao, nhìn ra cầu Chương Dương và cầu Long Biên. Review Foody nhắc buổi sáng yên tĩnh, hợp học và làm việc; tầng 7 vắng nhất. Ngồi trong nhà nếu cần tập trung.",
+   "features": [
+    "rong",
+    "vang",
+    "view_ho"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-12-05",
+   "price": "30–60k",
+   "priceLevel": 2,
+   "seat": {
+    "score": 4,
+    "type": "Ghế băng dài",
+    "note": "Sân vườn tầng 5 có ghế băng dài êm, bàn đặt thưa.",
+    "src": "review"
+   },
+   "approx": true,
+   "ward": "Phường Bồ Đề"
+  },
+  {
+   "id": "new-nghien-cafe-koiland",
+   "name": "Nghiền CAFE KoiLand",
+   "area": "Long Biên (Bồ Đề)",
+   "address": "94 Hồng Tiến, Bồ Đề, Long Biên",
+   "lat": 21.0405,
+   "lng": 105.8745,
+   "rating": null,
+   "reviews": 0,
+   "hours": "6:30–23:00",
+   "phone": "0943 005 789",
+   "work": 4,
+   "tags": [
+    "phòng sách riêng tầng trên",
+    "hồ cá koi",
+    "hai tầng và gác lửng",
+    "hợp làm việc nhóm"
+   ],
+   "note": "Tầng trên có phòng sách riêng, kệ cao kín tường, yên tĩnh để đọc và làm việc. Tầng dưới có hồ cá koi, có thể có trẻ con cuối tuần.",
+   "features": [
+    "rong",
+    "vang"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-12-05",
+   "price": "30–60k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": true,
+   "ward": "Phường Bồ Đề"
+  },
+  {
+   "id": "new-new-no-6-coffee",
+   "name": "New No.6 Coffee",
+   "area": "Long Biên (Bồ Đề)",
+   "address": "122 Lâm Hạ, Bồ Đề, Long Biên",
+   "lat": 21.0388,
+   "lng": 105.879,
+   "rating": null,
+   "reviews": 0,
+   "hours": "7:30–22:30",
+   "phone": "",
+   "work": 4,
+   "tags": [
+    "tối giản",
+    "cửa kính lớn",
+    "nhiều ánh sáng tự nhiên",
+    "yên tĩnh"
+   ],
+   "note": "Thiết kế tối giản xám trắng, cửa kính lớn. Bài review gọi đây là chỗ hợp học và làm việc, nhân viên nhanh. Chưa kiểm tra số ổ điện thực tế.",
+   "features": [
+    "vang"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-12-05",
+   "price": "35–65k",
+   "priceLevel": 2,
+   "seat": {
+    "score": 4,
+    "type": "Ghế tựa",
+    "note": "Bài review mô tả bàn ghế thoải mái, có ổ cắm.",
+    "src": "review"
+   },
+   "approx": true,
+   "ward": "Phường Bồ Đề"
+  },
+  {
+   "id": "new-le-ciel-cafe",
+   "name": "Le Ciel Café",
+   "area": "Long Biên (Ngọc Thụy)",
+   "address": "476 Ngọc Thụy, Long Biên",
+   "lat": 21.059,
+   "lng": 105.864,
+   "rating": null,
+   "reviews": 0,
+   "hours": "7:00–21:00",
+   "phone": "",
+   "work": 4,
+   "tags": [
+    "ba tầng",
+    "kiến trúc kiểu Pháp",
+    "cửa sổ lớn",
+    "bàn bố trí riêng tư"
+   ],
+   "note": "Ba tầng rộng, cửa sổ lớn, bàn đặt tách nhau nên ngồi riêng được. Nằm phía Ngọc Thụy, xa đường lớn. Các nguồn ghi giờ đóng cửa khác nhau (21:00–22:30), gọi trước nếu ngồi tối.",
+   "features": [
+    "rong",
+    "vang"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-12-05",
+   "price": "35–70k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": true,
+   "ward": "Phường Bồ Đề"
+  },
+  {
+   "id": "new-p-moments",
+   "name": "P Moments",
+   "area": "Long Biên (Ngọc Lâm)",
+   "address": "20 Ng. 109 Nguyễn Sơn, Long Biên",
+   "lat": 21.0455,
+   "lng": 105.878,
+   "rating": null,
+   "reviews": 0,
+   "hours": "8:00–22:00",
+   "phone": "0904 613 633",
+   "work": 3,
+   "tags": [
+    "biệt thự Pháp cũ",
+    "vườn mái kính",
+    "bàn dài cho nhóm",
+    "trong ngõ"
+   ],
+   "note": "Cafe kèm tiệm bánh trong biệt thự cũ, khá yên tĩnh vì nằm trong ngõ. Có bàn dài cho nhóm và chỗ ngồi cạnh cửa sổ. Giá cao hơn mặt bằng Long Biên.",
+   "features": [
+    "ban_rong",
+    "vang"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-12-05",
+   "price": "50–80k",
+   "priceLevel": 3,
+   "seat": null,
+   "approx": true,
+   "ward": "Phường Bồ Đề"
+  },
+  {
+   "id": "new-the-retreats-cafe",
+   "name": "The Retreats Cafe",
+   "area": "Long Biên (Bồ Đề)",
+   "address": "176 Nguyễn Văn Cừ, Long Biên",
+   "lat": 21.0458,
+   "lng": 105.873,
+   "rating": null,
+   "reviews": 0,
+   "hours": "8:00–23:00",
+   "phone": "",
+   "work": 3,
+   "tags": [
+    "sofa",
+    "một tầng",
+    "nhỏ mà thoáng"
+   ],
+   "note": "Một tầng, nhỏ nhưng thoáng, nhiều sofa. Review xếp vào nhóm hợp làm việc. Nằm trên Nguyễn Văn Cừ nên có thể nghe tiếng xe.",
+   "features": [
+    "ghe_em",
+    "mat_duong"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-12-05",
+   "price": null,
+   "priceLevel": null,
+   "seat": {
+    "score": 4,
+    "type": "Sofa",
+    "note": "Review nhắc nhiều sofa và vài khu ngồi khác nhau.",
+    "src": "review"
+   },
+   "approx": true,
+   "ward": "Phường Bồ Đề"
+  },
+  {
+   "id": "new-lem-nhem-cafe",
+   "name": "Lem Nhem Cafe",
+   "area": "Long Biên (Ngọc Lâm)",
+   "address": "38 Long Biên 2, Ngọc Lâm, Long Biên",
+   "lat": 21.0458,
+   "lng": 105.8648,
+   "rating": null,
+   "reviews": 0,
+   "hours": "7:30–19:30",
+   "phone": "0367 477 916",
+   "work": 3,
+   "tags": [
+    "vintage",
+    "nhỏ",
+    "ghế đẩu ngoài trời",
+    "gửi xe miễn phí"
+   ],
+   "note": "Quán nhỏ phong cách vintage, yên ả, hợp đọc sách. Ít chỗ và ghế thấp nên không hợp ngồi laptop lâu. Đóng cửa 19:30.",
+   "features": [
+    "ban_chat",
+    "ghe_cung",
+    "vang"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-12-05",
+   "price": "từ 35k",
+   "priceLevel": 2,
+   "seat": {
+    "score": 2,
+    "type": "Ghế đẩu nhỏ",
+    "note": "Trong nhà ít chỗ, ngoài trời là ghế đẩu nhỏ.",
+    "src": "review"
+   },
+   "approx": true,
+   "ward": "Phường Bồ Đề"
+  },
+  {
+   "id": "new-tiem-ca-phe-bong",
+   "name": "Tiệm cà phê Bông",
+   "area": "Long Biên (Sài Đồng)",
+   "address": "23 Ng. 42 Sài Đồng, Long Biên",
+   "lat": 21.0335,
+   "lng": 105.9125,
+   "rating": null,
+   "reviews": 0,
+   "hours": "7:00–23:00",
+   "phone": "0918 484 092",
+   "work": 3,
+   "tags": [
+    "hai tầng",
+    "bàn đặt thưa",
+    "nhiều cây xanh",
+    "tối giản"
+   ],
+   "note": "Hai tầng rộng, bàn đặt xa nhau, tông xanh lá. Một nguồn cũ ghi địa chỉ 12A5 ngõ 12 Sài Đồng, kiểm tra Google Maps trước khi đi.",
+   "features": [
+    "rong"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-12-05",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": true,
+   "ward": "Phường Phúc Lợi"
+  },
+  {
+   "id": "new-muni-kafe",
+   "name": "Muni Kafe",
+   "area": "Long Biên (Thạch Bàn)",
+   "address": "P1-05 Eastern Park 2, Garden City, Long Biên",
+   "lat": 21.023,
+   "lng": 105.905,
+   "rating": null,
+   "reviews": 0,
+   "hours": "8:00–22:00",
+   "phone": "",
+   "work": 3,
+   "tags": [
+    "tầng 1 biệt thự",
+    "khu ít dân nên vắng",
+    "quầy bar lớn",
+    "có góc trẻ em"
+   ],
+   "note": "Nằm ở khu biệt thự Garden City còn thưa dân nên vắng. Có góc chơi trẻ em, cuối tuần có thể ồn hơn.",
+   "features": [
+    "vang"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-12-05",
+   "price": "35–65k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": true,
+   "ward": "Phường Long Biên"
+  },
+  {
+   "id": "new-delina-coffee",
+   "name": "Delina Coffee",
+   "area": "Long Biên (Bồ Đề)",
+   "address": "106 Nguyễn Văn Cừ, Bồ Đề, Long Biên",
+   "lat": 21.0445,
+   "lng": 105.8705,
+   "rating": null,
+   "reviews": 0,
+   "hours": "8:00–23:00",
+   "phone": "0971 798 183",
+   "work": 3,
+   "tags": [
+    "rộng",
+    "phong cách châu Âu cổ điển",
+    "nhiều góc chụp ảnh"
+   ],
+   "note": "Rộng, hay có khách tới chụp ảnh. Hợp ngồi buổi sáng ngày thường. Mặt đường Nguyễn Văn Cừ.",
+   "features": [
+    "mat_duong",
+    "rong"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-12-05",
+   "price": "35–55k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": true,
+   "ward": "Phường Bồ Đề"
+  },
+  {
+   "id": "new-little-pie",
+   "name": "Little Pie",
+   "area": "Long Biên (Bồ Đề)",
+   "address": "267 Bồ Đề, Long Biên",
+   "lat": 21.0375,
+   "lng": 105.8705,
+   "rating": null,
+   "reviews": 0,
+   "hours": "9:00–19:00",
+   "phone": "",
+   "work": 3,
+   "tags": [
+    "latte ngon",
+    "bánh nhà làm",
+    "sourdough",
+    "ấm cúng"
+   ],
+   "note": "Tiệm nhỏ vintage, nổi tiếng latte và bánh nhà làm. Một reviewer đã thử hơn 100 quán Hà Nội gọi đây là latte ngon nhất Long Biên. Nhỏ, đóng cửa 19:00.",
+   "features": [
+    "do_uong",
+    "vang"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-12-05",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": true,
+   "ward": "Phường Bồ Đề"
+  },
+  {
+   "id": "new-the-coffee-house-149-nguyen-van-cu",
+   "name": "The Coffee House (149 Nguyễn Văn Cừ)",
+   "area": "Long Biên (Bồ Đề)",
+   "address": "149 Nguyễn Văn Cừ, Long Biên",
+   "lat": 21.0452,
+   "lng": 105.872,
+   "rating": null,
+   "reviews": 0,
+   "hours": "7:30–22:00",
+   "phone": "",
+   "work": 4,
+   "tags": [
+    "chuỗi",
+    "điều hòa",
+    "hợp chạy deadline",
+    "giá dễ chịu"
+   ],
+   "note": "Lựa chọn an toàn khi cần chỗ làm việc chắc chắn có điều hòa và bàn ngồi laptop. Tối có thể đông hơn.",
+   "features": [
+    "dieu_hoa",
+    "rong"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-12-05",
+   "price": "29–59k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": true,
+   "ward": "Phường Bồ Đề"
+  },
+  {
+   "id": "new-cong-ca-phe-nguyen-van-cu",
+   "name": "Cộng Cà Phê (Nguyễn Văn Cừ)",
+   "area": "Long Biên (Bồ Đề)",
+   "address": "8 Nguyễn Văn Cừ, Long Biên",
+   "lat": 21.042,
+   "lng": 105.8662,
+   "rating": null,
+   "reviews": 0,
+   "hours": "7:30–23:00",
+   "phone": "0911 811 157",
+   "work": 3,
+   "tags": [
+    "rộng",
+    "phong cách bao cấp",
+    "chiều vắng",
+    "tối đông"
+   ],
+   "note": "Review Foody: quán rộng, buổi chiều vắng, buổi tối rất đông. Đi buổi chiều nếu làm việc. Có nguồn ghi địa chỉ 2/208 Nguyễn Văn Cừ.",
+   "features": [
+    "dong",
+    "rong"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-12-05",
+   "price": null,
+   "priceLevel": null,
+   "seat": {
+    "score": 3,
+    "type": "Ghế gỗ",
+    "note": "Ghế gỗ kiểu bao cấp, ngồi lâu hơi cứng.",
+    "src": "review"
+   },
+   "approx": true,
+   "ward": "Phường Bồ Đề"
+  },
+  {
+   "id": "new-cafe-gom",
+   "name": "Cafe Gốm",
+   "area": "Long Biên (Việt Hưng)",
+   "address": "8 Việt Hưng, Long Biên",
+   "lat": 21.0565,
+   "lng": 105.905,
+   "rating": null,
+   "reviews": 0,
+   "hours": "",
+   "phone": "",
+   "work": 3,
+   "tags": [
+    "yên ắng",
+    "hợp nói chuyện"
+   ],
+   "note": "Ít thông tin; bài review mô tả không khí yên ắng. Một trong số ít quán được nhắc ở khu Việt Hưng, kiểm tra Google Maps trước khi đi.",
+   "features": [
+    "vang"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-12-05",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": true,
+   "ward": "Phường Việt Hưng"
+  },
+  {
+   "id": "new-tane-kafe",
+   "name": "Tane Kafe",
+   "area": "Gia Lâm (Ocean Park)",
+   "address": "Hải Âu 01-91, Vinhomes Ocean Park, Gia Lâm",
+   "lat": 20.995,
+   "lng": 105.944,
+   "rating": null,
+   "reviews": 0,
+   "hours": "8:00–22:00",
+   "phone": "",
+   "work": 3,
+   "tags": [
+    "biệt thự trắng hai tầng",
+    "vườn sỏi",
+    "view biển hồ Ocean Park"
+   ],
+   "note": "Hai tầng trong biệt thự trắng, vườn nhìn ra biển hồ nhân tạo. Đẹp nhất là khu vườn, nhưng ngồi laptop nên chọn trong nhà.",
+   "features": [
+    "rong",
+    "view_ho"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-12-05",
+   "price": "40–65k",
+   "priceLevel": 2,
+   "seat": null,
+   "approx": true,
+   "ward": "Xã Gia Lâm"
+  },
+  {
+   "id": "new-moka-coffee-house",
+   "name": "Moka Coffee House",
+   "area": "Gia Lâm (Trâu Quỳ)",
+   "address": "29 Cửu Việt, Trâu Quỳ, Gia Lâm",
+   "lat": 21.005,
+   "lng": 105.938,
+   "rating": null,
+   "reviews": 0,
+   "hours": "",
+   "phone": "0966 366 330",
+   "work": 3,
+   "tags": [
+    "yên tĩnh",
+    "học tập",
+    "gần Học viện Nông nghiệp"
+   ],
+   "note": "Quán được giới thiệu là yên tĩnh để học và làm việc, gần Học viện Nông nghiệp. Mùa thi có thể đông sinh viên.",
+   "features": [
+    "rong",
+    "vang"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "claude-2026-12-05",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": true,
+   "ward": "Xã Gia Lâm"
   }
  ]
 }
