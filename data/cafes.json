@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "cafes": [
   {
    "id": "ChIJ2zAtSyKrNTERCua8ALatGRE",
@@ -94,7 +94,7 @@
     "wifi ổn",
     "tầng trên riêng tư"
    ],
-   "note": "Nằm giữa Hồ Tây và Chùa Láng, hợp ngày hai người cùng làm. Thỉnh thoảng có workshop, xem Instagram quán trước.",
+   "note": "Feedback 06/12/2026 báo không hợp để làm việc, trái với review cũ. Nằm giữa Hồ Tây và Chùa Láng, thỉnh thoảng có workshop.",
    "features": [
     "coworking",
     "vang",
@@ -102,7 +102,7 @@
    ],
    "visited": false,
    "myScore": null,
-   "myNote": "",
+   "myNote": "Feedback 06/12/2026: không hợp để làm việc. Đã ẩn.",
    "source": "claude",
    "price": null,
    "priceLevel": null,
@@ -2979,9 +2979,8 @@
    "phone": "0373 179 899",
    "work": 4,
    "tags": [],
-   "note": "Review nhắc: hợp làm việc/học, yên tĩnh, rộng, có wifi, có điều hòa, đồ uống ngon.",
+   "note": "Feedback 26/11/2026 báo đây là quán ăn, không phải quán cafe làm việc, trái với review cũ (yên tĩnh, rộng, hợp làm việc).",
    "features": [
-    "coworking",
     "dieu_hoa",
     "do_uong",
     "rong",
@@ -2990,7 +2989,7 @@
    ],
    "visited": false,
    "myScore": null,
-   "myNote": "",
+   "myNote": "Feedback 26/11/2026: đây là quán ăn, không phải quán cafe làm việc. Đã ẩn.",
    "source": "auto-2026-11-07",
    "price": null,
    "priceLevel": null,
