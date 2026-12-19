@@ -347,6 +347,7 @@
   // Cố định trong một ngày, đổi khi sang ngày mới và tránh lặp lại năm quán hôm trước.
   function pickReason(c) {
     if (c.seatEff && c.seatEff.score >= 4) return "Ghế êm, ngồi lâu được";
+    if ((c.source || "").startsWith("goiy-")) return "Bạn đã gợi ý quán này";
     if ((c.source || "").startsWith("claude-2026-11-28")) return "Mới thêm vào danh sách";
     if (c.beenThere && c.myScore >= 8) return `Quán quen ${fmtNum(c.myScore)}/10, đáng quay lại`;
     if (!c.beenThere && c.rating >= 4.8 && c.reviews >= 50) return `Chưa đi, Google ${fmtNum(c.rating)}`;
@@ -532,7 +533,8 @@
   function card(c, i, origin, animate) {
     const badges = [];
     if (c.beenThere) badges.push(el("span", { class: "badge me" }, c.myScore ? "Đã đi, " + fmtNum(c.myScore) + "/10" : "Đã đi"));
-    if ((c.source || "").startsWith("claude-2026-11-28")) badges.push(el("span", { class: "badge new" }, "Mới thêm"));
+    if ((c.source || "").startsWith("goiy-")) badges.push(el("span", { class: "badge new" }, "Bạn gợi ý"));
+    else if ((c.source || "").startsWith("claude-2026-11-28")) badges.push(el("span", { class: "badge new" }, "Mới thêm"));
     if (c.cat) badges.push(el("span", { class: "badge cat" }, "🐈 Cafe mèo"));
     if (c.approx) badges.push(el("span", { class: "badge warn", title: "Vị trí đặt theo địa chỉ, có thể lệch vài chục mét" }, "Vị trí gần đúng"));
     for (const k of c.feats) {

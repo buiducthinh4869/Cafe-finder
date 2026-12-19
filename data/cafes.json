@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-19",
  "cafes": [
   {
    "id": "ChIJ2zAtSyKrNTERCua8ALatGRE",
@@ -5867,6 +5867,230 @@
    "seat": null,
    "approx": true,
    "ward": "Xã Gia Lâm"
+  },
+  {
+   "id": "new-wecacha-giang-vo",
+   "name": "We'cacha Coffee & Tea",
+   "area": "Ba Đình (Giảng Võ)",
+   "address": "101 D6 Trần Huy Liệu, tập thể Giảng Võ",
+   "lat": 21.0264833,
+   "lng": 105.8207323,
+   "rating": 4.7,
+   "reviews": 119,
+   "hours": "7:00–22:00",
+   "phone": "0987 627 806",
+   "work": 4,
+   "tags": [
+    "bàn rộng",
+    "ấm cúng",
+    "yên tĩnh",
+    "cà phê Sơn La"
+   ],
+   "note": "Bạn gợi ý 19/12: bàn rộng, không gian ấm cúng. 8 review Google nhắc không gian yên tĩnh. Quán rang cà phê Tây Bắc, có buổi cupping.",
+   "features": [
+    "ban_rong",
+    "vang"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "goiy-2026-12-19",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Giảng Võ"
+  },
+  {
+   "id": "new-re-coffee-duy-tan",
+   "name": "Re Coffee",
+   "area": "Cầu Giấy (Duy Tân)",
+   "address": "6 ngõ 82 Duy Tân, Cầu Giấy",
+   "lat": 21.0321605,
+   "lng": 105.7829716,
+   "rating": 4.3,
+   "reviews": 127,
+   "hours": "7:00–22:30",
+   "phone": "0329 137 682",
+   "work": 4,
+   "tags": [
+    "bàn rộng",
+    "thoáng",
+    "croissant"
+   ],
+   "note": "Bạn gợi ý 07/12: bàn rộng, thoáng đãng. Nằm trong khu văn phòng Duy Tân nên giờ trưa có thể đông. Giá khác nhau cho thành viên và khách thường.",
+   "features": [
+    "ban_rong",
+    "rong"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "goiy-2026-12-19",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Cầu Giấy"
+  },
+  {
+   "id": "new-80plus-quan-hoa",
+   "name": "80plus Coffee Roastery Quan Hoa",
+   "area": "Cầu Giấy (Quan Hoa)",
+   "address": "Phố Quan Hoa, Nghĩa Đô, Cầu Giấy",
+   "lat": 21.0313023,
+   "lng": 105.8018383,
+   "rating": 4.9,
+   "reviews": 215,
+   "hours": "7:30–22:30",
+   "phone": "0338 013 266",
+   "work": 4,
+   "tags": [
+    "rộng rãi",
+    "wifi mạnh",
+    "ghế thoải mái",
+    "ngồi laptop vài tiếng"
+   ],
+   "note": "Bạn gợi ý 26/11: không gian rộng rãi. Review Google có người ngồi laptop vài tiếng, khen wifi mạnh; 4 review nhắc ghế ngồi thoải mái.",
+   "features": [
+    "rong",
+    "wifi",
+    "ghe_em"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "goiy-2026-12-19",
+   "price": null,
+   "priceLevel": null,
+   "seat": {
+    "score": 4,
+    "type": "Ghế thoải mái",
+    "note": "4 review Google nhắc chỗ ngồi thoải mái.",
+    "src": "review"
+   },
+   "approx": false,
+   "ward": "Phường Nghĩa Đô"
+  },
+  {
+   "id": "new-the-lobi-ngoc-lam",
+   "name": "The Lobi Coffee",
+   "area": "Long Biên (Ngọc Lâm)",
+   "address": "2 Ngọc Lâm, Bồ Đề, Long Biên",
+   "lat": 21.0434638,
+   "lng": 105.865911,
+   "rating": 4.0,
+   "reviews": 398,
+   "hours": "7:30–22:30",
+   "phone": "0912 446 077",
+   "work": 4,
+   "tags": [
+    "rộng rãi",
+    "bàn rộng",
+    "cửa kính lớn"
+   ],
+   "note": "Bạn gợi ý hai lần (05/12): rộng rãi, bàn rộng, thoải mái. Review Google khen cửa kính lớn và không gian rộng; vài review gần đây chê phục vụ và đồ uống đắt.",
+   "features": [
+    "rong",
+    "ban_rong"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "goiy-2026-12-19",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Bồ Đề"
+  },
+  {
+   "id": "new-sip-cafe-golden-city",
+   "name": "Síp Café",
+   "area": "Long Biên (Bồ Đề)",
+   "address": "Lô 01 TTA, HC Golden City, Bồ Đề, Long Biên",
+   "lat": 21.0387047,
+   "lng": 105.8763247,
+   "rating": 4.5,
+   "reviews": 376,
+   "hours": "7:30–23:00",
+   "phone": "0984 488 686",
+   "work": 3,
+   "tags": [
+    "rộng rãi",
+    "nhiều cây",
+    "thoáng mát"
+   ],
+   "note": "Bạn gợi ý 05/12. 25 review Google nhắc không gian rộng, 16 review nhắc thoáng mát. Quán thiên về trang trí và thư giãn; đồ uống được chấm ở mức trung bình.",
+   "features": [
+    "rong"
+   ],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "goiy-2026-12-19",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Bồ Đề"
+  },
+  {
+   "id": "new-boot-roastery",
+   "name": "Boot Roastery",
+   "area": "Long Biên (Bồ Đề)",
+   "address": "10 Hồng Tiến, Bồ Đề, Long Biên",
+   "lat": 21.043292,
+   "lng": 105.8727666,
+   "rating": 4.9,
+   "reviews": 39,
+   "hours": "7:00–22:30",
+   "phone": "0333 709 869",
+   "work": 3,
+   "tags": [
+    "quán rang xay",
+    "cà phê ngon"
+   ],
+   "note": "Bạn gợi ý 05/12. Quán mới chuyển từ Đặng Văn Ngữ sang, review nói chỗ mới rộng và thư giãn hơn. Ít review, chưa rõ chỗ ngồi làm việc.",
+   "features": [],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "goiy-2026-12-19",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Bồ Đề"
+  },
+  {
+   "id": "new-nyna-coffee-nguy-nhu-kon-tum",
+   "name": "NYNA Coffee",
+   "area": "Thanh Xuân (Ngụy Như Kon Tum)",
+   "address": "90/2 Ngụy Như Kon Tum, Thanh Xuân",
+   "lat": 20.9999646,
+   "lng": 105.8027204,
+   "rating": 4.4,
+   "reviews": 373,
+   "hours": "Mở 24h",
+   "phone": "0936 340 524",
+   "work": 3,
+   "tags": [
+    "mở 24h",
+    "tầng 2 ấm cúng",
+    "photobooth tầng hầm"
+   ],
+   "note": "Bạn gợi ý 11/11. Mở 24 giờ, hợp khi cần ngồi khuya. Tầng 2 được review khen ấm cúng; tầng hầm có photobooth và khu game nên có thể ồn.",
+   "features": [],
+   "visited": false,
+   "myScore": null,
+   "myNote": "",
+   "source": "goiy-2026-12-19",
+   "price": null,
+   "priceLevel": null,
+   "seat": null,
+   "approx": false,
+   "ward": "Phường Thanh Xuân"
   }
  ]
 }
