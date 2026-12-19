@@ -268,7 +268,8 @@
 
     if (c.rating) {
       const rel = c.reviews / (c.reviews + 40);
-      s += 0.1 * clamp((c.rating - 4) / 1, 0, 1) * rel;
+      // Quán chưa đọc review: điểm Google là tín hiệu chất lượng duy nhất nên được tính nặng hơn.
+      s += (c.unverified ? 0.15 : 0.1) * clamp((c.rating - 4) / 1, 0, 1) * rel;
     }
 
     for (const k of feats) {
@@ -536,6 +537,7 @@
     if ((c.source || "").startsWith("goiy-")) badges.push(el("span", { class: "badge new" }, "Bạn gợi ý"));
     else if (/^claude-2026-(11-28|12-19)/.test(c.source || "")) badges.push(el("span", { class: "badge new" }, "Mới thêm"));
     if (c.cat) badges.push(el("span", { class: "badge cat" }, "🐈 Cafe mèo"));
+    if (c.unverified) badges.push(el("span", { class: "badge warn", title: "Thêm từ Google Maps, chưa đọc review về chỗ ngồi làm việc. Mức hợp làm việc là ước tính." }, "Chưa kiểm chứng"));
     if (c.approx) badges.push(el("span", { class: "badge warn", title: "Vị trí đặt theo địa chỉ, có thể lệch vài chục mét" }, "Vị trí gần đúng"));
     for (const k of c.feats) {
       const w = FEATURES[k] ? FEATURES[k].w : 0;

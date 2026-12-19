@@ -6102,11 +6102,19 @@
    "rating": 4.6,
    "reviews": 736,
    "hours": "đóng cửa 23:00",
-   "phone": "",
+   "phone": "0369 476 381",
    "work": 3,
-   "tags": [],
-   "note": "Tìm trên Google Maps 19/12/2026 để lấp khu ít quán (Cầu Giấy (Hoàng Quốc Việt)). Google 4,6 sao, 736 review. Chưa đọc kỹ review về chỗ ngồi làm việc, mức hợp làm việc là ước tính ban đầu.",
-   "features": [],
+   "tags": [
+    "sân vườn",
+    "trong nhà nhiều chỗ",
+    "phong cách cổ điển"
+   ],
+   "note": "Sân vườn rộng, trong nhà cũng nhiều chỗ; review nói học tập được. Đồ uống bị chê ngọt, một review gần đây phàn nàn vệ sinh ngoài sân. Nên ngồi trong nhà.",
+   "features": [
+    "rong",
+    "ngoai_troi",
+    "do_uong_do"
+   ],
    "visited": false,
    "myScore": null,
    "myNote": "",
@@ -6115,7 +6123,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Nghĩa Đô"
+   "ward": "Phường Nghĩa Đô",
+   "reviewed": "2026-12-19"
   },
   {
    "id": "ChIJf4Q8rCKrNTERzUhQoHnDGG8",
@@ -6129,18 +6138,25 @@
    "hours": "đóng cửa 23:00",
    "phone": "",
    "work": 3,
-   "tags": [],
-   "note": "Tìm trên Google Maps 19/12/2026 để lấp khu ít quán (Tây Hồ (Võng Thị)). Google 4,7 sao, 289 review. Chưa đọc kỹ review về chỗ ngồi làm việc, mức hợp làm việc là ước tính ban đầu.",
-   "features": [],
+   "tags": [
+    "sân vườn",
+    "sofa trong nhà",
+    "tầng 2 riêng tư"
+   ],
+   "note": "Có sân vườn, ghế salon trong nhà và tầng 2. Review nói tầng 2 làm việc được, không gian riêng; cuối tuần nhạc hơi to. Buổi trưa khá vắng.",
+   "features": [
+    "ngoai_troi"
+   ],
    "visited": false,
    "myScore": null,
    "myNote": "",
    "source": "claude-2026-12-19",
-   "price": null,
-   "priceLevel": null,
+   "price": "50–60k",
+   "priceLevel": 2,
    "seat": null,
    "approx": false,
-   "ward": "Phường Tây Hồ"
+   "ward": "Phường Tây Hồ",
+   "reviewed": "2026-12-19"
   },
   {
    "id": "ChIJ7xPGaACrNTERT5wfpsoCsEU",
@@ -6152,13 +6168,16 @@
    "rating": 4.9,
    "reviews": 37,
    "hours": "đóng cửa 22:00",
-   "phone": "",
+   "phone": "0899 466 999",
    "work": 4,
    "tags": [
-    "coworking"
+    "working space",
+    "trong ngõ",
+    "yên tĩnh"
    ],
-   "note": "Tìm trên Google Maps 19/12/2026 để lấp khu ít quán (Cầu Giấy (Nghĩa Đô)). Google 4,9 sao, 37 review. Chưa đọc kỹ review về chỗ ngồi làm việc, mức hợp làm việc là ước tính ban đầu. Ít review, cần kiểm chứng.",
+   "note": "Working space trong ngõ Phùng Chí Kiên. Review nói yên tĩnh, hợp ngồi làm việc; đồ uống ngon, nhân viên nhiệt tình. Mới mở, 37 review.",
    "features": [
+    "vang",
     "coworking"
    ],
    "visited": false,
@@ -6169,7 +6188,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Nghĩa Đô"
+   "ward": "Phường Nghĩa Đô",
+   "reviewed": "2026-12-19"
   },
   {
    "id": "ChIJRU07ioKrNTERK6-8VVZ_fxA",
@@ -6181,11 +6201,18 @@
    "rating": 5.0,
    "reviews": 35,
    "hours": "đóng cửa 21:00",
-   "phone": "",
+   "phone": "0333 206 357",
    "work": 3,
-   "tags": [],
-   "note": "Tìm trên Google Maps 19/12/2026 để lấp khu ít quán (Tây Hồ (Võng Thị)). Google 5,0 sao, 35 review. Chưa đọc kỹ review về chỗ ngồi làm việc, mức hợp làm việc là ước tính ban đầu. Ít review, cần kiểm chứng.",
-   "features": [],
+   "tags": [
+    "trong ngõ yên",
+    "nhiều cây",
+    "đồ uống lạ"
+   ],
+   "note": "Quán nhỏ trong ngõ khu dân cư nên yên. Review khen hợp thư giãn hoặc làm việc, nhưng phần lớn chỗ ngồi ngoài trời, trong nhà ít bàn. Đóng cửa 21:00.",
+   "features": [
+    "vang",
+    "ngoai_troi"
+   ],
    "visited": false,
    "myScore": null,
    "myNote": "",
@@ -6194,7 +6221,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Tây Hồ"
+   "ward": "Phường Tây Hồ",
+   "reviewed": "2026-12-19"
   },
   {
    "id": "ChIJr6pv6BirNTER5OMtha6kdv0",
@@ -6206,14 +6234,21 @@
    "rating": 4.9,
    "reviews": 86,
    "hours": "đóng cửa 0:00",
-   "phone": "",
+   "phone": "0886 638 098",
    "work": 5,
    "tags": [
-    "coworking"
+    "bàn học chia ngăn",
+    "ổ điện từng chỗ",
+    "phòng họp nhóm",
+    "mở tới 0h"
    ],
-   "note": "Tìm trên Google Maps 19/12/2026 để lấp khu ít quán (Cầu Giấy (Hoàng Quốc Việt)). Google 4,9 sao, 86 review. Chưa đọc kỹ review về chỗ ngồi làm việc, mức hợp làm việc là ước tính ban đầu.",
+   "note": "Coworking trong ngõ Hoàng Quốc Việt. Review nói bàn học chia ngăn, đủ ổ điện, có phòng họp riêng; không gian rộng, rất yên. Mở tới nửa đêm.",
    "features": [
-    "coworking"
+    "coworking",
+    "vang",
+    "rong",
+    "o_dien",
+    "ban_rong"
    ],
    "visited": false,
    "myScore": null,
@@ -6223,7 +6258,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Nghĩa Đô"
+   "ward": "Phường Nghĩa Đô",
+   "reviewed": "2026-12-19"
   },
   {
    "id": "ChIJbeLSaKirNTER3kLkfCbDl0g",
@@ -6248,7 +6284,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Cầu Giấy"
+   "ward": "Phường Cầu Giấy",
+   "unverified": true
   },
   {
    "id": "ChIJA4E3jF-rNTERl4JSyw31kl4",
@@ -6273,7 +6310,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Nghĩa Đô"
+   "ward": "Phường Nghĩa Đô",
+   "unverified": true
   },
   {
    "id": "ChIJpYykeixVNDER6dDSdr7nHqo",
@@ -6298,7 +6336,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Nghĩa Đô"
+   "ward": "Phường Nghĩa Đô",
+   "unverified": true
   },
   {
    "id": "ChIJGQ2_K6GrNTERsFakyTwv93A",
@@ -6323,7 +6362,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Nghĩa Đô"
+   "ward": "Phường Nghĩa Đô",
+   "unverified": true
   },
   {
    "id": "ChIJP5g4RgBVNDER0l-6Y--7bv4",
@@ -6353,7 +6393,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Phú Diễn"
+   "ward": "Phường Phú Diễn",
+   "unverified": true
   },
   {
    "id": "ChIJGZwtZtZVNDERLvUt7gmny1Y",
@@ -6378,7 +6419,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Hoài Đức"
+   "ward": "Xã Hoài Đức",
+   "unverified": true
   },
   {
    "id": "ChIJVy_HAWJVNDER4NlK-t51P4g",
@@ -6403,7 +6445,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Hoài Đức"
+   "ward": "Xã Hoài Đức",
+   "unverified": true
   },
   {
    "id": "ChIJF8cHd2NVNDER1CcB0U7JiRQ",
@@ -6428,7 +6471,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Xuân Phương"
+   "ward": "Phường Xuân Phương",
+   "unverified": true
   },
   {
    "id": "ChIJ-dUOJQCtNTERQWdB_6S13xs",
@@ -6455,7 +6499,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Hà Đông"
+   "ward": "Phường Hà Đông",
+   "unverified": true
   },
   {
    "id": "ChIJd6sfXwCtNTERCmKCmWH9PEk",
@@ -6480,7 +6525,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Hà Đông"
+   "ward": "Phường Hà Đông",
+   "unverified": true
   },
   {
    "id": "ChIJje78DQCtNTERJqZM7ZUU5kk",
@@ -6505,7 +6551,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Đại Mỗ"
+   "ward": "Phường Đại Mỗ",
+   "unverified": true
   },
   {
    "id": "ChIJBTdcsl2tNTERM3r4-drZoNE",
@@ -6530,7 +6577,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Từ Liêm"
+   "ward": "Phường Từ Liêm",
+   "unverified": true
   },
   {
    "id": "ChIJFZpANQCtNTERnVwZuqQBv6U",
@@ -6542,12 +6590,13 @@
    "rating": 5.0,
    "reviews": 193,
    "hours": "đóng cửa 21:30",
-   "phone": "",
+   "phone": "0339 574 888",
    "work": 5,
    "tags": [
-    "coworking"
+    "coworking",
+    "khu làm việc chung"
    ],
-   "note": "Tìm trên Google Maps 19/12/2026 để lấp khu ít quán (Nam Từ Liêm (Mễ Trì)). Google 5,0 sao, 193 review. Chưa đọc kỹ review về chỗ ngồi làm việc, mức hợp làm việc là ước tính ban đầu.",
+   "note": "Coworking kèm cà phê ở Mễ Trì Hạ. Review nói không gian rất hợp làm việc, đồ uống ổn. Cả 193 review đều 5 sao, phân bố bất thường nên điểm Google có thể bị đẩy lên; nên kiểm chứng bằng lần đi đầu. Đóng cửa 21:30.",
    "features": [
     "coworking"
    ],
@@ -6559,7 +6608,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Từ Liêm"
+   "ward": "Phường Từ Liêm",
+   "reviewed": "2026-12-19"
   },
   {
    "id": "ChIJAyKUEQBTNDERMzxLPF4PejY",
@@ -6584,7 +6634,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Từ Liêm"
+   "ward": "Phường Từ Liêm",
+   "unverified": true
   },
   {
    "id": "ChIJFVCCVwCtNTERr-1VdnGX55A",
@@ -6609,7 +6660,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Đại Mỗ"
+   "ward": "Phường Đại Mỗ",
+   "unverified": true
   },
   {
    "id": "ChIJxXWtUACtNTERprp2TRPFKlQ",
@@ -6634,7 +6686,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Đại Mỗ"
+   "ward": "Phường Đại Mỗ",
+   "unverified": true
   },
   {
    "id": "ChIJEw6qOztTNDERPn45szwmwSM",
@@ -6659,7 +6712,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Kiến Hưng"
+   "ward": "Phường Kiến Hưng",
+   "unverified": true
   },
   {
    "id": "ChIJEfBheQBTNDERiEr10kE9gCg",
@@ -6684,7 +6738,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Kiến Hưng"
+   "ward": "Phường Kiến Hưng",
+   "unverified": true
   },
   {
    "id": "ChIJ66M_AwBTNDERab_5mou2at4",
@@ -6709,7 +6764,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Hà Đông"
+   "ward": "Phường Hà Đông",
+   "unverified": true
   },
   {
    "id": "ChIJkXKtVbxTNDERveLwpa-xRX8",
@@ -6734,7 +6790,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Kiến Hưng"
+   "ward": "Phường Kiến Hưng",
+   "unverified": true
   },
   {
    "id": "ChIJEYivSACtNTERXZ1jGTHk6J4",
@@ -6759,7 +6816,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Thanh Liệt"
+   "ward": "Phường Thanh Liệt",
+   "unverified": true
   },
   {
    "id": "ChIJKf2UEwirNTERPcmp42Lbjlw",
@@ -6784,7 +6842,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Bồ Đề"
+   "ward": "Phường Bồ Đề",
+   "unverified": true
   },
   {
    "id": "ChIJCb-u0BSrNTERolXGXVAnQYs",
@@ -6809,7 +6868,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Bồ Đề"
+   "ward": "Phường Bồ Đề",
+   "unverified": true
   },
   {
    "id": "ChIJBe7CGACrNTERpEqBB7F4Y18",
@@ -6834,7 +6894,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Bồ Đề"
+   "ward": "Phường Bồ Đề",
+   "unverified": true
   },
   {
    "id": "ChIJ20S6LR-tNTERWO85YsNT7r4",
@@ -6859,7 +6920,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Việt Hưng"
+   "ward": "Phường Việt Hưng",
+   "unverified": true
   },
   {
    "id": "ChIJRWvGDgCpNTER-2NqN2ZCdxg",
@@ -6884,7 +6946,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Việt Hưng"
+   "ward": "Phường Việt Hưng",
+   "unverified": true
   },
   {
    "id": "ChIJpT2SOP-tNTERR1ysxCudAqQ",
@@ -6914,7 +6977,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Phương Liệt"
+   "ward": "Phường Phương Liệt",
+   "unverified": true
   },
   {
    "id": "ChIJeYwh2k2tNTERXj91ElAvEyY",
@@ -6939,7 +7003,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Phương Liệt"
+   "ward": "Phường Phương Liệt",
+   "unverified": true
   },
   {
    "id": "ChIJdxdBCp-tNTERU9zu3Co_G-w",
@@ -6964,7 +7029,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Định Công"
+   "ward": "Phường Định Công",
+   "unverified": true
   },
   {
    "id": "ChIJaV3NgMGtNTERFU2g_Zfd-mg",
@@ -6991,7 +7057,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Định Công"
+   "ward": "Phường Định Công",
+   "unverified": true
   },
   {
    "id": "ChIJaSbIVACtNTERyNlwxWsy-rM",
@@ -7016,7 +7083,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Yên Sở"
+   "ward": "Phường Yên Sở",
+   "unverified": true
   },
   {
    "id": "ChIJ01VVHVutNTERdFAK4_14Hdk",
@@ -7041,7 +7109,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Hoàng Liệt"
+   "ward": "Phường Hoàng Liệt",
+   "unverified": true
   },
   {
    "id": "ChIJyQmveBdVNDER6exttbSq0ik",
@@ -7066,7 +7135,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Xuân Phương"
+   "ward": "Phường Xuân Phương",
+   "unverified": true
   },
   {
    "id": "ChIJL48VEwBVNDERThuF8sflWOk",
@@ -7093,7 +7163,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Xuân Phương"
+   "ward": "Phường Xuân Phương",
+   "unverified": true
   },
   {
    "id": "ChIJA8EviyRTNDERvqeYi-bKcZE",
@@ -7118,7 +7189,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Tây Mỗ"
+   "ward": "Phường Tây Mỗ",
+   "unverified": true
   },
   {
    "id": "ChIJHRmEvAVVNDERlxgsF8dD8i4",
@@ -7143,7 +7215,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Sơn Đồng"
+   "ward": "Xã Sơn Đồng",
+   "unverified": true
   },
   {
    "id": "ChIJFUraAPpVNDER9-2FlTEJfCs",
@@ -7168,7 +7241,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Từ Liêm"
+   "ward": "Phường Từ Liêm",
+   "unverified": true
   },
   {
    "id": "ChIJ872hEgRTNDERO3ecv2fCn5w",
@@ -7193,7 +7267,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Từ Liêm"
+   "ward": "Phường Từ Liêm",
+   "unverified": true
   },
   {
    "id": "ChIJbxJEmoarNTEReaJgwWnHItA",
@@ -7222,7 +7297,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Xuân Đỉnh"
+   "ward": "Phường Xuân Đỉnh",
+   "unverified": true
   },
   {
    "id": "ChIJYw9wOQCrNTEROA4QZsKOsU0",
@@ -7247,7 +7323,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Xuân Đỉnh"
+   "ward": "Phường Xuân Đỉnh",
+   "unverified": true
   },
   {
    "id": "ChIJI7dxOdNVNDERFyKnCSlDGeE",
@@ -7272,7 +7349,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Đông Ngạc"
+   "ward": "Phường Đông Ngạc",
+   "unverified": true
   },
   {
    "id": "ChIJ-aMLdYirNTERG-2ulrGMAts",
@@ -7297,7 +7375,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Xuân Đỉnh"
+   "ward": "Phường Xuân Đỉnh",
+   "unverified": true
   },
   {
    "id": "ChIJ54Cfe02rNTER7Bido0DMxNI",
@@ -7322,7 +7401,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Xuân Đỉnh"
+   "ward": "Phường Xuân Đỉnh",
+   "unverified": true
   },
   {
    "id": "ChIJGcPFQCtVNDERYcv_FzTnzT0",
@@ -7347,7 +7427,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Đông Ngạc"
+   "ward": "Phường Đông Ngạc",
+   "unverified": true
   },
   {
    "id": "ChIJ80tc10utNTEReuP-eY1aqC0",
@@ -7374,7 +7455,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Vĩnh Tuy"
+   "ward": "Phường Vĩnh Tuy",
+   "unverified": true
   },
   {
    "id": "ChIJyZFne0ivNTERSlNl_b3UAmw",
@@ -7399,7 +7481,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Vĩnh Tuy"
+   "ward": "Phường Vĩnh Tuy",
+   "unverified": true
   },
   {
    "id": "ChIJvc0npR2tNTER0qLjegAXl6E",
@@ -7424,7 +7507,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Bạch Mai"
+   "ward": "Phường Bạch Mai",
+   "unverified": true
   },
   {
    "id": "ChIJxavjGgCtNTERoQZ0ihPDDcY",
@@ -7449,7 +7533,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Bạch Mai"
+   "ward": "Phường Bạch Mai",
+   "unverified": true
   },
   {
    "id": "ChIJk4Jx60utNTER_vJEStEn1Qc",
@@ -7474,7 +7559,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Bạch Mai"
+   "ward": "Phường Bạch Mai",
+   "unverified": true
   },
   {
    "id": "ChIJmZ8pPFatNTERNarZM1K8_UA",
@@ -7499,7 +7585,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Yên Sở"
+   "ward": "Phường Yên Sở",
+   "unverified": true
   },
   {
    "id": "ChIJgavjVBWtNTERIg1gQ5DPO8c",
@@ -7524,7 +7611,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Thanh Trì"
+   "ward": "Xã Thanh Trì",
+   "unverified": true
   },
   {
    "id": "ChIJrUMkbACtNTERLdOTLhyTqDY",
@@ -7549,7 +7637,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Yên Sở"
+   "ward": "Phường Yên Sở",
+   "unverified": true
   },
   {
    "id": "ChIJ_zbYLLutNTERX-xy6pBuNBg",
@@ -7574,7 +7663,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Hoàng Liệt"
+   "ward": "Phường Hoàng Liệt",
+   "unverified": true
   },
   {
    "id": "ChIJc22PR3WtNTERwrcvzbaxq8s",
@@ -7599,7 +7689,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Yên Sở"
+   "ward": "Phường Yên Sở",
+   "unverified": true
   },
   {
    "id": "ChIJSVvYhCytNTER4hnAa-z970Q",
@@ -7624,7 +7715,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Thanh Liệt"
+   "ward": "Phường Thanh Liệt",
+   "unverified": true
   },
   {
    "id": "ChIJkTUxDACtNTERt_QoHPiN0JM",
@@ -7649,7 +7741,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Thanh Liệt"
+   "ward": "Phường Thanh Liệt",
+   "unverified": true
   },
   {
    "id": "ChIJgeLFBACtNTERUU2np9MKESs",
@@ -7674,7 +7767,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Định Công"
+   "ward": "Phường Định Công",
+   "unverified": true
   },
   {
    "id": "ChIJUW_W5W-tNTERIaS9Mo8WrYc",
@@ -7699,7 +7793,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Đại Thanh"
+   "ward": "Xã Đại Thanh",
+   "unverified": true
   },
   {
    "id": "ChIJYe0mY8CpNTERh4qolf5mtdU",
@@ -7724,7 +7819,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Long Biên"
+   "ward": "Phường Long Biên",
+   "unverified": true
   },
   {
    "id": "ChIJzQoB4yipNTERD8qvyQV-EbQ",
@@ -7749,7 +7845,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Bồ Đề"
+   "ward": "Phường Bồ Đề",
+   "unverified": true
   },
   {
    "id": "ChIJ0yIGehqpNTERM5mbn-n7GdI",
@@ -7774,7 +7871,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Bồ Đề"
+   "ward": "Phường Bồ Đề",
+   "unverified": true
   },
   {
    "id": "ChIJM2WmfABTNDER-4RvShKbtQs",
@@ -7799,7 +7897,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Dương Nội"
+   "ward": "Phường Dương Nội",
+   "unverified": true
   },
   {
    "id": "ChIJ153QCjRTNDERKKQTnw64YWw",
@@ -7824,7 +7923,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Hà Đông"
+   "ward": "Phường Hà Đông",
+   "unverified": true
   },
   {
    "id": "ChIJac6uGwBTNDERtfXAbJ0WYqM",
@@ -7849,7 +7949,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Dương Nội"
+   "ward": "Phường Dương Nội",
+   "unverified": true
   },
   {
    "id": "ChIJ97XfKwBTNDERPtTIFeLHuD8",
@@ -7874,7 +7975,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Dương Nội"
+   "ward": "Phường Dương Nội",
+   "unverified": true
   },
   {
    "id": "ChIJazhPsqdTNDER8hEwYX2Yc4E",
@@ -7899,7 +8001,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Kiến Hưng"
+   "ward": "Phường Kiến Hưng",
+   "unverified": true
   },
   {
    "id": "ChIJG9B3WwCrNTERuzs1R08XqSQ",
@@ -7914,7 +8017,7 @@
    "phone": "0986 558 825",
    "work": 3,
    "tags": [],
-   "note": "Tìm trên Google Maps 19/12/2026 để lấp khu ít quán (Tây Hồ (Nhật Tân)). Google 5,0 sao, 41 review. Chưa đọc kỹ review về chỗ ngồi làm việc, mức hợp làm việc là ước tính ban đầu. Ít review, cần kiểm chứng.",
+   "note": "Quán nhỏ trên Lạc Long Quân gần đầu Nhật Tân, 41 review đều 5 sao. Google còn một trang trùng tên cùng địa chỉ báo đóng cửa vĩnh viễn; trang đang mở vẫn hoạt động. Chưa có review nói về làm việc.",
    "features": [],
    "visited": false,
    "myScore": null,
@@ -7924,7 +8027,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Tây Hồ"
+   "ward": "Phường Tây Hồ",
+   "reviewed": "2026-12-19"
   },
   {
    "id": "ChIJvxnQAgCrNTERuJYmV6qhGoc",
@@ -7938,9 +8042,16 @@
    "hours": "đóng cửa 22:00",
    "phone": "0983 021 998",
    "work": 3,
-   "tags": [],
-   "note": "Tìm trên Google Maps 19/12/2026 để lấp khu ít quán (Tây Hồ (Tô Ngọc Vân)). Google 4,9 sao, 112 review. Chưa đọc kỹ review về chỗ ngồi làm việc, mức hợp làm việc là ước tính ban đầu.",
-   "features": [],
+   "tags": [
+    "sân vườn nhiều cây",
+    "bánh ngọt",
+    "buổi sáng yên"
+   ],
+   "note": "Quán vườn nhỏ đầu ngõ Tô Ngọc Vân, nhiều cây. Review khen buổi sáng yên, hợp đọc sách; chỗ ngồi chủ yếu kiểu sân vườn nên hợp làm việc nhẹ hơn là chạy máy cả ngày.",
+   "features": [
+    "ngoai_troi",
+    "vang"
+   ],
    "visited": false,
    "myScore": null,
    "myNote": "",
@@ -7949,7 +8060,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Tây Hồ"
+   "ward": "Phường Tây Hồ",
+   "reviewed": "2026-12-19"
   },
   {
    "id": "ChIJsSoanA2rNTEReeCCzG7jt-U",
@@ -7978,7 +8090,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Tây Hồ"
+   "ward": "Phường Tây Hồ",
+   "unverified": true
   },
   {
    "id": "ChIJAdqp3_irNTERlOy_HsQV5ew",
@@ -7992,9 +8105,16 @@
    "hours": "đóng cửa 23:00",
    "phone": "0979 251 991",
    "work": 3,
-   "tags": [],
-   "note": "Tìm trên Google Maps 19/12/2026 để lấp khu ít quán (Tây Hồ (Nhật Tân)). Google 4,8 sao, 186 review. Chưa đọc kỹ review về chỗ ngồi làm việc, mức hợp làm việc là ước tính ban đầu.",
-   "features": [],
+   "tags": [
+    "sát hồ Tây",
+    "cửa kính",
+    "specialty"
+   ],
+   "note": "Quán ngay mặt hồ Tây trên Nhật Chiêu, cửa kính, có chỗ ngồi ngoài trời nhiều cây. Review khen sạch, đồ uống ngon (có cà phê specialty), giá hợp lý. Chưa có review nói cụ thể về ngồi làm việc.",
+   "features": [
+    "view_ho",
+    "do_uong"
+   ],
    "visited": false,
    "myScore": null,
    "myNote": "",
@@ -8003,7 +8123,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Tây Hồ"
+   "ward": "Phường Tây Hồ",
+   "reviewed": "2026-12-19"
   },
   {
    "id": "ChIJAQxpJABTNDERZHLeDssi314",
@@ -8028,7 +8149,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Đại Mỗ"
+   "ward": "Phường Đại Mỗ",
+   "unverified": true
   },
   {
    "id": "ChIJ07Uy1ZVTNDERywhhQL64QU4",
@@ -8053,7 +8175,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Dương Nội"
+   "ward": "Phường Dương Nội",
+   "unverified": true
   },
   {
    "id": "ChIJCZVyQUtTNDERd62Ll2SmTYQ",
@@ -8078,7 +8201,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Dương Nội"
+   "ward": "Phường Dương Nội",
+   "unverified": true
   },
   {
    "id": "ChIJ6eycjElTNDERjJi-_zr6SDU",
@@ -8103,7 +8227,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Từ Liêm"
+   "ward": "Phường Từ Liêm",
+   "unverified": true
   },
   {
    "id": "ChIJaYGAOABTNDER1DlObzYWh_Y",
@@ -8128,7 +8253,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Tây Mỗ"
+   "ward": "Phường Tây Mỗ",
+   "unverified": true
   },
   {
    "id": "ChIJRw40IQCtNTERdh2UTSeeGKo",
@@ -8153,7 +8279,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Hoàng Mai"
+   "ward": "Phường Hoàng Mai",
+   "unverified": true
   },
   {
    "id": "ChIJJX0aj9StNTERd4GjCYKAxEE",
@@ -8178,7 +8305,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Hoàng Mai"
+   "ward": "Phường Hoàng Mai",
+   "unverified": true
   },
   {
    "id": "ChIJ2V5BOgCtNTERkwitIJ6U-OY",
@@ -8203,7 +8331,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Tương Mai"
+   "ward": "Phường Tương Mai",
+   "unverified": true
   },
   {
    "id": "ChIJZbYyxcGrNTERbNeoIoisW64",
@@ -8228,7 +8357,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Vĩnh Hưng"
+   "ward": "Phường Vĩnh Hưng",
+   "unverified": true
   },
   {
    "id": "ChIJY3xP8A-tNTERHDsPxBwX7mw",
@@ -8253,7 +8383,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Phương Liệt"
+   "ward": "Phường Phương Liệt",
+   "unverified": true
   },
   {
    "id": "ChIJx7z5fdWtNTERpev3eLSO8Is",
@@ -8278,7 +8409,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Khương Đình"
+   "ward": "Phường Khương Đình",
+   "unverified": true
   },
   {
    "id": "ChIJzb9ag4OtNTERdsz8-WydsUk",
@@ -8303,7 +8435,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Thanh Xuân"
+   "ward": "Phường Thanh Xuân",
+   "unverified": true
   },
   {
    "id": "ChIJsX4HNACtNTEReeHjs51UrU8",
@@ -8328,7 +8461,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Phương Liệt"
+   "ward": "Phường Phương Liệt",
+   "unverified": true
   },
   {
    "id": "ChIJbSrO-WCtNTERCsPDRrY6YUQ",
@@ -8353,7 +8487,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Thanh Xuân"
+   "ward": "Phường Thanh Xuân",
+   "unverified": true
   },
   {
    "id": "ChIJcdVqdrFUNDERS7qJgPyyZ20",
@@ -8378,7 +8513,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Từ Liêm"
+   "ward": "Phường Từ Liêm",
+   "unverified": true
   },
   {
    "id": "ChIJa2K3F3dVNDERFdHWyn1o810",
@@ -8403,7 +8539,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Từ Liêm"
+   "ward": "Phường Từ Liêm",
+   "unverified": true
   },
   {
    "id": "ChIJ94quoBxVNDER-jpOJRmFkjk",
@@ -8428,7 +8565,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Từ Liêm"
+   "ward": "Phường Từ Liêm",
+   "unverified": true
   },
   {
    "id": "ChIJ81soVgBVNDERZ2PDW3IYwrQ",
@@ -8453,7 +8591,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Từ Liêm"
+   "ward": "Phường Từ Liêm",
+   "unverified": true
   },
   {
    "id": "ChIJ12WS5b5UNDERbPpszYokOjE",
@@ -8478,7 +8617,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Từ Liêm"
+   "ward": "Phường Từ Liêm",
+   "unverified": true
   },
   {
    "id": "ChIJ2984olFVNDERHuYPqWsn6ok",
@@ -8505,7 +8645,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Xuân Phương"
+   "ward": "Phường Xuân Phương",
+   "unverified": true
   },
   {
    "id": "ChIJa7vuWwCrNTER1-2OAYvTcf8",
@@ -8532,7 +8673,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Nghĩa Đô"
+   "ward": "Phường Nghĩa Đô",
+   "unverified": true
   },
   {
    "id": "ChIJx6yAlHRVNDER6Jd7WZr8t8I",
@@ -8557,7 +8699,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Phú Diễn"
+   "ward": "Phường Phú Diễn",
+   "unverified": true
   },
   {
    "id": "ChIJQ2FUqsNVNDERorL_GY-PFhw",
@@ -8582,7 +8725,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Phú Diễn"
+   "ward": "Phường Phú Diễn",
+   "unverified": true
   },
   {
    "id": "ChIJLzpiUMVUNDEROTg0nkFd5eA",
@@ -8607,7 +8751,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Phú Diễn"
+   "ward": "Phường Phú Diễn",
+   "unverified": true
   },
   {
    "id": "ChIJQRPnIFlVNDERXJyI6xjVz58",
@@ -8632,7 +8777,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Phú Diễn"
+   "ward": "Phường Phú Diễn",
+   "unverified": true
   },
   {
    "id": "ChIJZ3pXHACtNTERlfETlWGk09I",
@@ -8657,7 +8803,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Hà Đông"
+   "ward": "Phường Hà Đông",
+   "unverified": true
   },
   {
    "id": "ChIJd4XvQgCtNTERfsAQ9ncwzkU",
@@ -8682,7 +8829,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Hà Đông"
+   "ward": "Phường Hà Đông",
+   "unverified": true
   },
   {
    "id": "ChIJhcYnS_JTNDERueGQ7psZXVg",
@@ -8707,7 +8855,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Hà Đông"
+   "ward": "Phường Hà Đông",
+   "unverified": true
   },
   {
    "id": "ChIJNdkDQ59TNDER7DxRtpzPGx4",
@@ -8732,7 +8881,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Hà Đông"
+   "ward": "Phường Hà Đông",
+   "unverified": true
   },
   {
    "id": "ChIJDQHdNwCrNTERAQhCy0Mmx24",
@@ -8757,7 +8907,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Ba Đình"
+   "ward": "Phường Ba Đình",
+   "unverified": true
   },
   {
    "id": "ChIJHWqvdwCrNTER1IfLY1_vYQY",
@@ -8782,7 +8933,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Ba Đình"
+   "ward": "Phường Ba Đình",
+   "unverified": true
   },
   {
    "id": "ChIJBRa_uEWrNTERAqbIosTuzjE",
@@ -8807,7 +8959,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Hoàn Kiếm"
+   "ward": "Phường Hoàn Kiếm",
+   "unverified": true
   },
   {
    "id": "ChIJ5Q3WZaWrNTERYpWt95xQn2Q",
@@ -8832,7 +8985,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Ba Đình"
+   "ward": "Phường Ba Đình",
+   "unverified": true
   },
   {
    "id": "ChIJp7sSnWGrNTERux_xdQNKeoM",
@@ -8857,7 +9011,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Ba Đình"
+   "ward": "Phường Ba Đình",
+   "unverified": true
   },
   {
    "id": "ChIJtUtVAgCrNTERhdTKQrLG2ks",
@@ -8882,7 +9037,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Hoàn Kiếm"
+   "ward": "Phường Hoàn Kiếm",
+   "unverified": true
   },
   {
    "id": "ChIJFb7BRQCrNTERX_vkyTc6sY0",
@@ -8907,7 +9063,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Ba Đình"
+   "ward": "Phường Ba Đình",
+   "unverified": true
   },
   {
    "id": "ChIJjWMebwCpNTERqd0qg_l3IxE",
@@ -8932,7 +9089,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Gia Lâm"
+   "ward": "Xã Gia Lâm",
+   "unverified": true
   },
   {
    "id": "ChIJxxOebwCpNTERkgDW2aCLzic",
@@ -8957,7 +9115,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Gia Lâm"
+   "ward": "Xã Gia Lâm",
+   "unverified": true
   },
   {
    "id": "ChIJcfBGi1KpNTERkne6q0b9uak",
@@ -8982,7 +9141,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Gia Lâm"
+   "ward": "Xã Gia Lâm",
+   "unverified": true
   },
   {
    "id": "ChIJGWa2GACpNTERj-Ar9PHnK88",
@@ -9007,7 +9167,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Gia Lâm"
+   "ward": "Xã Gia Lâm",
+   "unverified": true
   },
   {
    "id": "ChIJOT31DsWoNTERGY0A2XfbH4s",
@@ -9032,7 +9193,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Gia Lâm"
+   "ward": "Xã Gia Lâm",
+   "unverified": true
   },
   {
    "id": "ChIJ89ylXQCpNTERRfAyb5CyoPE",
@@ -9057,7 +9219,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Gia Lâm"
+   "ward": "Xã Gia Lâm",
+   "unverified": true
   },
   {
    "id": "ChIJUauwjXqvNTER4bt_CwpXr6I",
@@ -9082,7 +9245,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Gia Lâm"
+   "ward": "Xã Gia Lâm",
+   "unverified": true
   },
   {
    "id": "ChIJ_89NSQCvNTERbNlxiKDYGXw",
@@ -9107,7 +9271,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Gia Lâm"
+   "ward": "Xã Gia Lâm",
+   "unverified": true
   },
   {
    "id": "ChIJcSTUIgCvNTERvDkW5GxjxvI",
@@ -9136,7 +9301,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Gia Lâm"
+   "ward": "Xã Gia Lâm",
+   "unverified": true
   },
   {
    "id": "ChIJx5EZQP4BNTERT3w4IRNB4hg",
@@ -9161,7 +9327,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Đông Anh"
+   "ward": "Xã Đông Anh",
+   "unverified": true
   },
   {
    "id": "ChIJ6VL3HbABNTERh4O1ylmfPhg",
@@ -9186,7 +9353,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Phúc Thịnh"
+   "ward": "Xã Phúc Thịnh",
+   "unverified": true
   },
   {
    "id": "ChIJqVl9TgABNTER0DSOblkIZS0",
@@ -9211,7 +9379,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Phúc Thịnh"
+   "ward": "Xã Phúc Thịnh",
+   "unverified": true
   },
   {
    "id": "ChIJ0TKi8v8BNTERsWxB9MvKVW4",
@@ -9236,7 +9405,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Đông Anh"
+   "ward": "Xã Đông Anh",
+   "unverified": true
   },
   {
    "id": "ChIJV_7xMgCrNTER__g7TlkZOEU",
@@ -9261,7 +9431,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Đông Anh"
+   "ward": "Xã Đông Anh",
+   "unverified": true
   },
   {
    "id": "ChIJeYxM35WrNTERG0NxEj1sEE0",
@@ -9286,7 +9457,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Đông Anh"
+   "ward": "Xã Đông Anh",
+   "unverified": true
   },
   {
    "id": "ChIJIfMaLwCpNTEReFf3l9aq_YQ",
@@ -9311,7 +9483,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Việt Hưng"
+   "ward": "Phường Việt Hưng",
+   "unverified": true
   },
   {
    "id": "ChIJA35KXQCrNTERp_rPkulf8e0",
@@ -9336,7 +9509,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Đông Anh"
+   "ward": "Xã Đông Anh",
+   "unverified": true
   },
   {
    "id": "ChIJRQ_L8_qrNTER_71UdmqwG5A",
@@ -9361,7 +9535,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Đông Anh"
+   "ward": "Xã Đông Anh",
+   "unverified": true
   },
   {
    "id": "ChIJtf8cDQCpNTER5K7BGABpDS0",
@@ -9386,7 +9561,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Việt Hưng"
+   "ward": "Phường Việt Hưng",
+   "unverified": true
   },
   {
    "id": "ChIJqRc2MQBXNDERNMEZRmYUOuM",
@@ -9415,7 +9591,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Đan Phượng"
+   "ward": "Xã Đan Phượng",
+   "unverified": true
   },
   {
    "id": "ChIJc_zKg6JVNDERWelf-gB5gNw",
@@ -9440,7 +9617,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Sơn Đồng"
+   "ward": "Xã Sơn Đồng",
+   "unverified": true
   },
   {
    "id": "ChIJP282RgBVNDERsp32lHgkakk",
@@ -9465,7 +9643,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Hoài Đức"
+   "ward": "Xã Hoài Đức",
+   "unverified": true
   },
   {
    "id": "ChIJmzZM2hdZNDERLp8-Mhf9iKs",
@@ -9490,7 +9669,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Sơn Tây"
+   "ward": "Phường Sơn Tây",
+   "unverified": true
   },
   {
    "id": "ChIJNU0obYj1NDERulKEk86eSKo",
@@ -9515,7 +9695,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Sơn Tây"
+   "ward": "Phường Sơn Tây",
+   "unverified": true
   },
   {
    "id": "ChIJwViCfAD3NDERaELVP-cPcYA",
@@ -9540,7 +9721,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Phường Sơn Tây"
+   "ward": "Phường Sơn Tây",
+   "unverified": true
   },
   {
    "id": "ChIJ97rMn2SzNTERvdhW4StyKTI",
@@ -9569,7 +9751,8 @@
    "priceLevel": null,
    "seat": null,
    "approx": false,
-   "ward": "Xã Ngọc Hồi"
+   "ward": "Xã Ngọc Hồi",
+   "unverified": true
   }
  ]
 }
